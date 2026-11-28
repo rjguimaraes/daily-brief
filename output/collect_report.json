@@ -14,7 +14,7 @@
     "ok": true,
     "series": {
       "selic_meta": {
-        "novos": 1,
+        "novos": 0,
         "revisados": [],
         "futuros_descartados": 0,
         "recebidos": 21
@@ -42,7 +42,7 @@
     "ok": true,
     "series": {
       "ibovespa": {
-        "novos": 1,
+        "novos": 0,
         "revisados": [],
         "futuros_descartados": 0,
         "recebidos": 226
@@ -87,7 +87,7 @@
     "ok": true,
     "series": {
       "treasury_10a": {
-        "novos": 1,
+        "novos": 0,
         "revisados": [],
         "futuros_descartados": 0,
         "recebidos": 227
@@ -131,8 +131,24 @@
     "ok": true,
     "series": {
       "bitcoin": {
-        "novos": 1,
-        "revisados": [],
+        "novos": 0,
+        "revisados": [
+          {
+            "data": "2026-11-13",
+            "antes": 68236.54,
+            "depois": 64113.26
+          },
+          {
+            "data": "2026-11-14",
+            "antes": 64118.79,
+            "depois": 64117.21
+          },
+          {
+            "data": "2026-11-17",
+            "antes": 64873.18,
+            "depois": 64873.19
+          }
+        ],
         "futuros_descartados": 0,
         "recebidos": 20
       }
