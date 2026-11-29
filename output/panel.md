@@ -1,4 +1,4 @@
-**Painel — referência 28/11/26** · comparativos ancorados na data de cada observação
+**Painel — referência 29/11/26** · comparativos ancorados na data de cada observação
 
 | Indicador | Atual | vs. dia anterior | vs. ~1 mês | YTD | vs. ~1 ano | Leitura |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12,7 +12,7 @@
 | Brent spot (Europe Brent FOB) | 91,80 US$/barril (24/11/26) | +0,7% | −28,4% | +49,6% | +41,6% |  |
 | Brent futuro (1º vencimento) | ausente[1] | — | — | — | — | |
 | Ouro — ETF GLD (SPDR Gold Shares) | 327,45 US$/cota (25/11/26) | +0,6% | −10,7% | −17,4% | −13,8% |  |
-| Bitcoin | 59.858 US$ (27/11/26) | −1,1% | −25,9% | −31,6% | −34,4% |  |
+| Bitcoin | 59.316 US$ (28/11/26) | −0,9% | −27,0% | −32,2% | −34,7% |  |
 | Boi gordo SP (Indicador CEPEA/ESALQ) | 396,70 R$/@ (26/11/26) | −0,1% | +4,0% | +24,3% | +23,5% |  |
 | Boi comum GO Região Sul (Scot, bruto à vista) | 381,00 R$/@ (25/11/26) | 0,0% | +5,5% | —[2] | —[2] |  |
 | Boi comum TO Sul (Scot, bruto à vista) | 383,00 R$/@ (25/11/26) | +0,5% | +7,6% | —[3] | —[3] |  |
