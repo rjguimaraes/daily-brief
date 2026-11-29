@@ -137,19 +137,19 @@
   {
     "status": "ok",
     "atual": {
-      "data": "2026-11-28",
+      "data": "2026-11-29",
       "valor": 13.75,
-      "idade_dias": 1
+      "idade_dias": 0
     },
     "d1": {
-      "data_ref": "2026-11-27",
+      "data_ref": "2026-11-28",
       "valor_ref": 13.75,
       "variacao": 0.0,
       "unidade_variacao": "pb"
     },
     "m1": {
-      "alvo": "2026-10-28",
-      "data_ref": "2026-10-28",
+      "alvo": "2026-10-29",
+      "data_ref": "2026-10-29",
       "valor_ref": 13.75,
       "variacao": 0.0,
       "unidade_variacao": "pb"
@@ -162,8 +162,8 @@
       "unidade_variacao": "pb"
     },
     "y1": {
-      "alvo": "2025-11-28",
-      "data_ref": "2025-11-28",
+      "alvo": "2025-11-29",
+      "data_ref": "2025-11-29",
       "valor_ref": 15.0,
       "variacao": -125.0,
       "unidade_variacao": "pb"
