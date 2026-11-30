@@ -1,24 +1,51 @@
 {
   "BCB PTAX": {
-    "ok": false,
-    "erro": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "ok": true,
+    "series": {
+      "ptax_venda": {
+        "novos": 0,
+        "revisados": [],
+        "futuros_descartados": 0,
+        "recebidos": 14
+      }
+    }
   },
   "BCB Selic": {
-    "ok": false,
-    "erro": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "ok": true,
+    "series": {
+      "selic_meta": {
+        "novos": 0,
+        "revisados": [],
+        "futuros_descartados": 0,
+        "recebidos": 21
+      }
+    }
   },
   "BCB IPCA": {
-    "ok": false,
-    "erro": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "ok": true,
+    "series": {
+      "ipca_12m": {
+        "novos": 0,
+        "revisados": [],
+        "futuros_descartados": 0,
+        "recebidos": 16
+      },
+      "ipca_mensal": {
+        "novos": 0,
+        "revisados": [],
+        "futuros_descartados": 0,
+        "recebidos": 16
+      }
+    }
   },
   "B3 Ibovespa": {
     "ok": true,
     "series": {
       "ibovespa": {
-        "novos": 0,
+        "novos": 1,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 226
+        "recebidos": 227
       }
     }
   },
@@ -60,7 +87,7 @@
     "ok": true,
     "series": {
       "treasury_10a": {
-        "novos": 1,
+        "novos": 0,
         "revisados": [],
         "futuros_descartados": 0,
         "recebidos": 228
@@ -105,7 +132,23 @@
     "series": {
       "bitcoin": {
         "novos": 0,
-        "revisados": [],
+        "revisados": [
+          {
+            "data": "2026-11-13",
+            "antes": 68236.54,
+            "depois": 64113.26
+          },
+          {
+            "data": "2026-11-14",
+            "antes": 64118.79,
+            "depois": 64117.21
+          },
+          {
+            "data": "2026-11-17",
+            "antes": 64873.18,
+            "depois": 64873.19
+          }
+        ],
         "futuros_descartados": 0,
         "recebidos": 20
       }

@@ -1,6 +1,6 @@
 {
   "data_referencia": "2026-11-30",
-  "gerado_em_utc": "2026-11-30T21:31:28+00:00",
+  "gerado_em_utc": "2026-11-30T22:23:45+00:00",
   "indicadores": 21,
   "ok": 19,
   "defasados": [
@@ -26,14 +26,29 @@
     }
   },
   "fontes_com_falha": {
-    "BCB PTAX": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-    "BCB Selic": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-    "BCB IPCA": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
     "CEPEA (NA) recentes": "RuntimeError: falha após 3 tentativas: 403 Client Error: Forbidden for url: https://www.noticiasagricolas.com.br/cotacoes/boi-gordo/boi-gordo-indicador-esalq-bmf",
     "Scot (NA)": "RuntimeError: falha após 3 tentativas: 403 Client Error: Forbidden for url: https://www.noticiasagricolas.com.br/cotacoes/boi-gordo/boi-gordo-scot-consultoria",
     "Datagro reposição (NA) recentes": "RuntimeError: falha após 3 tentativas: 403 Client Error: Forbidden for url: https://www.noticiasagricolas.com.br/cotacoes/boi-gordo/reposicao-nelore-macho"
   },
-  "revisoes": {},
+  "revisoes": {
+    "bitcoin": [
+      {
+        "data": "2026-11-13",
+        "antes": 68236.54,
+        "depois": 64113.26
+      },
+      {
+        "data": "2026-11-14",
+        "antes": 64118.79,
+        "depois": 64117.21
+      },
+      {
+        "data": "2026-11-17",
+        "antes": 64873.18,
+        "depois": 64873.19
+      }
+    ]
+  },
   "alertas_salto_diario": {
     "brent_spot": [
       {
@@ -57,9 +72,5 @@
       }
     ]
   },
-  "divergencias_ptax_olinda_vs_sgs1": [
-    {
-      "erro": "checagem SGS 1 indisponível: Expecting value: line 1 column 1 (char 0)"
-    }
-  ]
+  "divergencias_ptax_olinda_vs_sgs1": []
 }

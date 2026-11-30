@@ -47,35 +47,35 @@
   {
     "status": "ok",
     "atual": {
-      "data": "2026-11-27",
-      "valor": 176573.35,
-      "idade_dias": 3
+      "data": "2026-11-30",
+      "valor": 178348.24,
+      "idade_dias": 0
     },
     "d1": {
-      "data_ref": "2026-11-26",
-      "valor_ref": 176799.84,
-      "variacao": -0.12810531955231852,
+      "data_ref": "2026-11-27",
+      "valor_ref": 176573.35,
+      "variacao": 1.0051856636349665,
       "unidade_variacao": "%"
     },
     "m1": {
-      "alvo": "2026-10-27",
-      "data_ref": "2026-10-27",
-      "valor_ref": 175710.05,
-      "variacao": 0.49132078671654256,
+      "alvo": "2026-10-30",
+      "data_ref": "2026-10-30",
+      "valor_ref": 167921.8,
+      "variacao": 6.2091044760120395,
       "unidade_variacao": "%"
     },
     "ytd": {
       "alvo": "2025-12-31",
       "data_ref": "2025-12-30",
       "valor_ref": 161125.37,
-      "variacao": 9.5875528478228,
+      "variacao": 10.689111218177505,
       "unidade_variacao": "%"
     },
     "y1": {
-      "alvo": "2025-11-27",
-      "data_ref": "2025-11-27",
-      "valor_ref": 158359.76,
-      "variacao": 11.501400355746938,
+      "alvo": "2025-11-30",
+      "data_ref": "2025-11-28",
+      "valor_ref": 159072.13,
+      "variacao": 12.11784239011573,
       "unidade_variacao": "%"
     },
     "id": "ibovespa",
