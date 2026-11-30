@@ -137,19 +137,19 @@
   {
     "status": "ok",
     "atual": {
-      "data": "2026-11-29",
+      "data": "2026-11-30",
       "valor": 13.75,
-      "idade_dias": 1
+      "idade_dias": 0
     },
     "d1": {
-      "data_ref": "2026-11-28",
+      "data_ref": "2026-11-29",
       "valor_ref": 13.75,
       "variacao": 0.0,
       "unidade_variacao": "pb"
     },
     "m1": {
-      "alvo": "2026-10-29",
-      "data_ref": "2026-10-29",
+      "alvo": "2026-10-30",
+      "data_ref": "2026-10-30",
       "valor_ref": 13.75,
       "variacao": 0.0,
       "unidade_variacao": "pb"
@@ -162,8 +162,8 @@
       "unidade_variacao": "pb"
     },
     "y1": {
-      "alvo": "2025-11-29",
-      "data_ref": "2025-11-29",
+      "alvo": "2025-11-30",
+      "data_ref": "2025-11-30",
       "valor_ref": 15.0,
       "variacao": -125.0,
       "unidade_variacao": "pb"
@@ -272,19 +272,19 @@
   {
     "status": "ok",
     "atual": {
-      "data": "2026-11-25",
+      "data": "2026-11-27",
       "valor": 3.88,
-      "idade_dias": 5
+      "idade_dias": 3
     },
     "d1": {
-      "data_ref": "2026-11-24",
+      "data_ref": "2026-11-25",
       "valor_ref": 3.88,
       "variacao": 0.0,
       "unidade_variacao": "pb"
     },
     "m1": {
-      "alvo": "2026-10-25",
-      "data_ref": "2026-10-23",
+      "alvo": "2026-10-27",
+      "data_ref": "2026-10-27",
       "valor_ref": 3.88,
       "variacao": 0.0,
       "unidade_variacao": "pb"
@@ -297,8 +297,8 @@
       "unidade_variacao": "pb"
     },
     "y1": {
-      "alvo": "2025-11-25",
-      "data_ref": "2025-11-25",
+      "alvo": "2025-11-27",
+      "data_ref": "2025-11-26",
       "valor_ref": 3.88,
       "variacao": 0.0,
       "unidade_variacao": "pb"
@@ -317,19 +317,19 @@
   {
     "status": "ok",
     "atual": {
-      "data": "2026-11-25",
+      "data": "2026-11-27",
       "valor": 4.0,
-      "idade_dias": 5
+      "idade_dias": 3
     },
     "d1": {
-      "data_ref": "2026-11-24",
+      "data_ref": "2026-11-25",
       "valor_ref": 4.0,
       "variacao": 0.0,
       "unidade_variacao": "pb"
     },
     "m1": {
-      "alvo": "2026-10-25",
-      "data_ref": "2026-10-23",
+      "alvo": "2026-10-27",
+      "data_ref": "2026-10-27",
       "valor_ref": 4.0,
       "variacao": 0.0,
       "unidade_variacao": "pb"
@@ -342,8 +342,8 @@
       "unidade_variacao": "pb"
     },
     "y1": {
-      "alvo": "2025-11-25",
-      "data_ref": "2025-11-25",
+      "alvo": "2025-11-27",
+      "data_ref": "2025-11-26",
       "valor_ref": 4.0,
       "variacao": 0.0,
       "unidade_variacao": "pb"
@@ -362,19 +362,19 @@
   {
     "status": "ok",
     "atual": {
-      "data": "2026-11-25",
+      "data": "2026-11-27",
       "valor": 3.75,
-      "idade_dias": 5
+      "idade_dias": 3
     },
     "d1": {
-      "data_ref": "2026-11-24",
+      "data_ref": "2026-11-25",
       "valor_ref": 3.75,
       "variacao": 0.0,
       "unidade_variacao": "pb"
     },
     "m1": {
-      "alvo": "2026-10-25",
-      "data_ref": "2026-10-23",
+      "alvo": "2026-10-27",
+      "data_ref": "2026-10-27",
       "valor_ref": 3.75,
       "variacao": 0.0,
       "unidade_variacao": "pb"
@@ -387,8 +387,8 @@
       "unidade_variacao": "pb"
     },
     "y1": {
-      "alvo": "2025-11-25",
-      "data_ref": "2025-11-25",
+      "alvo": "2025-11-27",
+      "data_ref": "2025-11-26",
       "valor_ref": 3.75,
       "variacao": 0.0,
       "unidade_variacao": "pb"
