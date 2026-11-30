@@ -1,9 +1,12 @@
 {
-  "data_referencia": "2026-11-29",
-  "gerado_em_utc": "2026-11-29T19:01:40+00:00",
+  "data_referencia": "2026-11-30",
+  "gerado_em_utc": "2026-11-30T08:49:00+00:00",
   "indicadores": 21,
-  "ok": 20,
-  "defasados": [],
+  "ok": 18,
+  "defasados": [
+    "sp500",
+    "ouro_gld"
+  ],
   "ausentes": [
     "brent_futuro"
   ],
@@ -35,22 +38,12 @@
     ],
     "bezerro_to": [
       {
-        "de": "2026-10-29",
-        "para": "2026-10-30",
-        "variacao_pct": -11.06
-      },
-      {
         "de": "2026-11-03",
         "para": "2026-11-04",
         "variacao_pct": 14.55
       }
     ],
     "rel_bezerro_boi_to": [
-      {
-        "de": "2026-10-29",
-        "para": "2026-10-30",
-        "variacao_pct": -11.06
-      },
       {
         "de": "2026-11-03",
         "para": "2026-11-04",
