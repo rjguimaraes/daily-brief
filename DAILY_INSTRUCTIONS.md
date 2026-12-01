@@ -24,6 +24,29 @@ Lido pela tarefa agendada antes de cada edição. Mudou uma preferência? Atuali
 - Modelo de referência (estrutura, tom, nível de verificação): a edição de teste de 10/10/2026,
   link em `editions/index.jsonl`.
 
+## Repetições a pedido (temporário, pedido de 01/12/2026)
+O leitor não leu o Aprenda de 27, 28 e 29/11 nem o Español, a Ideia de Negócio e Ideias & Perspectivas de 27 a 30/11.
+Nas próximas edições, essas seções são **repetidas**, uma edição de origem por dia, nesta fila:
+
+| Edição | Aprenda | Español, Ideia de Negócio, Ideias & Perspectivas |
+| --- | --- | --- |
+| 02/12 (qua) | de 27/11 (bipolaridade 3/3, crise) | de 27/11 |
+| 03/12 (qui) | de 28/11 (rios voadores) | de 28/11 |
+| 04/12 (sex) | de 29/11 (estoicismo) | de 29/11 |
+| 05/12 (sáb) | normal (novo) | de 30/11 (Weekly: as 5 leituras) |
+| 06/12 em diante | normal | normal |
+
+- Copiar a seção de `editions/AAAA-MM-DD.md` da data de origem, sem reescrever, com o título acrescido de
+  "(repetição de DD/MM, a pedido)". Conferir que os links ainda abrem; trocar ou marcar o que quebrou.
+- Noticia de Paraguay: repetir se ainda for relevante e sem fato muito novo; senão, trazer notícia nova (como em
+  19–22/11). O repaso do Miniejercicio pode ficar como estava.
+- Registrar as repetições nos `memory/*.jsonl` com o campo `repeticao_de` (como em `espanhol.jsonl`, 24–27/11).
+  Repetição não conta como tema novo no rodízio de arquétipos nem na trilha.
+- A progressão do Español retoma em 06/12 a partir de 01/12 (próximo: ir a + infinitivo ou acabar por / terminar de).
+- As demais seções (Painel, Clima, Radar, Hoje em 3 pontos, Conhecimento Rápido) seguem normais e novas.
+- Dizer no status da edição quais seções são repetição.
+- Depois de 05/12, apagar esta seção.
+
 ## Ordem de trabalho
 1. `git pull`. Ler: `memory/perfil.md`, `memory/criterios_conteudo.md`, os `memory/*.jsonl`
    (últimos 30 dias), `config/indicators.yaml`.
