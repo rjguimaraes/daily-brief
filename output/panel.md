@@ -2,12 +2,12 @@
 
 | Indicador | Atual | vs. dia anterior | vs. ~1 mês | YTD | vs. ~1 ano | Leitura |
 | --- | --- | --- | --- | --- | --- | --- |
-| USD/BRL PTAX venda | 5,5501 R$/US$ (30/11/26) | +0,1% | +2,4% | +0,9% | +4,1% |  |
+| USD/BRL PTAX venda | 5,5686 R$/US$ (01/12/26) | +0,3% | +2,7% | +1,2% | +4,1% |  |
 | Ibovespa | 178.348 pontos (30/11/26) | +1,0% | +6,2% | +10,7% | +12,1% |  |
 | S&P 500 | 7.345 pontos (30/11/26) | +0,6% | −3,1% | +7,3% | +7,2% |  |
 | Selic-meta | 13,75 % a.a. (01/12/26) | 0 pb | 0 pb | −125 pb | −125 pb |  |
 | IPCA acumulado em 12 meses | 4,63 %; no mês +0,14% (out/26) | +5 pb | +5 pb | +37 pb | −5 pb | Série mensal: "vs. dia anterior" e "vs. ~1 mês" comparam com o mês anterior. |
-| Fed Funds intervalo-alvo | 3,75–4,00 % a.a., efetiva 3,88% (27/11/26) | 0 pb | 0 pb | +25 pb | 0 pb |  |
+| Fed Funds intervalo-alvo | 3,75–4,00 % a.a., efetiva 3,89% (30/11/26) | 0 pb | 0 pb | +25 pb | 0 pb |  |
 | Treasury 10 anos | 4,93 % a.a. (30/11/26) | −1 pb | −1 pb | +75 pb | +91 pb |  |
 | Brent spot (Europe Brent FOB) | 91,80 US$/barril (24/11/26) | +0,7% | −28,4% | +49,6% | +41,6% |  |
 | Brent futuro (1º vencimento) | ausente[1] | — | — | — | — | |
@@ -17,7 +17,7 @@
 | Boi comum GO Região Sul (Scot, bruto à vista) | 381,00 R$/@ (27/11/26) | 0,0% | +4,7% | —[2] | —[2] |  |
 | Boi comum TO Sul (Scot, bruto à vista) | 383,00 R$/@ (27/11/26) | 0,0% | +5,5% | —[3] | —[3] |  |
 | Bezerro MS (Indicador CEPEA/ESALQ) | 3.678,51 R$/cabeça (30/11/26) | +0,1% | +3,0% | +20,0% | +21,4% |  |
-| Bezerro Nelore TO (Datagro, estado) | 19,13 R$/kg vivo (27/11/26) | +3,9% | +2,1% | +23,6% | +26,9% |  |
+| Bezerro Nelore TO (Datagro, estado) | 18,89 R$/kg vivo (30/11/26) | −1,3% | +17,5% | +22,0% | +26,6% |  |
 | Ágio do bezerro TO (@ de bezerro ÷ @ de boi TO Sul) | 1,50 × (27/11/26) | +3,9% | −3,2% | —[4] | —[4] | Quantas arrobas de boi valem uma arroba de bezerro. Maior = melhor para quem vende bezerro (criador). |
 | Relação de troca CEPEA (@ de boi SP por bezerro MS) | 9,24 @/bezerro (30/11/26) | +0,1% | +0,8% | −3,8% | −2,0% | Menor = melhor para quem compra bezerro (terminador); maior = melhor para quem vende (criador). |
 | Fertilizantes — índice Banco Mundial (ureia, DAP, TSP, KCl, rocha fosfática) | 148,2 pontos (2010 = 100) (out/26) | +0,8% | +0,8% | +11,5% | +6,2% | Preço internacional em dólar, mensal; o adubo no Brasil segue este índice com defasagem, câmbio e frete. |

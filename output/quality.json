@@ -1,6 +1,6 @@
 {
   "data_referencia": "2026-12-01",
-  "gerado_em_utc": "2026-12-01T08:51:18+00:00",
+  "gerado_em_utc": "2026-12-01T16:59:12+00:00",
   "indicadores": 21,
   "ok": 20,
   "defasados": [],
@@ -24,9 +24,7 @@
     }
   },
   "fontes_com_falha": {
-    "CEPEA (NA) recentes": "RuntimeError: falha após 3 tentativas: 403 Client Error: Forbidden for url: https://www.noticiasagricolas.com.br/cotacoes/boi-gordo/boi-gordo-indicador-esalq-bmf",
-    "Scot (NA)": "RuntimeError: falha após 3 tentativas: 403 Client Error: Forbidden for url: https://www.noticiasagricolas.com.br/cotacoes/boi-gordo/boi-gordo-scot-consultoria",
-    "Datagro reposição (NA) recentes": "RuntimeError: falha após 3 tentativas: 403 Client Error: Forbidden for url: https://www.noticiasagricolas.com.br/cotacoes/boi-gordo/reposicao-nelore-macho"
+    "Tesouro EUA": "RuntimeError: falha após 3 tentativas: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page=&_format=csv"
   },
   "revisoes": {},
   "alertas_salto_diario": {
