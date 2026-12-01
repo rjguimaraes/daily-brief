@@ -1,18 +1,18 @@
-**Painel — referência 30/11/26** · comparativos ancorados na data de cada observação
+**Painel — referência 01/12/26** · comparativos ancorados na data de cada observação
 
 | Indicador | Atual | vs. dia anterior | vs. ~1 mês | YTD | vs. ~1 ano | Leitura |
 | --- | --- | --- | --- | --- | --- | --- |
 | USD/BRL PTAX venda | 5,5501 R$/US$ (30/11/26) | +0,1% | +2,4% | +0,9% | +4,1% |  |
 | Ibovespa | 178.348 pontos (30/11/26) | +1,0% | +6,2% | +10,7% | +12,1% |  |
-| S&P 500 | 7.297 pontos (27/11/26) | +1,6% | −5,5% | +6,6% | +7,1% |  |
-| Selic-meta | 13,75 % a.a. (30/11/26) | 0 pb | 0 pb | −125 pb | −125 pb |  |
+| S&P 500 | 7.345 pontos (30/11/26) | +0,6% | −3,1% | +7,3% | +7,2% |  |
+| Selic-meta | 13,75 % a.a. (01/12/26) | 0 pb | 0 pb | −125 pb | −125 pb |  |
 | IPCA acumulado em 12 meses | 4,63 %; no mês +0,14% (out/26) | +5 pb | +5 pb | +37 pb | −5 pb | Série mensal: "vs. dia anterior" e "vs. ~1 mês" comparam com o mês anterior. |
 | Fed Funds intervalo-alvo | 3,75–4,00 % a.a., efetiva 3,88% (27/11/26) | 0 pb | 0 pb | +25 pb | 0 pb |  |
 | Treasury 10 anos | 4,93 % a.a. (30/11/26) | −1 pb | −1 pb | +75 pb | +91 pb |  |
 | Brent spot (Europe Brent FOB) | 91,80 US$/barril (24/11/26) | +0,7% | −28,4% | +49,6% | +41,6% |  |
 | Brent futuro (1º vencimento) | ausente[1] | — | — | — | — | |
-| Ouro — ETF GLD (SPDR Gold Shares) | 327,45 US$/cota (25/11/26 defasado) | +0,6% | −10,7% | −17,4% | −13,8% |  |
-| Bitcoin | 59.939 US$ (29/11/26) | +1,1% | −22,9% | −31,5% | −34,0% |  |
+| Ouro — ETF GLD (SPDR Gold Shares) | 332,15 US$/cota (30/11/26) | −0,7% | −6,6% | −16,2% | −14,4% |  |
+| Bitcoin | 59.540 US$ (30/11/26) | −0,7% | −22,9% | −32,0% | −34,1% |  |
 | Boi gordo SP (Indicador CEPEA/ESALQ) | 398,10 R$/@ (30/11/26) | −0,0% | +2,1% | +24,7% | +23,8% |  |
 | Boi comum GO Região Sul (Scot, bruto à vista) | 381,00 R$/@ (27/11/26) | 0,0% | +4,7% | —[2] | —[2] |  |
 | Boi comum TO Sul (Scot, bruto à vista) | 383,00 R$/@ (27/11/26) | 0,0% | +5,5% | —[3] | —[3] |  |
