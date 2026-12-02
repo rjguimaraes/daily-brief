@@ -3,7 +3,7 @@
 | Indicador | Atual | vs. dia anterior | vs. ~1 mês | YTD | vs. ~1 ano | Leitura |
 | --- | --- | --- | --- | --- | --- | --- |
 | USD/BRL PTAX venda | 5,5686 R$/US$ (01/12/26) | +0,3% | +2,7% | +1,2% | +4,1% |  |
-| Ibovespa | 178.348 pontos (30/11/26) | +1,0% | +6,2% | +10,7% | +12,1% |  |
+| Ibovespa | 174.631 pontos (01/12/26) | −2,1% | +4,0% | +8,4% | +10,1% |  |
 | S&P 500 | 7.345 pontos (30/11/26) | +0,6% | −3,1% | +7,3% | +7,2% |  |
 | Selic-meta | 13,75 % a.a. (01/12/26) | 0 pb | 0 pb | −125 pb | −125 pb |  |
 | IPCA acumulado em 12 meses | 4,63 %; no mês +0,14% (out/26) | +5 pb | +5 pb | +37 pb | −5 pb | Série mensal: "vs. dia anterior" e "vs. ~1 mês" comparam com o mês anterior. |
@@ -12,7 +12,7 @@
 | Brent spot (Europe Brent FOB) | 91,80 US$/barril (24/11/26) | +0,7% | −28,4% | +49,6% | +41,6% |  |
 | Brent futuro (1º vencimento) | ausente[1] | — | — | — | — | |
 | Ouro — ETF GLD (SPDR Gold Shares) | 332,15 US$/cota (30/11/26) | −0,7% | −6,6% | −16,2% | −14,4% |  |
-| Bitcoin | 59.540 US$ (30/11/26) | −0,7% | −22,9% | −32,0% | −34,1% |  |
+| Bitcoin | 59.627 US$ (01/12/26) | +0,1% | −23,8% | −31,9% | −30,9% |  |
 | Boi gordo SP (Indicador CEPEA/ESALQ) | 398,10 R$/@ (30/11/26) | −0,0% | +2,1% | +24,7% | +23,8% |  |
 | Boi comum GO Região Sul (Scot, bruto à vista) | 381,00 R$/@ (27/11/26) | 0,0% | +4,7% | —[2] | —[2] |  |
 | Boi comum TO Sul (Scot, bruto à vista) | 383,00 R$/@ (27/11/26) | 0,0% | +5,5% | —[3] | —[3] |  |
