@@ -3,10 +3,10 @@
     "ok": true,
     "series": {
       "ptax_venda": {
-        "novos": 0,
+        "novos": 1,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 13
+        "recebidos": 14
       }
     }
   },
@@ -42,10 +42,10 @@
     "ok": true,
     "series": {
       "ibovespa": {
-        "novos": 0,
+        "novos": 1,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 228
+        "recebidos": 229
       }
     }
   },
@@ -53,10 +53,10 @@
     "ok": true,
     "series": {
       "sp500": {
-        "novos": 0,
+        "novos": 1,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 12
+        "recebidos": 13
       }
     }
   },
@@ -64,22 +64,22 @@
     "ok": true,
     "series": {
       "fed_funds_efetiva": {
-        "novos": 0,
+        "novos": 1,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 12
+        "recebidos": 13
       },
       "fed_funds_alvo_sup": {
-        "novos": 0,
+        "novos": 1,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 12
+        "recebidos": 13
       },
       "fed_funds_alvo_inf": {
-        "novos": 0,
+        "novos": 1,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 12
+        "recebidos": 13
       }
     }
   },
@@ -91,10 +91,10 @@
     "ok": true,
     "series": {
       "brent_spot": {
-        "novos": 0,
+        "novos": 5,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 9
+        "recebidos": 14
       }
     }
   },
@@ -113,10 +113,10 @@
     "ok": true,
     "series": {
       "fertilizantes_bm": {
-        "novos": 0,
+        "novos": 1,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 15
+        "recebidos": 16
       }
     }
   },
