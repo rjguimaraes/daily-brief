@@ -37,6 +37,13 @@ class BrentFuturo(unittest.TestCase):
         txt = chart(stamps, closes, ts(2026, 11, 25, 17, ), ts(2026, 11, 25, 17))
         self.assertEqual(col.parse_yahoo_chart(txt)[-1], (date(2026, 11, 25), 92.5))
 
+    def test_coleta_a_tarde(self):
+        # caso real de 04/12/2026: barra de 04/12 às 00h de NY, última negociação às 14h25,
+        # período "regular" do Yahoo até 23h59; o valor é intradiário e não entra
+        stamps = [ts(2026, 12, 3), ts(2026, 12, 4)]
+        txt = chart(stamps, [92.94, 91.49], ts(2026, 12, 4, 14), ts(2026, 12, 4, 23))
+        self.assertEqual(col.parse_yahoo_chart(txt), [(date(2026, 12, 3), 92.94)])
+
     def test_barra_marcada_na_noite_anterior(self):
         txt = chart([ts(2026, 11, 23, 18)], [90.0], ts(2026, 11, 25, 18), ts(2026, 11, 25, 17))
         self.assertEqual(col.parse_yahoo_chart(txt), [(date(2026, 11, 24), 90.0)])

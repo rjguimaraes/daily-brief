@@ -444,16 +444,20 @@ def parse_yahoo_chart(text: str) -> Points:
         return (dt + timedelta(hours=12)).date() if dt.hour >= 12 else dt.date()
 
     pts: dict[date, float] = {}
+    last_ts = None
     for ts, c in zip(res["timestamp"], closes):
         if c is None:
             continue
         pts[day_of(ts)] = round(float(c), 2)
+        last_ts = ts
     rmt = meta.get("regularMarketTime")
     end = ((meta.get("currentTradingPeriod") or {}).get("regular") or {}).get("end")
-    if pts and rmt and end and rmt < end:
-        last = max(pts)
-        if last == day_of(rmt):
-            del pts[last]   # pregão aberto: valor intradiário, não fechamento
+    # Pregão em curso: a última barra começou antes da última negociação e o período ainda
+    # não fechou, então o "fechamento" dela é o preço intradiário. Compara os timestamps
+    # crus (04/12/2026: day_of(rmt) às 14h25 de NY caía no dia seguinte e o valor das 16h25
+    # de Brasília entrou como fechamento).
+    if pts and rmt and end and last_ts is not None and last_ts <= rmt < end:
+        del pts[day_of(last_ts)]
     return sorted(pts.items())
 
 
