@@ -495,8 +495,39 @@
     "periodicidade": null
   },
   {
-    "status": "ausente",
-    "motivo": "série sem observações até a data de referência",
+    "status": "ok",
+    "atual": {
+      "data": "2026-12-04",
+      "valor": 91.49,
+      "idade_dias": 0
+    },
+    "d1": {
+      "data_ref": "2026-12-03",
+      "valor_ref": 92.94,
+      "variacao": -1.5601463309662167,
+      "unidade_variacao": "%"
+    },
+    "m1": {
+      "alvo": "2026-11-04",
+      "data_ref": "2026-11-04",
+      "valor_ref": 94.62,
+      "variacao": -3.307968716973164,
+      "unidade_variacao": "%"
+    },
+    "ytd": {
+      "alvo": "2025-12-31",
+      "data_ref": "2025-12-31",
+      "valor_ref": 60.85,
+      "variacao": 50.35332785538207,
+      "unidade_variacao": "%"
+    },
+    "y1": {
+      "alvo": "2025-12-04",
+      "data_ref": "2025-12-04",
+      "valor_ref": 63.26,
+      "variacao": 44.625355674992086,
+      "unidade_variacao": "%"
+    },
     "id": "brent_futuro",
     "nome": "Brent futuro (1º vencimento)",
     "unidade": "US$/barril",
@@ -646,21 +677,21 @@
   {
     "status": "ok",
     "atual": {
-      "data": "2026-12-02",
-      "valor": 381.0,
-      "idade_dias": 2
+      "data": "2026-12-03",
+      "valor": 383.0,
+      "idade_dias": 1
     },
     "d1": {
-      "data_ref": "2026-12-01",
+      "data_ref": "2026-12-02",
       "valor_ref": 381.0,
-      "variacao": 0.0,
+      "variacao": 0.5249343832020914,
       "unidade_variacao": "%"
     },
     "m1": {
-      "alvo": "2026-11-02",
-      "data_ref": "2026-10-30",
+      "alvo": "2026-11-03",
+      "data_ref": "2026-11-03",
       "valor_ref": 366.0,
-      "variacao": 4.098360655737698,
+      "variacao": 4.644808743169393,
       "unidade_variacao": "%"
     },
     "ytd": {
@@ -668,7 +699,7 @@
       "motivo": "histórico começa em 2026-10-08"
     },
     "y1": {
-      "alvo": "2025-12-02",
+      "alvo": "2025-12-03",
       "motivo": "histórico começa em 2026-10-08"
     },
     "id": "boi_comum_go_sul",
@@ -685,21 +716,21 @@
   {
     "status": "ok",
     "atual": {
-      "data": "2026-12-02",
+      "data": "2026-12-03",
       "valor": 388.0,
-      "idade_dias": 2
+      "idade_dias": 1
     },
     "d1": {
-      "data_ref": "2026-12-01",
-      "valor_ref": 386.0,
-      "variacao": 0.5181347150259086,
+      "data_ref": "2026-12-02",
+      "valor_ref": 388.0,
+      "variacao": 0.0,
       "unidade_variacao": "%"
     },
     "m1": {
-      "alvo": "2026-11-02",
-      "data_ref": "2026-10-30",
-      "valor_ref": 363.0,
-      "variacao": 6.887052341597788,
+      "alvo": "2026-11-03",
+      "data_ref": "2026-11-03",
+      "valor_ref": 366.0,
+      "variacao": 6.0109289617486406,
       "unidade_variacao": "%"
     },
     "ytd": {
@@ -707,7 +738,7 @@
       "motivo": "histórico começa em 2026-10-08"
     },
     "y1": {
-      "alvo": "2025-12-02",
+      "alvo": "2025-12-03",
       "motivo": "histórico começa em 2026-10-08"
     },
     "id": "boi_comum_to_sul",
@@ -814,21 +845,21 @@
   {
     "status": "ok",
     "atual": {
-      "data": "2026-12-02",
-      "valor": 1.4528350515463915,
-      "idade_dias": 2
+      "data": "2026-12-03",
+      "valor": 1.5943298969072166,
+      "idade_dias": 1
     },
     "d1": {
-      "data_ref": "2026-12-01",
-      "valor_ref": 1.5,
-      "variacao": -3.1443298969072386,
+      "data_ref": "2026-12-02",
+      "valor_ref": 1.4528350515463915,
+      "variacao": 9.739222990952667,
       "unidade_variacao": "%"
     },
     "m1": {
-      "alvo": "2026-11-02",
-      "data_ref": "2026-10-30",
-      "valor_ref": 1.3289256198347106,
-      "variacao": 9.324030620095392,
+      "alvo": "2026-11-03",
+      "data_ref": "2026-11-03",
+      "valor_ref": 1.318032786885246,
+      "variacao": 20.962840436990305,
       "unidade_variacao": "%"
     },
     "ytd": {
@@ -836,7 +867,7 @@
       "motivo": "histórico começa em 2026-10-08"
     },
     "y1": {
-      "alvo": "2025-12-02",
+      "alvo": "2025-12-03",
       "motivo": "histórico começa em 2026-10-08"
     },
     "id": "rel_bezerro_boi_to",
