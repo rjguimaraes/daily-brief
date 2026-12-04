@@ -13,16 +13,16 @@
 | Brent futuro (1º vencimento) | ausente[1] | — | — | — | — | |
 | Ouro — ETF GLD (SPDR Gold Shares) | 342,82 US$/cota (03/12/26) | +2,2% | −4,6% | −13,5% | −11,4% |  |
 | Bitcoin | 52.753 US$ (03/12/26) | −10,4% | −31,8% | −39,7% | −43,6% |  |
-| Boi gordo SP (Indicador CEPEA/ESALQ) | 397,80 R$/@ (02/12/26) | +0,1% | +2,0% | +24,6% | +23,6% |  |
-| Boi comum GO Região Sul (Scot, bruto à vista) | 381,00 R$/@ (01/12/26) | 0,0% | +4,1% | —[2] | —[2] |  |
-| Boi comum TO Sul (Scot, bruto à vista) | 386,00 R$/@ (01/12/26) | +0,5% | +6,3% | —[3] | —[3] |  |
-| Bezerro MS (Indicador CEPEA/ESALQ) | 3.682,36 R$/cabeça (02/12/26) | +0,1% | +3,1% | +20,1% | +20,3% |  |
-| Bezerro Nelore TO (Datagro, estado) | 18,79 R$/kg vivo (02/12/26) | −2,6% | +16,9% | +21,4% | +29,6% |  |
-| Ágio do bezerro TO (@ de bezerro ÷ @ de boi TO Sul) | 1,50 × (01/12/26) | +1,6% | +12,9% | —[4] | —[4] | Quantas arrobas de boi valem uma arroba de bezerro. Maior = melhor para quem vende bezerro (criador). |
-| Relação de troca CEPEA (@ de boi SP por bezerro MS) | 9,26 @/bezerro (02/12/26) | +0,0% | +1,0% | −3,6% | −2,7% | Menor = melhor para quem compra bezerro (terminador); maior = melhor para quem vende (criador). |
+| Boi gordo SP (Indicador CEPEA/ESALQ) | 397,70 R$/@ (03/12/26) | −0,0% | +2,0% | +24,6% | +23,8% |  |
+| Boi comum GO Região Sul (Scot, bruto à vista) | 381,00 R$/@ (02/12/26) | 0,0% | +4,1% | —[2] | —[2] |  |
+| Boi comum TO Sul (Scot, bruto à vista) | 388,00 R$/@ (02/12/26) | +0,5% | +6,9% | —[3] | —[3] |  |
+| Bezerro MS (Indicador CEPEA/ESALQ) | 3.680,52 R$/cabeça (03/12/26) | −0,0% | +3,1% | +20,0% | +20,2% |  |
+| Bezerro Nelore TO (Datagro, estado) | 20,62 R$/kg vivo (03/12/26) | +9,7% | +28,2% | +33,2% | +42,1% |  |
+| Ágio do bezerro TO (@ de bezerro ÷ @ de boi TO Sul) | 1,45 × (02/12/26) | −3,1% | +9,3% | —[4] | —[4] | Quantas arrobas de boi valem uma arroba de bezerro. Maior = melhor para quem vende bezerro (criador). |
+| Relação de troca CEPEA (@ de boi SP por bezerro MS) | 9,25 @/bezerro (03/12/26) | −0,0% | +1,1% | −3,7% | −2,9% | Menor = melhor para quem compra bezerro (terminador); maior = melhor para quem vende (criador). |
 | Fertilizantes — índice Banco Mundial (ureia, DAP, TSP, KCl, rocha fosfática) | 139,9 pontos (2010 = 100) (nov/26) | −5,6% | −5,6% | +5,3% | −0,4% | Preço internacional em dólar, mensal; o adubo no Brasil segue este índice com defasagem, câmbio e frete. |
-| Soja Paranaguá (Indicador CEPEA/ESALQ) | 166,14 R$/sc 60 kg (02/12/26) | +1,3% | +4,6% | +17,8% | +17,0% |  |
-| Milho (Indicador CEPEA/ESALQ, Campinas) | 67,67 R$/sc 60 kg (02/12/26) | +0,3% | +3,1% | −2,6% | −2,7% |  |
+| Soja Paranaguá (Indicador CEPEA/ESALQ) | 165,91 R$/sc 60 kg (03/12/26) | −0,1% | +4,2% | +17,7% | +17,5% |  |
+| Milho (Indicador CEPEA/ESALQ, Campinas) | 67,28 R$/sc 60 kg (03/12/26) | −0,6% | +1,6% | −3,2% | −3,8% |  |
 
 Notas:
 1. Brent futuro (1º vencimento): série sem observações até a data de referência
