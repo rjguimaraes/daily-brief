@@ -166,13 +166,13 @@
         "recebidos": 10
       },
       "boi_comum_go_sul": {
-        "novos": 1,
+        "novos": 0,
         "revisados": [],
         "futuros_descartados": 0,
         "recebidos": 1
       },
       "boi_comum_to_sul": {
-        "novos": 1,
+        "novos": 0,
         "revisados": [],
         "futuros_descartados": 0,
         "recebidos": 1
@@ -184,10 +184,10 @@
         "recebidos": 10
       },
       "brent_futuro": {
-        "novos": 504,
+        "novos": 0,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 504
+        "recebidos": 503
       }
     }
   }
