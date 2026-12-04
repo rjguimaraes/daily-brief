@@ -1,6 +1,6 @@
 {
   "data_brt": "2026-12-04",
-  "gerado_em": "2026-12-04T16:36-03:00",
+  "gerado_em": "2026-12-04T16:53-03:00",
   "titulo": "Painel atualizado — 04/12/2026",
   "novos": 506,
   "datas_agro": {
@@ -13,7 +13,7 @@
     "Relação de troca CEPEA (@ de boi SP por bezerro MS)": "03/12",
     "Soja Paranaguá (Indicador CEPEA/ESALQ)": "03/12",
     "Milho (Indicador CEPEA/ESALQ, Campinas)": "03/12",
-    "Brent futuro (1º vencimento)": "04/12"
+    "Brent futuro (1º vencimento)": "03/12"
   },
   "pdf": "output/painel_agro.pdf",
   "email_enviado": false
