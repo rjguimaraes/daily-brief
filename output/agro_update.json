@@ -1,21 +1,20 @@
 {
-  "data_brt": "2026-12-04",
-  "gerado_em": "2026-12-04T16:53-03:00",
-  "titulo": "Painel atualizado — 04/12/2026",
-  "novos": 506,
+  "data_brt": "2026-12-05",
+  "gerado_em": "2026-12-05T03:14-03:00",
+  "titulo": "Painel atualizado — 05/12/2026",
+  "novos": 5,
   "datas_agro": {
-    "Boi gordo SP (Indicador CEPEA/ESALQ)": "03/12",
+    "Boi gordo SP (Indicador CEPEA/ESALQ)": "04/12",
     "Boi comum GO Região Sul (Scot, bruto à vista)": "03/12",
     "Boi comum TO Sul (Scot, bruto à vista)": "03/12",
-    "Bezerro MS (Indicador CEPEA/ESALQ)": "03/12",
-    "Bezerro Nelore TO (Datagro, estado)": "03/12",
+    "Bezerro MS (Indicador CEPEA/ESALQ)": "04/12",
+    "Bezerro Nelore TO (Datagro, estado)": "04/12",
     "Ágio do bezerro TO (@ de bezerro ÷ @ de boi TO Sul)": "03/12",
-    "Relação de troca CEPEA (@ de boi SP por bezerro MS)": "03/12",
-    "Soja Paranaguá (Indicador CEPEA/ESALQ)": "03/12",
-    "Milho (Indicador CEPEA/ESALQ, Campinas)": "03/12",
+    "Relação de troca CEPEA (@ de boi SP por bezerro MS)": "04/12",
+    "Soja Paranaguá (Indicador CEPEA/ESALQ)": "04/12",
+    "Milho (Indicador CEPEA/ESALQ, Campinas)": "04/12",
     "Brent futuro (1º vencimento)": "03/12"
   },
   "pdf": "output/painel_agro.pdf",
-  "email_enviado": true,
-  "email_id": "1a2435efcda80469"
+  "email_enviado": false
 }
