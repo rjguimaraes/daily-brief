@@ -3,15 +3,15 @@
     "local": "Fazenda Laçada — Quirinópolis (GO)",
     "lat": -18.7215,
     "lon": -50.4246,
-    "gerado_em": "2026-12-05T03:13-03:00",
+    "gerado_em": "2026-12-05T12:44-03:00",
     "recente": {
       "tipo": "estimativa de modelo (Open-Meteo), não estação",
-      "ultimos_7_dias_mm": 20.1,
-      "ultimos_30_dias_mm": 140.9,
+      "ultimos_7_dias_mm": 20.4,
+      "ultimos_30_dias_mm": 141.2,
       "dias_com_chuva_7d": 5,
       "dias_com_chuva_30d": 21,
       "dias_consecutivos_sem_chuva": 0,
-      "mes_ate_ontem_mm": 11.4,
+      "mes_ate_ontem_mm": 11.7,
       "periodo_mes": "2026-12-01 a 2026-12-04"
     },
     "climatologia": {
@@ -22,67 +22,67 @@
     "previsao_7d": {
       "tipo": "previsão de modelo numérico (Open-Meteo, best match)",
       "periodo": "2026-12-05 a 2026-12-11",
-      "acumulado_mm": 124.4,
-      "dias_com_chuva": 6,
-      "tmax_max": 30.6,
-      "tmin_min": 22.5,
-      "et0_mm": 27.4,
+      "acumulado_mm": 109.9,
+      "dias_com_chuva": 7,
+      "tmax_max": 30.8,
+      "tmin_min": 21.9,
+      "et0_mm": 28.0,
       "dias": [
         {
           "data": "2026-12-05",
-          "chuva_mm": 25.4,
-          "prob_pct": 94,
-          "tmax": 29.5,
-          "tmin": 23.7,
-          "et0_mm": 3.99
+          "chuva_mm": 4.3,
+          "prob_pct": 71,
+          "tmax": 29.1,
+          "tmin": 23.4,
+          "et0_mm": 4.06
         },
         {
           "data": "2026-12-06",
-          "chuva_mm": 32.1,
-          "prob_pct": 98,
-          "tmax": 30.4,
-          "tmin": 23.4,
-          "et0_mm": 3.98
+          "chuva_mm": 31.1,
+          "prob_pct": 95,
+          "tmax": 28.4,
+          "tmin": 23.0,
+          "et0_mm": 3.36
         },
         {
           "data": "2026-12-07",
-          "chuva_mm": 24.6,
-          "prob_pct": 94,
-          "tmax": 28.5,
-          "tmin": 23.1,
-          "et0_mm": 3.76
+          "chuva_mm": 26.4,
+          "prob_pct": 99,
+          "tmax": 27.5,
+          "tmin": 22.5,
+          "et0_mm": 2.59
         },
         {
           "data": "2026-12-08",
-          "chuva_mm": 20.4,
-          "prob_pct": 97,
-          "tmax": 28.7,
-          "tmin": 23.2,
-          "et0_mm": 4.12
+          "chuva_mm": 16.5,
+          "prob_pct": 99,
+          "tmax": 29.0,
+          "tmin": 22.5,
+          "et0_mm": 4.34
         },
         {
           "data": "2026-12-09",
-          "chuva_mm": 5.1,
-          "prob_pct": 80,
-          "tmax": 30.6,
-          "tmin": 22.5,
-          "et0_mm": 4.24
+          "chuva_mm": 4.2,
+          "prob_pct": 82,
+          "tmax": 30.8,
+          "tmin": 22.1,
+          "et0_mm": 4.98
         },
         {
           "data": "2026-12-10",
-          "chuva_mm": 16.2,
-          "prob_pct": 85,
-          "tmax": 30.4,
-          "tmin": 23.6,
-          "et0_mm": 3.81
+          "chuva_mm": 17.8,
+          "prob_pct": 86,
+          "tmax": 30.6,
+          "tmin": 21.9,
+          "et0_mm": 4.08
         },
         {
           "data": "2026-12-11",
-          "chuva_mm": 0.6,
-          "prob_pct": 74,
-          "tmax": 30.4,
+          "chuva_mm": 9.6,
+          "prob_pct": 86,
+          "tmax": 30.2,
           "tmin": 23.4,
-          "et0_mm": 3.55
+          "et0_mm": 4.56
         }
       ]
     }
@@ -91,7 +91,7 @@
     "local": "Fazenda Laçada Lagoa Azul — Pium/Lagoa da Confusão (TO)",
     "lat": -10.29775,
     "lon": -49.79627,
-    "gerado_em": "2026-12-05T03:13-03:00",
+    "gerado_em": "2026-12-05T12:44-03:00",
     "recente": {
       "tipo": "estimativa de modelo (Open-Meteo), não estação",
       "ultimos_7_dias_mm": 31.3,
@@ -110,67 +110,67 @@
     "previsao_7d": {
       "tipo": "previsão de modelo numérico (Open-Meteo, best match)",
       "periodo": "2026-12-05 a 2026-12-11",
-      "acumulado_mm": 14.4,
+      "acumulado_mm": 20.9,
       "dias_com_chuva": 5,
-      "tmax_max": 34.5,
-      "tmin_min": 23.2,
-      "et0_mm": 35.2,
+      "tmax_max": 33.9,
+      "tmin_min": 23.4,
+      "et0_mm": 34.7,
       "dias": [
         {
           "data": "2026-12-05",
-          "chuva_mm": 5.2,
-          "prob_pct": 83,
-          "tmax": 32.7,
-          "tmin": 23.5,
-          "et0_mm": 5.05
+          "chuva_mm": 10.8,
+          "prob_pct": 98,
+          "tmax": 31.8,
+          "tmin": 23.8,
+          "et0_mm": 3.76
         },
         {
           "data": "2026-12-06",
-          "chuva_mm": 3.3,
-          "prob_pct": 84,
-          "tmax": 33.7,
-          "tmin": 23.2,
-          "et0_mm": 5.13
+          "chuva_mm": 2.6,
+          "prob_pct": 92,
+          "tmax": 33.5,
+          "tmin": 23.8,
+          "et0_mm": 4.98
         },
         {
           "data": "2026-12-07",
-          "chuva_mm": 1.1,
-          "prob_pct": 69,
-          "tmax": 33.4,
-          "tmin": 23.6,
-          "et0_mm": 4.9
+          "chuva_mm": 0.6,
+          "prob_pct": 57,
+          "tmax": 33.7,
+          "tmin": 23.4,
+          "et0_mm": 5.21
         },
         {
           "data": "2026-12-08",
-          "chuva_mm": 0.9,
-          "prob_pct": 53,
+          "chuva_mm": 1.8,
+          "prob_pct": 67,
           "tmax": 33.7,
-          "tmin": 23.5,
-          "et0_mm": 5.2
+          "tmin": 24.0,
+          "et0_mm": 5.29
         },
         {
           "data": "2026-12-09",
-          "chuva_mm": 1.8,
-          "prob_pct": 68,
-          "tmax": 33.7,
+          "chuva_mm": 3.3,
+          "prob_pct": 73,
+          "tmax": 33.5,
           "tmin": 23.8,
-          "et0_mm": 5.01
+          "et0_mm": 4.82
         },
         {
           "data": "2026-12-10",
-          "chuva_mm": 1.5,
-          "prob_pct": 55,
-          "tmax": 33.9,
-          "tmin": 23.9,
-          "et0_mm": 4.83
+          "chuva_mm": 0.6,
+          "prob_pct": 64,
+          "tmax": 33.6,
+          "tmin": 23.4,
+          "et0_mm": 5.42
         },
         {
           "data": "2026-12-11",
-          "chuva_mm": 0.6,
-          "prob_pct": 31,
-          "tmax": 34.5,
-          "tmin": 24.1,
-          "et0_mm": 5.05
+          "chuva_mm": 1.2,
+          "prob_pct": 27,
+          "tmax": 33.9,
+          "tmin": 23.8,
+          "et0_mm": 5.24
         }
       ]
     }
