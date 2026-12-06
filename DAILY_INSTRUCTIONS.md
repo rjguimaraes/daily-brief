@@ -24,30 +24,6 @@ Lido pela tarefa agendada antes de cada edição. Mudou uma preferência? Atuali
 - Modelo de referência (estrutura, tom, nível de verificação): a edição de teste de 10/10/2026,
   link em `editions/index.jsonl`.
 
-## Repetições a pedido (temporário, pedido de 01/12/2026)
-O leitor não leu o Aprenda de 27, 28 e 29/11 nem o Español, a Ideia de Negócio e Ideias & Perspectivas de 27 a 30/11.
-Nas próximas edições, essas seções são **repetidas**, uma edição de origem por dia, nesta fila. **Ajuste de 03/12/2026:** o leitor também não leu os Aprendas repetidos de 02 e 03/12; a fila do Aprenda foi refeita a partir de 04/12 (bipolaridade 3/3, rios voadores, estoicismo). As outras seções seguem a fila original.
-
-| Edição | Aprenda | Español, Ideia de Negócio, Ideias & Perspectivas |
-| --- | --- | --- |
-| 02/12 (qua) | de 27/11 (bipolaridade 3/3, crise) — não lido, volta em 04/12 | de 27/11 |
-| 03/12 (qui) | de 28/11 (rios voadores) — não lido, volta em 05/12 | de 28/11 |
-| 04/12 (sex) | de 27/11 (bipolaridade 3/3, crise), de novo | de 29/11 |
-| 05/12 (sáb) | de 28/11 (rios voadores), de novo | de 30/11 (Weekly: as 5 leituras) |
-| 06/12 (dom) | de 29/11 (estoicismo) | normal |
-| 07/12 em diante | normal | normal |
-
-- Copiar a seção de `editions/AAAA-MM-DD.md` da data de origem, sem reescrever, com o título acrescido de
-  "(repetição de DD/MM, a pedido)". Conferir que os links ainda abrem; trocar ou marcar o que quebrou.
-- Noticia de Paraguay: repetir se ainda for relevante e sem fato muito novo; senão, trazer notícia nova (como em
-  19–22/11). O repaso do Miniejercicio pode ficar como estava.
-- Registrar as repetições nos `memory/*.jsonl` com o campo `repeticao_de` (como em `espanhol.jsonl`, 24–27/11).
-  Repetição não conta como tema novo no rodízio de arquétipos nem na trilha.
-- A progressão do Español retoma em 06/12 a partir de 01/12 (próximo: ir a + infinitivo ou acabar por / terminar de).
-- As demais seções (Painel, Clima, Radar, Hoje em 3 pontos, Conhecimento Rápido) seguem normais e novas.
-- Dizer no status da edição quais seções são repetição.
-- Depois de 06/12, apagar esta seção.
-
 ## Ordem de trabalho
 1. `git pull`. Ler: `memory/perfil.md`, `memory/criterios_conteudo.md`, os `memory/*.jsonl`
    (últimos 30 dias), `config/indicators.yaml`.
@@ -210,8 +186,8 @@ falar em 13 blocos, vale este arquivo.
       explicação em espanhol simples com um número ou caso concreto, **Para el proyecto** e *Fuente* aberta
       (lei, órgão oficial, estudo ou matéria). Não repetir tema de `memory/espanhol.jsonl` (campo `paraguay`,
       com `tipo`: "noticia" ou "aprendizaje").
-    **Progressão (retomada em 28/11/2026, após a repetição a pedido de 19–22/11):** seguir + gerundio / volver a +
-    infinitivo, ou estar + gerundio.
+    **Progressão (atualizada em 06/12/2026, fim das repetições a pedido):** perífrasis verbais em curso; 06/12 foi ir a +
+    infinitivo; próximo: acabar por / terminar de + infinitivo, depois pronomes oblíquos e por/para.
 13. **Ideia de Negócio** — antes de escolher, ler `memory/ideias_feedback.jsonl` e o "Ajuste de 17/11/2026 — Revisão das
     45 ideias" e o "Ajuste de 18/11/2026 — Ideia em formato pitch" em `criterios_conteudo.md` (risco Brasil, o que
     agradou/não agradou). **Desde 18/11/2026, só um pitch de no máximo 1,5 página (≈450–550 palavras)**; a versão
