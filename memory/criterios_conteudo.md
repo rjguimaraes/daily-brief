@@ -330,3 +330,10 @@ profissional. Além de que acho que o estoicismo pode ser usado até mais no asp
 - As correlações com a fazenda continuam bem-vindas no Radar, em Hoje em 3 pontos, na Ideia e no Conhecimento Rápido.
 - Tamanho: 450 a 700 palavras. Formato no bloco 10 de `DAILY_INSTRUCTIONS.md`.
 
+## Ajuste de 06/12/2026 — Locação de touros fora do contexto
+Pedido: "remover locação de touros do contexto. Você fica trazendo esse modelo de negócio, porém já fizemos, não gostamos
+e não vamos fazer de novo."
+- Não mencionar locação/aluguel de touros em nenhuma seção (Radar, Hoje em 3 pontos, Aprenda, Conhecimento Rápido, Ideia,
+  exemplos de prompt), nem como risco, cláusula de contrato ou aplicação. O negócio da Laçada é vender touros e genética.
+- Riscos sanitários e contratuais ligam-se a compra e venda de animais, receptoras e embriões, não a locação.
+

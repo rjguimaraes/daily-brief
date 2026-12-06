@@ -27,8 +27,8 @@ O perfil personaliza seleção e profundidade; não filtra informações que con
 ## Fazenda Laçada — modelo comercial (confirmado em 10/10/2026)
 - Os clientes de touros são **criadores** (compram touro para cobrir vaca). A demanda depende do
   preço do bezerro, da margem da cria e da retenção de matrizes, não do caixa de recriador/terminador.
-- A fazenda já faz locação de touros em GO e TO com clientes conhecidos; escalar esbarra em
-  insegurança jurídica, inadimplência e risco sanitário.
+- **Locação de touros: descartada (06/12/2026).** A família já fez, não gostou e não vai fazer de novo. Não citar como
+  modelo de negócio, aplicação, exemplo ou risco em nenhuma seção do Brief.
 - Interesse estratégico (15/10/2026): entrar em parceria de embriões no modelo da Nelore Vera Cruz,
   transferindo embriões das doadoras da Laçada em vacas de fazendas terceiras.
 
