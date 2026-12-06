@@ -315,3 +315,18 @@ temas do Aprenda."
   só como tema de pesquisa e legislação, sem instrução de uso. Distinguir o que é ciência sólida, o que é hipótese e o que é
   tradição ou crença.
 - O campo `area` em `aprenda.jsonl` registra a família (ex.: "psicologia e consciência") para o rodízio funcionar.
+
+## Ajuste de 06/12/2026 — Aprenda: o tema primeiro, a fazenda só no fim
+Feedback sobre o Aprenda de estoicismo (repetido em 06/12): "acho legal quando são feitas correlações do que está sendo dito
+vs aplicabilidade na fazenda, porém especificamente no Aprenda tô achando meio too much. Quase não tem nada no Aprenda que
+não seja sobre fazenda. Quero que temas como esse sejam abordados de forma menos específica e no final trazer esse paralelo
+com a fazenda. Quero mais contexto do estoicismo como ele é, e não só a parte prática do que posso usar no meu aspecto
+profissional. Além de que acho que o estoicismo pode ser usado até mais no aspecto pessoal do que no profissional."
+- O corpo do Aprenda explica o tema em si: contexto, história, quem pensou, a ideia central e como ela era vivida. Exemplos
+  gerais e do dia a dia pessoal; nada de leilão, boi, touro ou fazenda no meio do texto.
+- Filosofia, psicologia, espiritualidade e história: mais contexto (origem, época, pessoas, o problema que queriam
+  resolver) e menos manual de uso. As aplicações priorizam a vida pessoal; no máximo 1 aplicação profissional.
+- A fazenda aparece só no subtítulo final **Paralelo com a fazenda** (1–2 frases), e só se o paralelo for natural.
+- As correlações com a fazenda continuam bem-vindas no Radar, em Hoje em 3 pontos, na Ideia e no Conhecimento Rápido.
+- Tamanho: 450 a 700 palavras. Formato no bloco 10 de `DAILY_INSTRUCTIONS.md`.
+

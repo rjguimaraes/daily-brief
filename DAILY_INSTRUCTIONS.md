@@ -117,12 +117,20 @@ falar em 13 blocos, vale este arquivo.
     - **Principais aplicações:** 2 a 3 bullets práticos (fazenda, gestão, investimentos, saúde, família, decisões),
       cada um em 1–2 frases. Sem exemplo trabalhado longo.
     - **Exceções:** quando não vale, onde a ideia é exagerada ou ainda discutida, em 2–3 bullets.
+    - **Paralelo com a fazenda** (desde 06/12/2026): 1–2 frases ligando o tema à fazenda ou ao trabalho; omitir se forçado.
     - **Para ir além:** 1 a 3 temas derivados que seria legal aprender a partir deste, cada um com uma linha dizendo
       por que é interessante. Só para curiosidade: **não** viram o Aprenda do dia seguinte.
     - *Fontes:* numa linha só, no fim (1 a 3 fontes boas e abertas).
     Evidência: no máximo 1 estudo ou número central, citado em uma frase com a leitura em linguagem comum; nada de
     catálogo de estudos, amostras, p-valores ou "o que a evidência mostra" em bloco próprio. A comprovação existe para
     dar confiança, não para ser o conteúdo. Ver "Ajuste de 24/11/2026 — Aprenda mais curto" em `criterios_conteudo.md`.
+    **Fazenda só no fim (06/12/2026, ver "Ajuste de 06/12/2026" em `criterios_conteudo.md`):** o corpo do Aprenda explica o
+    tema como ele é, com exemplos gerais e da vida pessoal, sem exemplos de fazenda, leilão, boi ou touro. Nos temas das quatro
+    famílias de 28/11 (psicologia, filosofia, espiritualidade e religiões, história), **O que é** dá contexto: origem, quem
+    pensou, época e o problema que o tema queria resolver; **Principais aplicações** priorizam a vida pessoal (emoções,
+    relações, família, saúde, sentido), com no máximo 1 bullet profissional. A ligação com a fazenda vai num subtítulo
+    próprio, **Paralelo com a fazenda**, depois de Exceções: 1 a 2 frases. Se não houver paralelo natural, omitir.
+    Tamanho: 450 a 700 palavras.
 11. **Conhecimento Rápido** — O QUE É | COMO USAR/FAZER (exemplo executável com números) | QUANDO É ÚTIL.
     **Desde 17/11/2026, dias alternados são de IA** (metade das edições; ver `memory/conhecimento_rapido.jsonl`,
     campo `categoria`: se a edição anterior não foi de IA, hoje é). Objetivo do leitor: aprofundar o conhecimento e
