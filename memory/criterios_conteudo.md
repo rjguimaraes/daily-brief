@@ -337,3 +337,12 @@ e não vamos fazer de novo."
   exemplos de prompt), nem como risco, cláusula de contrato ou aplicação. O negócio da Laçada é vender touros e genética.
 - Riscos sanitários e contratuais ligam-se a compra e venda de animais, receptoras e embriões, não a locação.
 
+## Ajuste de 06/12/2026 — Español: vocabulário geral e tempos verbais
+Feedback: "na seção espanhol, as palavras novas do vocabulário estão muito específicas para fazenda também; preciso
+aprender mais vocabulário geral antes. Os consejos del día estão muito bons; acho que de vez em quando pode começar a
+trazer explicações sobre tempos verbais, conjugações de verbos."
+- Tres palabras nuevas: só vocabulário geral e frequente do dia a dia; nenhuma palavra de agro/pecuária até ele pedir.
+  Frases-exemplo no cotidiano. (A Noticia de Paraguay continua ligada ao projeto de terra.)
+- Consejo del día: manter o formato; 1 a 2 vezes por semana, um tempo verbal ou modelo de conjugação, em ordem
+  (detalhes no bloco 12 de `DAILY_INSTRUCTIONS.md`).
+

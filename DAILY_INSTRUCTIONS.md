@@ -165,10 +165,11 @@ falar em 13 blocos, vale este arquivo.
       curtos (completar a lacuna ou traduzir) que fazem lembrar palavras já ensinadas, tiradas do campo `palavras`
       de `memory/espanhol.jsonl`, de preferência de 3, 7 e 14+ dias atrás (repetição espaçada), sem repetir a
       mesma palavra de revisão em 7 dias. Total: 4 frases (2 da regra + 2 de repaso), todas com resposta.
-    - **Tres palabras nuevas** (até ~50 palavras cada, 3 a 4 linhas). **Mistura (18/11/2026):** no máximo 1 palavra
-      de agro, pecuária ou negócios por dia; as outras 2 são vocabulário geral do dia a dia (casa, família,
-      viagem, emoções, conversas, cidade, saúde, tempo). Palavra (classe, gênero), pronúncia aproximada quando diferir do português,
-      significado (em espanhol simples + tradução), uma frase-exemplo útil (campo, negócios, viagem, terra) e,
+    - **Tres palabras nuevas** (até ~50 palavras cada, 3 a 4 linhas). **Vocabulário geral primeiro (06/12/2026, substitui a mistura
+      de 18/11):** as 3 palavras são vocabulário geral e frequente do dia a dia (casa, família, comida, viagem, emoções,
+      conversas, cidade, trabalho em geral, saúde, tempo, verbos e expressões comuns). **Nenhuma palavra de agro, pecuária
+      ou fazenda** até o leitor pedir de volta; as frases-exemplo também em situações do cotidiano, não de campo. Palavra (classe, gênero), pronúncia aproximada quando diferir do português,
+      significado (em espanhol simples + tradução), uma frase-exemplo útil do cotidiano e,
       se houver, o falso amigo em português. Subir a dificuldade aos poucos (padrão: B1, uma palavra B2/C1 como
       desafio). Não repetir dica nem palavra de `memory/espanhol.jsonl`; seguir uma progressão
       (ex.: ser/estar → pretéritos → subjuntivo → pronomes oblíquos → por/para → conectores → imperfeito do
@@ -194,6 +195,13 @@ falar em 13 blocos, vale este arquivo.
       explicação em espanhol simples com um número ou caso concreto, **Para el proyecto** e *Fuente* aberta
       (lei, órgão oficial, estudo ou matéria). Não repetir tema de `memory/espanhol.jsonl` (campo `paraguay`,
       com `tipo`: "noticia" ou "aprendizaje").
+    **Tempos verbais e conjugação no Consejo (06/12/2026, pedido do leitor, que gosta do Consejo como está):** cerca de 1 a 2
+    vezes por semana, o Consejo explica um tempo verbal ou um modelo de conjugação: para que serve, como se forma (tabela
+    curta das 6 pessoas, com *vos* quando houver), 2 a 3 irregulares importantes e o contraste com o português. Ordem
+    sugerida: presente (regulares e irregulares de mudança de vogal) → pretérito indefinido → pretérito imperfecto →
+    indefinido × imperfecto → pretérito perfecto compuesto (e por que a América usa menos) → futuro simple → condicional →
+    presente de subjuntivo → imperativo (tú/vos/usted) → imperfecto de subjuntivo. Registrar `tipo`
+    "gramática (tempos verbais)" em `memory/espanhol.jsonl`. Nos outros dias, a progressão abaixo.
     **Progressão (atualizada em 06/12/2026, fim das repetições a pedido):** perífrasis verbais em curso; 06/12 foi ir a +
     infinitivo; próximo: acabar por / terminar de + infinitivo, depois pronomes oblíquos e por/para.
 13. **Ideia de Negócio** — antes de escolher, ler `memory/ideias_feedback.jsonl` e o "Ajuste de 17/11/2026 — Revisão das
