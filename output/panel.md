@@ -5,7 +5,7 @@
 | USD/BRL PTAX venda | 5,6934 R$/US$ (04/12/26) | +1,5% | +3,9% | +3,5% | +7,5% |  |
 | Ibovespa | 170.284 pontos (04/12/26) | −0,2% | +1,6% | +5,7% | +3,5% |  |
 | S&P 500 | 7.406 pontos (03/12/26) | +0,1% | −2,2% | +8,2% | +8,1% |  |
-| Selic-meta | 13,75 % a.a. (05/12/26) | 0 pb | 0 pb | −125 pb | −125 pb |  |
+| Selic-meta | 13,75 % a.a. (06/12/26) | 0 pb | 0 pb | −125 pb | −125 pb |  |
 | IPCA acumulado em 12 meses | 4,63 %; no mês +0,14% (out/26) | +5 pb | +5 pb | +37 pb | −5 pb | Série mensal: "vs. dia anterior" e "vs. ~1 mês" comparam com o mês anterior. |
 | Fed Funds intervalo-alvo | 3,75–4,00 % a.a., efetiva 3,89% (03/12/26) | 0 pb | 0 pb | +25 pb | 0 pb |  |
 | Treasury 10 anos | 5,08 % a.a. (03/12/26) | +1 pb | +13 pb | +90 pb | +102 pb |  |
