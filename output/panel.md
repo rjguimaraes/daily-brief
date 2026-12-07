@@ -8,7 +8,7 @@
 | Selic-meta | 13,75 % a.a. (07/12/26) | 0 pb | 0 pb | −125 pb | −125 pb |  |
 | IPCA acumulado em 12 meses | 4,63 %; no mês +0,14% (out/26) | +5 pb | +5 pb | +37 pb | −5 pb | Série mensal: "vs. dia anterior" e "vs. ~1 mês" comparam com o mês anterior. |
 | Fed Funds intervalo-alvo | 3,75–4,00 % a.a., efetiva 3,89% (04/12/26) | 0 pb | 0 pb | +25 pb | 0 pb |  |
-| Treasury 10 anos | 5,08 % a.a. (03/12/26) | +1 pb | +13 pb | +90 pb | +102 pb |  |
+| Treasury 10 anos | 5,01 % a.a. (07/12/26) | 0 pb | +15 pb | +83 pb | +87 pb |  |
 | Brent spot (Europe Brent FOB) | 98,28 US$/barril (01/12/26) | −0,9% | −18,2% | +60,2% | +53,0% |  |
 | Brent futuro (1º vencimento) | 91,63 US$/barril (04/12/26) | −1,4% | −3,2% | +50,6% | +44,8% | Preço citado no noticiário; coleta do notebook na noite anterior. O spot da EIA (linha acima) sai uma vez por semana. |
 | Ouro — ETF GLD (SPDR Gold Shares) | 346,91 US$/cota (04/12/26) | +1,2% | −6,9% | −12,5% | −10,4% |  |
