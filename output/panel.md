@@ -1,18 +1,18 @@
-**Painel — referência 07/12/26** · comparativos ancorados na data de cada observação
+**Painel — referência 08/12/26** · comparativos ancorados na data de cada observação
 
 | Indicador | Atual | vs. dia anterior | vs. ~1 mês | YTD | vs. ~1 ano | Leitura |
 | --- | --- | --- | --- | --- | --- | --- |
 | USD/BRL PTAX venda | 5,6706 R$/US$ (07/12/26) | −0,4% | +3,1% | +3,1% | +6,2% |  |
 | Ibovespa | 168.867 pontos (07/12/26) | −0,8% | +0,2% | +4,8% | +7,3% |  |
-| S&P 500 | 7.406 pontos (03/12/26) | +0,1% | −2,2% | +8,2% | +8,1% |  |
-| Selic-meta | 13,75 % a.a. (07/12/26) | 0 pb | 0 pb | −125 pb | −125 pb |  |
+| S&P 500 | 7.223 pontos (07/12/26) | −1,0% | −2,1% | +5,5% | +5,1% |  |
+| Selic-meta | 13,75 % a.a. (08/12/26) | 0 pb | 0 pb | −125 pb | −125 pb |  |
 | IPCA acumulado em 12 meses | 4,63 %; no mês +0,14% (out/26) | +5 pb | +5 pb | +37 pb | −5 pb | Série mensal: "vs. dia anterior" e "vs. ~1 mês" comparam com o mês anterior. |
 | Fed Funds intervalo-alvo | 3,75–4,00 % a.a., efetiva 3,89% (04/12/26) | 0 pb | 0 pb | +25 pb | 0 pb |  |
 | Treasury 10 anos | 5,01 % a.a. (07/12/26) | 0 pb | +15 pb | +83 pb | +87 pb |  |
 | Brent spot (Europe Brent FOB) | 98,28 US$/barril (01/12/26) | −0,9% | −18,2% | +60,2% | +53,0% |  |
 | Brent futuro (1º vencimento) | 91,63 US$/barril (04/12/26) | −1,4% | −3,2% | +50,6% | +44,8% | Preço citado no noticiário; coleta do notebook na noite anterior. O spot da EIA (linha acima) sai uma vez por semana. |
-| Ouro — ETF GLD (SPDR Gold Shares) | 346,91 US$/cota (04/12/26) | +1,2% | −6,9% | −12,5% | −10,4% |  |
-| Bitcoin | 46.391 US$ (06/12/26) | +7,8% | −38,7% | −47,0% | −48,0% |  |
+| Ouro — ETF GLD (SPDR Gold Shares) | 346,38 US$/cota (07/12/26) | −0,2% | −7,0% | −12,6% | −10,4% |  |
+| Bitcoin | 47.399 US$ (07/12/26) | +2,2% | −37,4% | −45,8% | −47,6% |  |
 | Boi gordo SP (Indicador CEPEA/ESALQ) | 397,50 R$/@ (04/12/26) | −0,1% | +1,7% | +24,5% | +23,4% |  |
 | Boi comum GO Região Sul (Scot, bruto à vista) | 383,00 R$/@ (03/12/26) | +0,5% | +4,6% | —[1] | —[1] |  |
 | Boi comum TO Sul (Scot, bruto à vista) | 388,00 R$/@ (03/12/26) | 0,0% | +6,0% | —[2] | —[2] |  |
