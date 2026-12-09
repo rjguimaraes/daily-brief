@@ -3,7 +3,7 @@
 | Indicador | Atual | vs. dia anterior | vs. ~1 mês | YTD | vs. ~1 ano | Leitura |
 | --- | --- | --- | --- | --- | --- | --- |
 | USD/BRL PTAX venda | 5,6853 R$/US$ (09/12/26) | −1,5% | +3,1% | +3,3% | +4,2% |  |
-| Ibovespa | 167.726 pontos (08/12/26) | −0,7% | −0,5% | +4,1% | +6,0% |  |
+| Ibovespa | 168.112 pontos (09/12/26) | +0,2% | −2,4% | +4,3% | +6,4% |  |
 | S&P 500 | 7.257 pontos (08/12/26) | +0,5% | −1,6% | +6,0% | +6,0% |  |
 | Selic-meta | 13,75 % a.a. (09/12/26) | 0 pb | 0 pb | −125 pb | −125 pb |  |
 | IPCA acumulado em 12 meses | 4,63 %; no mês +0,14% (out/26) | +5 pb | +5 pb | +37 pb | −5 pb | Série mensal: "vs. dia anterior" e "vs. ~1 mês" comparam com o mês anterior. |
