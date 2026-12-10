@@ -1,6 +1,6 @@
 {
-  "data_referencia": "2026-12-09",
-  "gerado_em_utc": "2026-12-10T00:01:23+00:00",
+  "data_referencia": "2026-12-10",
+  "gerado_em_utc": "2026-12-10T08:49:29+00:00",
   "indicadores": 21,
   "ok": 21,
   "defasados": [],
@@ -36,9 +36,5 @@
       }
     ]
   },
-  "divergencias_ptax_olinda_vs_sgs1": [
-    {
-      "erro": "checagem SGS 1 indisponível: Expecting value: line 1 column 1 (char 0)"
-    }
-  ]
+  "divergencias_ptax_olinda_vs_sgs1": []
 }
