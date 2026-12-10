@@ -16,5 +16,6 @@
     "Brent futuro (1º vencimento)": "09/12"
   },
   "pdf": "output/painel_agro.pdf",
-  "email_enviado": false
+  "email_enviado": true,
+  "email_id": "1a262451c273722c"
 }
