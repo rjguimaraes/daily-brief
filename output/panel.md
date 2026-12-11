@@ -12,7 +12,7 @@
 | Brent spot (Europe Brent FOB) | 101,36 US$/barril (08/12/26) | +6,5% | +3,6% | +65,2% | +60,1% |  |
 | Brent futuro (1º vencimento) | 89,70 US$/barril (09/12/26) | −1,2% | −3,1% | +47,4% | +44,8% | Preço citado no noticiário; coleta do notebook na noite anterior. O spot da EIA (linha acima) sai uma vez por semana. |
 | Ouro — ETF GLD (SPDR Gold Shares) | 352,71 US$/cota (09/12/26) | +2,4% | −7,1% | −11,0% | −9,0% |  |
-| Bitcoin | 50.439 US$ (09/12/26) | +6,7% | −33,0% | −42,4% | −45,6% |  |
+| Bitcoin | 46.884 US$ (10/12/26) | −7,0% | −36,4% | −46,4% | −49,1% |  |
 | Boi gordo SP (Indicador CEPEA/ESALQ) | 395,80 R$/@ (09/12/26) | −0,4% | +0,6% | +24,0% | +22,7% |  |
 | Boi comum GO Região Sul (Scot, bruto à vista) | 386,00 R$/@ (08/12/26) | 0,0% | +4,9% | —[1] | —[1] |  |
 | Boi comum TO Sul (Scot, bruto à vista) | 390,00 R$/@ (08/12/26) | 0,0% | +5,7% | —[2] | —[2] |  |
