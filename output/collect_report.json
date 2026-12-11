@@ -3,10 +3,10 @@
     "ok": true,
     "series": {
       "ptax_venda": {
-        "novos": 0,
+        "novos": 1,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 14
+        "recebidos": 15
       }
     }
   },
@@ -14,7 +14,7 @@
     "ok": true,
     "series": {
       "selic_meta": {
-        "novos": 1,
+        "novos": 0,
         "revisados": [],
         "futuros_descartados": 0,
         "recebidos": 21
@@ -31,10 +31,10 @@
         "recebidos": 16
       },
       "ipca_mensal": {
-        "novos": 0,
+        "novos": 1,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 16
+        "recebidos": 17
       }
     }
   },
@@ -42,10 +42,10 @@
     "ok": true,
     "series": {
       "ibovespa": {
-        "novos": 0,
+        "novos": 1,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 235
+        "recebidos": 236
       }
     }
   },
@@ -53,10 +53,10 @@
     "ok": true,
     "series": {
       "sp500": {
-        "novos": 0,
+        "novos": 1,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 12
+        "recebidos": 13
       }
     }
   },
@@ -64,22 +64,22 @@
     "ok": true,
     "series": {
       "fed_funds_efetiva": {
-        "novos": 0,
+        "novos": 1,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 12
+        "recebidos": 13
       },
       "fed_funds_alvo_sup": {
-        "novos": 0,
+        "novos": 1,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 12
+        "recebidos": 13
       },
       "fed_funds_alvo_inf": {
-        "novos": 0,
+        "novos": 1,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 12
+        "recebidos": 13
       }
     }
   },
@@ -87,10 +87,10 @@
     "ok": true,
     "series": {
       "treasury_10a": {
-        "novos": 0,
+        "novos": 1,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 236
+        "recebidos": 237
       }
     }
   },
@@ -109,7 +109,7 @@
     "ok": true,
     "series": {
       "ouro_gld": {
-        "novos": 1,
+        "novos": 0,
         "revisados": [],
         "futuros_descartados": 0,
         "recebidos": 275

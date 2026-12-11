@@ -2,13 +2,13 @@
 
 | Indicador | Atual | vs. dia anterior | vs. ~1 mês | YTD | vs. ~1 ano | Leitura |
 | --- | --- | --- | --- | --- | --- | --- |
-| USD/BRL PTAX venda | 5,7344 R$/US$ (10/12/26) | +0,9% | +2,7% | +4,2% | +4,9% |  |
-| Ibovespa | 165.566 pontos (10/12/26) | −1,5% | −3,4% | +2,8% | +4,1% |  |
-| S&P 500 | 7.258 pontos (09/12/26) | +0,0% | −3,9% | +6,0% | +6,1% |  |
+| USD/BRL PTAX venda | 5,7407 R$/US$ (11/12/26) | +0,1% | +3,2% | +4,3% | +5,8% |  |
+| Ibovespa | 165.174 pontos (11/12/26) | −0,2% | −4,0% | +2,5% | +3,8% |  |
+| S&P 500 | 7.047 pontos (10/12/26) | −2,9% | −6,3% | +2,9% | +2,3% |  |
 | Selic-meta | 13,75 % a.a. (11/12/26) | 0 pb | 0 pb | −125 pb | −125 pb |  |
-| IPCA acumulado em 12 meses | 4,63 %; no mês +0,14% (out/26) | +5 pb | +5 pb | +37 pb | −5 pb | Série mensal: "vs. dia anterior" e "vs. ~1 mês" comparam com o mês anterior. |
-| Fed Funds intervalo-alvo | 3,75–4,00 % a.a., efetiva 3,89% (09/12/26) | 0 pb | 0 pb | +25 pb | 0 pb |  |
-| Treasury 10 anos | 4,93 % a.a. (10/12/26) | +1 pb | −5 pb | +75 pb | +80 pb |  |
+| IPCA acumulado em 12 meses | 4,63 % (out/26) | +5 pb | +5 pb | +37 pb | −5 pb | Série mensal: "vs. dia anterior" e "vs. ~1 mês" comparam com o mês anterior. |
+| Fed Funds intervalo-alvo | 4,00–4,25 % a.a., efetiva 4,14% (10/12/26) | +25 pb | +25 pb | +50 pb | +25 pb |  |
+| Treasury 10 anos | 4,88 % a.a. (11/12/26) | −5 pb | −10 pb | +70 pb | +74 pb |  |
 | Brent spot (Europe Brent FOB) | 101,36 US$/barril (08/12/26) | +6,5% | +3,6% | +65,2% | +60,1% |  |
 | Brent futuro (1º vencimento) | 89,70 US$/barril (09/12/26) | −1,2% | −3,1% | +47,4% | +44,8% | Preço citado no noticiário; coleta do notebook na noite anterior. O spot da EIA (linha acima) sai uma vez por semana. |
 | Ouro — ETF GLD (SPDR Gold Shares) | 338,14 US$/cota (10/12/26) | −4,1% | −8,5% | −14,7% | −13,1% |  |
