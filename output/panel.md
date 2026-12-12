@@ -1,17 +1,17 @@
-**Painel — referência 11/12/26** · comparativos ancorados na data de cada observação
+**Painel — referência 12/12/26** · comparativos ancorados na data de cada observação
 
 | Indicador | Atual | vs. dia anterior | vs. ~1 mês | YTD | vs. ~1 ano | Leitura |
 | --- | --- | --- | --- | --- | --- | --- |
 | USD/BRL PTAX venda | 5,7407 R$/US$ (11/12/26) | +0,1% | +3,2% | +4,3% | +5,8% |  |
 | Ibovespa | 165.174 pontos (11/12/26) | −0,2% | −4,0% | +2,5% | +3,8% |  |
 | S&P 500 | 7.066 pontos (11/12/26) | +0,3% | −7,3% | +3,2% | +2,4% |  |
-| Selic-meta | 13,75 % a.a. (11/12/26) | 0 pb | 0 pb | −125 pb | −125 pb |  |
-| IPCA acumulado em 12 meses | 4,63 % (out/26) | +5 pb | +5 pb | +37 pb | −5 pb | Série mensal: "vs. dia anterior" e "vs. ~1 mês" comparam com o mês anterior. |
+| Selic-meta | 13,75 % a.a. (12/12/26) | 0 pb | 0 pb | −125 pb | −125 pb |  |
+| IPCA acumulado em 12 meses | 4,82 %; no mês +0,36% (nov/26) | +19 pb | +19 pb | +56 pb | +36 pb | Série mensal: "vs. dia anterior" e "vs. ~1 mês" comparam com o mês anterior. |
 | Fed Funds intervalo-alvo | 4,00–4,25 % a.a., efetiva 4,14% (10/12/26) | +25 pb | +25 pb | +50 pb | +25 pb |  |
 | Treasury 10 anos | 4,88 % a.a. (11/12/26) | −5 pb | −10 pb | +70 pb | +74 pb |  |
 | Brent spot (Europe Brent FOB) | 101,36 US$/barril (08/12/26) | +6,5% | +3,6% | +65,2% | +60,1% |  |
 | Brent futuro (1º vencimento) | 89,70 US$/barril (09/12/26) | −1,2% | −3,1% | +47,4% | +44,8% | Preço citado no noticiário; coleta do notebook na noite anterior. O spot da EIA (linha acima) sai uma vez por semana. |
-| Ouro — ETF GLD (SPDR Gold Shares) | 338,14 US$/cota (10/12/26) | −4,1% | −8,5% | −14,7% | −13,1% |  |
+| Ouro — ETF GLD (SPDR Gold Shares) | 340,79 US$/cota (11/12/26) | +0,8% | −6,7% | −14,0% | −13,3% |  |
 | Bitcoin | 46.935 US$ (11/12/26) | +0,1% | −36,5% | −46,4% | −49,3% |  |
 | Boi gordo SP (Indicador CEPEA/ESALQ) | 395,80 R$/@ (09/12/26) | −0,4% | +0,6% | +24,0% | +22,7% |  |
 | Boi comum GO Região Sul (Scot, bruto à vista) | 386,00 R$/@ (08/12/26) | 0,0% | +4,9% | —[1] | —[1] |  |
