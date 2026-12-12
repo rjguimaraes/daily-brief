@@ -53,10 +53,10 @@
     "ok": true,
     "series": {
       "sp500": {
-        "novos": 0,
+        "novos": 1,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 13
+        "recebidos": 14
       }
     }
   },
@@ -131,19 +131,8 @@
     "ok": true,
     "series": {
       "bitcoin": {
-        "novos": 1,
-        "revisados": [
-          {
-            "data": "2026-12-04",
-            "antes": 45442.63,
-            "depois": 45429.12
-          },
-          {
-            "data": "2026-12-05",
-            "antes": 43023.47,
-            "depois": 43021.46
-          }
-        ],
+        "novos": 0,
+        "revisados": [],
         "futuros_descartados": 0,
         "recebidos": 21
       }
