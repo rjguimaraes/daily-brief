@@ -3,7 +3,7 @@
     "local": "Fazenda Laçada — Quirinópolis (GO)",
     "lat": -18.7215,
     "lon": -50.4246,
-    "gerado_em": "2026-12-13T18:48-03:00",
+    "gerado_em": "2026-12-13T20:56-03:00",
     "recente": {
       "tipo": "estimativa de modelo (Open-Meteo), não estação",
       "ultimos_7_dias_mm": 59.0,
@@ -31,7 +31,7 @@
         {
           "data": "2026-12-13",
           "chuva_mm": 0.3,
-          "prob_pct": 75,
+          "prob_pct": 43,
           "tmax": 33.5,
           "tmin": 23.7,
           "et0_mm": 6.13
@@ -39,7 +39,7 @@
         {
           "data": "2026-12-14",
           "chuva_mm": 1.5,
-          "prob_pct": 62,
+          "prob_pct": 63,
           "tmax": 33.0,
           "tmin": 25.6,
           "et0_mm": 5.58
@@ -47,7 +47,7 @@
         {
           "data": "2026-12-15",
           "chuva_mm": 39.0,
-          "prob_pct": 84,
+          "prob_pct": 88,
           "tmax": 32.9,
           "tmin": 24.3,
           "et0_mm": 4.94
@@ -55,7 +55,7 @@
         {
           "data": "2026-12-16",
           "chuva_mm": 18.6,
-          "prob_pct": 94,
+          "prob_pct": 92,
           "tmax": 30.1,
           "tmin": 23.9,
           "et0_mm": 3.97
@@ -63,7 +63,7 @@
         {
           "data": "2026-12-17",
           "chuva_mm": 11.2,
-          "prob_pct": 94,
+          "prob_pct": 89,
           "tmax": 28.9,
           "tmin": 23.8,
           "et0_mm": 3.37
@@ -71,7 +71,7 @@
         {
           "data": "2026-12-18",
           "chuva_mm": 12.6,
-          "prob_pct": 94,
+          "prob_pct": 95,
           "tmax": 30.6,
           "tmin": 23.7,
           "et0_mm": 4.02
@@ -79,7 +79,7 @@
         {
           "data": "2026-12-19",
           "chuva_mm": 6.6,
-          "prob_pct": 86,
+          "prob_pct": 90,
           "tmax": 31.3,
           "tmin": 22.9,
           "et0_mm": 5.27
@@ -91,7 +91,7 @@
     "local": "Fazenda Laçada Lagoa Azul — Pium/Lagoa da Confusão (TO)",
     "lat": -10.29775,
     "lon": -49.79627,
-    "gerado_em": "2026-12-13T18:48-03:00",
+    "gerado_em": "2026-12-13T20:56-03:00",
     "recente": {
       "tipo": "estimativa de modelo (Open-Meteo), não estação",
       "ultimos_7_dias_mm": 20.1,
@@ -119,7 +119,7 @@
         {
           "data": "2026-12-13",
           "chuva_mm": 3.3,
-          "prob_pct": 55,
+          "prob_pct": 76,
           "tmax": 33.0,
           "tmin": 24.3,
           "et0_mm": 4.72
@@ -127,7 +127,7 @@
         {
           "data": "2026-12-14",
           "chuva_mm": 5.8,
-          "prob_pct": 75,
+          "prob_pct": 81,
           "tmax": 32.5,
           "tmin": 24.3,
           "et0_mm": 3.98
@@ -143,7 +143,7 @@
         {
           "data": "2026-12-16",
           "chuva_mm": 5.3,
-          "prob_pct": 55,
+          "prob_pct": 33,
           "tmax": 33.5,
           "tmin": 22.9,
           "et0_mm": 5.02
@@ -159,7 +159,7 @@
         {
           "data": "2026-12-18",
           "chuva_mm": 4.8,
-          "prob_pct": 64,
+          "prob_pct": 63,
           "tmax": 33.3,
           "tmin": 24.6,
           "et0_mm": 3.98
@@ -167,7 +167,7 @@
         {
           "data": "2026-12-19",
           "chuva_mm": 4.2,
-          "prob_pct": 59,
+          "prob_pct": 60,
           "tmax": 33.9,
           "tmin": 24.3,
           "et0_mm": 3.84

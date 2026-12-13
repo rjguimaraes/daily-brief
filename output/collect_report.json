@@ -11,32 +11,12 @@
     }
   },
   "BCB Selic": {
-    "ok": true,
-    "series": {
-      "selic_meta": {
-        "novos": 1,
-        "revisados": [],
-        "futuros_descartados": 0,
-        "recebidos": 21
-      }
-    }
+    "ok": false,
+    "erro": "RuntimeError: falha após 3 tentativas: HTTP 503 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados"
   },
   "BCB IPCA": {
-    "ok": true,
-    "series": {
-      "ipca_12m": {
-        "novos": 0,
-        "revisados": [],
-        "futuros_descartados": 0,
-        "recebidos": 17
-      },
-      "ipca_mensal": {
-        "novos": 0,
-        "revisados": [],
-        "futuros_descartados": 0,
-        "recebidos": 17
-      }
-    }
+    "ok": false,
+    "erro": "RuntimeError: falha após 3 tentativas: HTTP 503 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados"
   },
   "B3 Ibovespa": {
     "ok": true,
