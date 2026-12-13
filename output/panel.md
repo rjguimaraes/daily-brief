@@ -1,4 +1,4 @@
-**Painel — referência 12/12/26** · comparativos ancorados na data de cada observação
+**Painel — referência 13/12/26** · comparativos ancorados na data de cada observação
 
 | Indicador | Atual | vs. dia anterior | vs. ~1 mês | YTD | vs. ~1 ano | Leitura |
 | --- | --- | --- | --- | --- | --- | --- |
