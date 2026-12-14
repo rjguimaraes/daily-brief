@@ -1,6 +1,6 @@
 {
   "data_referencia": "2026-12-14",
-  "gerado_em_utc": "2026-12-14T13:21:35+00:00",
+  "gerado_em_utc": "2026-12-14T22:30:50+00:00",
   "indicadores": 21,
   "ok": 21,
   "defasados": [],
@@ -21,9 +21,7 @@
       "y1": "histórico começa em 2026-10-08"
     }
   },
-  "fontes_com_falha": {
-    "BCB IPCA": "RuntimeError: falha após 3 tentativas: HTTP 503 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados"
-  },
+  "fontes_com_falha": {},
   "revisoes": {},
   "alertas_salto_diario": {
     "bezerro_to": [
@@ -34,9 +32,5 @@
       }
     ]
   },
-  "divergencias_ptax_olinda_vs_sgs1": [
-    {
-      "erro": "checagem SGS 1 indisponível: Expecting value: line 1 column 1 (char 0)"
-    }
-  ]
+  "divergencias_ptax_olinda_vs_sgs1": []
 }
