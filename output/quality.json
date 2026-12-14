@@ -1,19 +1,9 @@
 {
   "data_referencia": "2026-12-14",
-  "gerado_em_utc": "2026-12-14T08:48:15+00:00",
+  "gerado_em_utc": "2026-12-14T13:21:35+00:00",
   "indicadores": 21,
-  "ok": 12,
-  "defasados": [
-    "brent_futuro",
-    "boi_gordo_sp",
-    "boi_comum_go_sul",
-    "boi_comum_to_sul",
-    "bezerro_ms",
-    "rel_bezerro_boi_to",
-    "rel_troca_cepea",
-    "soja_paranagua",
-    "milho_cepea"
-  ],
+  "ok": 21,
+  "defasados": [],
   "ausentes": [],
   "comparativos_preenchidos": 78,
   "comparativos_possiveis": 84,
@@ -31,7 +21,9 @@
       "y1": "histórico começa em 2026-10-08"
     }
   },
-  "fontes_com_falha": {},
+  "fontes_com_falha": {
+    "BCB IPCA": "RuntimeError: falha após 3 tentativas: HTTP 503 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados"
+  },
   "revisoes": {},
   "alertas_salto_diario": {
     "bezerro_to": [
@@ -42,5 +34,9 @@
       }
     ]
   },
-  "divergencias_ptax_olinda_vs_sgs1": []
+  "divergencias_ptax_olinda_vs_sgs1": [
+    {
+      "erro": "checagem SGS 1 indisponível: Expecting value: line 1 column 1 (char 0)"
+    }
+  ]
 }

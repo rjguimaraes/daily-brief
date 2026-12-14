@@ -1,21 +1,20 @@
 {
-  "data_brt": "2026-12-10",
-  "gerado_em": "2026-12-10T11:01-03:00",
-  "titulo": "Painel atualizado — 10/12/2026",
-  "novos": 9,
+  "data_brt": "2026-12-14",
+  "gerado_em": "2026-12-14T10:22-03:00",
+  "titulo": "Painel atualizado — 14/12/2026",
+  "novos": 14,
   "datas_agro": {
-    "Boi gordo SP (Indicador CEPEA/ESALQ)": "09/12",
-    "Boi comum GO Região Sul (Scot, bruto à vista)": "08/12",
-    "Boi comum TO Sul (Scot, bruto à vista)": "08/12",
-    "Bezerro MS (Indicador CEPEA/ESALQ)": "09/12",
-    "Bezerro Nelore TO (Datagro, estado)": "09/12",
-    "Ágio do bezerro TO (@ de bezerro ÷ @ de boi TO Sul)": "08/12",
-    "Relação de troca CEPEA (@ de boi SP por bezerro MS)": "09/12",
-    "Soja Paranaguá (Indicador CEPEA/ESALQ)": "09/12",
-    "Milho (Indicador CEPEA/ESALQ, Campinas)": "09/12",
-    "Brent futuro (1º vencimento)": "09/12"
+    "Boi gordo SP (Indicador CEPEA/ESALQ)": "11/12",
+    "Boi comum GO Região Sul (Scot, bruto à vista)": "10/12",
+    "Boi comum TO Sul (Scot, bruto à vista)": "10/12",
+    "Bezerro MS (Indicador CEPEA/ESALQ)": "11/12",
+    "Bezerro Nelore TO (Datagro, estado)": "11/12",
+    "Ágio do bezerro TO (@ de bezerro ÷ @ de boi TO Sul)": "10/12",
+    "Relação de troca CEPEA (@ de boi SP por bezerro MS)": "11/12",
+    "Soja Paranaguá (Indicador CEPEA/ESALQ)": "11/12",
+    "Milho (Indicador CEPEA/ESALQ, Campinas)": "11/12",
+    "Brent futuro (1º vencimento)": "11/12"
   },
   "pdf": "output/painel_agro.pdf",
-  "email_enviado": true,
-  "email_id": "1a262451c273722c"
+  "email_enviado": false
 }
