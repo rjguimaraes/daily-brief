@@ -1,0 +1,507 @@
+{
+ "criado_em": "2026-12-14",
+ "motivo": "Pedido do leitor em 14/12/2026: não leu Aprendas, Ideias de Negócio, Español e Ideias & Perspectivas desde 26/11; reciclar a partir de 15/12, em ordem cronológica, antes de voltar a gerar conteúdo novo.",
+ "excluidos": "Aprenda de estoicismo (29/11, repetido em 06/12): o leitor leu e comentou em 06/12. Repetições de 02–05/12 não entram (mesmo conteúdo de 27–30/11).",
+ "filas": {
+  "aprenda": [
+   {
+    "origem": "2026-11-26",
+    "titulo": "Transtorno bipolar (2/3): como conviver sem se afetar",
+    "cabecalho": "## 10. Aprenda — Transtorno bipolar (2/3): como conviver sem se afetar",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-11-27",
+    "titulo": "Como ajudar numa crise (série bipolaridade, parte 3 de 3)",
+    "cabecalho": "## 10. Aprenda — Como ajudar numa crise (série bipolaridade, parte 3 de 3)",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-11-28",
+    "titulo": "Rios voadores: a chuva que a Amazônia exporta",
+    "cabecalho": "## 10. Aprenda — Rios voadores: a chuva que a Amazônia exporta",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-11-30",
+    "titulo": "O medo: o alarme que dispara antes de você pensar",
+    "cabecalho": "## 10. Aprenda — O medo: o alarme que dispara antes de você pensar",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-01",
+    "titulo": "Partidas dobradas: o livro de contas que ensinou o mundo a medir o lucro",
+    "cabecalho": "## 10. Aprenda — Partidas dobradas: o livro de contas que ensinou o mundo a medir o lucro",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-07",
+    "titulo": "Budismo: a sede que não passa",
+    "cabecalho": "## 10. Aprenda — Budismo: a sede que não passa",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-08",
+    "titulo": "Quem paga o imposto de verdade",
+    "cabecalho": "## 10. Aprenda — Quem paga o imposto de verdade",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-09",
+    "titulo": "Respiração lenta e o nervo vago: o freio do corpo que dá para acionar",
+    "cabecalho": "## 10. Aprenda — Respiração lenta e o nervo vago: o freio do corpo que dá para acionar",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-10",
+    "titulo": "O contêiner: a caixa de aço que encolheu o mundo",
+    "cabecalho": "## 10. Aprenda — O contêiner: a caixa de aço que encolheu o mundo",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-11",
+    "titulo": "A lógica da ação coletiva: por que poucos organizados vencem muitos dispersos",
+    "cabecalho": "## 10. Aprenda — A lógica da ação coletiva: por que poucos organizados vencem muitos dispersos",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-12",
+    "titulo": "O shabat: o judaísmo e a ideia de santificar o tempo",
+    "cabecalho": "## 10. Aprenda — O shabat: o judaísmo e a ideia de santificar o tempo",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-13",
+    "titulo": "Epicuro e o jardim: o prazer como ausência de perturbação",
+    "cabecalho": "## 10. Aprenda — Epicuro e o jardim: o prazer como ausência de perturbação",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-14",
+    "titulo": "A regra do pico-fim: a memória de uma experiência não é a soma dela",
+    "cabecalho": "## 10. Aprenda — A regra do pico-fim: a memória de uma experiência não é a soma dela",
+    "usado_em": null
+   }
+  ],
+  "ideia": [
+   {
+    "origem": "2026-11-26",
+    "titulo": "Barragem em Dia GO",
+    "cabecalho": "## 13. Ideia de Negócio — Barragem em Dia GO",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-11-27",
+    "titulo": "Cambio 10 Asunción: troca de óleo em 10 minutos, sem descer do carro, no Paraguai",
+    "cabecalho": "## 13. Ideia de Negócio — Cambio 10 Asunción: troca de óleo em 10 minutos, sem descer do carro, no Paraguai",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-11-28",
+    "titulo": "Soro Nelore: soro fetal bovino vendido em dólar a laboratórios",
+    "cabecalho": "## 13. Ideia de Negócio — Soro Nelore: soro fetal bovino vendido em dólar a laboratórios",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-11-29",
+    "titulo": "Central Aberta: comprar uma central de sêmen regional e alugar a baia",
+    "cabecalho": "## 13. Ideia de Negócio — Central Aberta: comprar uma central de sêmen regional e alugar a baia",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-11-30",
+    "titulo": "Hangar Sudoeste: vender a vaga de hangar antes de construir",
+    "cabecalho": "## 13. Ideia de Negócio — Hangar Sudoeste: vender a vaga de hangar antes de construir",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-01",
+    "titulo": "Baru de Pasto",
+    "cabecalho": "## 13. Ideia de Negócio — Baru de Pasto",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-06",
+    "titulo": "Peça de Safra: desmanche de colheitadeiras e tratores no sudoeste goiano",
+    "cabecalho": "## 13. Ideia de Negócio — Peça de Safra: desmanche de colheitadeiras e tratores no sudoeste goiano",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-07",
+    "titulo": "Reserva Pronta: compensação de Reserva Legal em Goiás",
+    "cabecalho": "## 13. Ideia de Negócio — Reserva Pronta: compensação de Reserva Legal em Goiás",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-08",
+    "titulo": "Faixa Justa: contra-laudo para quem tem a fazenda cortada por linha de transmissão",
+    "cabecalho": "## 13. Ideia de Negócio — Faixa Justa: contra-laudo para quem tem a fazenda cortada por linha de transmissão",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-09",
+    "titulo": "Rede Prenhez GO-TO",
+    "cabecalho": "## 13. Ideia de Negócio — Rede Prenhez GO-TO",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-10",
+    "titulo": "Vaca de Volta PY",
+    "cabecalho": "## 13. Ideia de Negócio — Vaca de Volta PY",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-11",
+    "titulo": "Semente de Pasto Laçada",
+    "cabecalho": "## 13. Ideia de Negócio — Semente de Pasto Laçada",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-12",
+    "titulo": "Café de Janela Rio Verde",
+    "cabecalho": "## 13. Ideia de Negócio — Café de Janela Rio Verde",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-13",
+    "titulo": "Touro a Meias Laçada",
+    "cabecalho": "## 13. Ideia de Negócio — Touro a Meias Laçada",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-14",
+    "titulo": "Martillo Propio PY",
+    "cabecalho": "## 13. Ideia de Negócio — Martillo Propio PY",
+    "usado_em": null
+   }
+  ],
+  "espanhol": [
+   {
+    "origem": "2026-11-26",
+    "cabecalho": "## 12. Español",
+    "titulo": "Consejo del día: verbos como *gustar*",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-11-27",
+    "cabecalho": "## 12. Español",
+    "titulo": "Consejo del día: pretérito imperfecto × pretérito indefinido",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-11-28",
+    "cabecalho": "## 12. Español",
+    "titulo": "Consejo del día: *seguir* + gerundio y *volver a* + infinitivo",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-11-29",
+    "cabecalho": "## 12. Español",
+    "titulo": "Consejo del día: *estar* + gerundio",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-11-30",
+    "cabecalho": "## 12. Español",
+    "titulo": "Consejo del día: *llevar* + gerundio",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-01",
+    "cabecalho": "## 12. Español",
+    "titulo": "Consejo del día: *ponerse a* + infinitivo × *dejar de* + infinitivo",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-06",
+    "cabecalho": "## 12. Español",
+    "titulo": "Consejo del día: *ir a* + infinitivo (el futuro de todos los días)",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-07",
+    "cabecalho": "## 12. Español",
+    "titulo": "Consejo del día: el presente de indicativo (tiempos verbales, 1)",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-08",
+    "cabecalho": "## 12. Español",
+    "titulo": "Consejo del día: acabar de, terminar de, acabar por",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-09",
+    "cabecalho": "## 12. Español",
+    "titulo": "Consejo del día: no dejes el objeto en el aire (lo, la, los, las)",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-10",
+    "cabecalho": "## 12. Español",
+    "titulo": "Consejo del día: \"para mí\" y \"por mí\" no son lo mismo",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-11",
+    "cabecalho": "## 12. Español",
+    "titulo": "Consejo del día: el pretérito indefinido (hablé, comí, viví)",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-12",
+    "cabecalho": "## 12. Español",
+    "titulo": "Consejo del día: pronombres con perífrasis (*lo voy a comprar* = *voy a comprarlo*)",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-13",
+    "cabecalho": "## 12. Español",
+    "titulo": "Consejo del día: conectores de consecuencia (*por eso*, *así que*, *por lo tanto*)",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-14",
+    "cabecalho": "## 12. Español",
+    "titulo": "Consejo del día: el pretérito imperfecto (tiempos verbales, 3)",
+    "usado_em": null
+   }
+  ],
+  "textos": [
+   {
+    "origem": "2026-11-26",
+    "titulo": "Liberals Are Wrong to Fear the Internet",
+    "url": "https://www.persuasion.community/p/no-social-media-isnt-destroying-democracy",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-11-26",
+    "titulo": "A Victorian Defense of AI",
+    "url": "https://lawliberty.org/a-victorian-defense-of-ai/",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-11-27",
+    "titulo": "Serbia's Experiment: Combining Democracy & Meritocracy",
+    "url": "https://www.noemamag.com/serbias-experiment-combining-democracy-meritocracy",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-11-27",
+    "titulo": "South African Voters Demand Lights, Water, and Roads",
+    "url": "https://www.civitasinstitute.org/research/south-african-voters-demand-lights-water-and-roads",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-11-28",
+    "titulo": "Flax Seeds of Revolution",
+    "url": "https://daily.jstor.org/flax-seeds-of-revolution/",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-11-28",
+    "titulo": "The Bureaucrat's Alibi",
+    "url": "https://thereader.mitpress.mit.edu/the-bureaucrats-alibi/",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-11-29",
+    "titulo": "It's not political: the young fashionistas of Tehran",
+    "url": "https://aeon.co/essays/its-not-political-the-young-fashionistas-of-tehran",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-11-29",
+    "titulo": "The Flower with a Flame Inside",
+    "url": "https://nautil.us/the-flower-with-a-flame-inside-1286982",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-11-30",
+    "titulo": "Will We All Go Together When We Go?",
+    "url": "https://quillette.com/2026/11/23/will-we-all-go-together-when-we-go-ai-alignment-scott-alexander-doomerism/",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-11-30",
+    "titulo": "The End Of Extraction",
+    "url": "https://www.noemamag.com/the-end-of-extraction/",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-11-30",
+    "titulo": "India is quietly doing great",
+    "url": "https://www.noahpinion.blog/p/india-is-quietly-doing-great",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-11-30",
+    "titulo": "Do Not Tread Lightly",
+    "url": "https://www.palladiummag.com/2026/11/02/do-not-tread-lightly",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-11-30",
+    "titulo": "How to Train Your Elites",
+    "url": "https://firstthings.com/how-to-train-your-elites/",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-01",
+    "titulo": "The unfair edge of biotech hedge funds",
+    "url": "https://www.worksinprogress.news/p/the-unfair-edge-of-biotech-hedge",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-01",
+    "titulo": "Nasser's long road to Suez",
+    "url": "https://engelsbergideas.com/essays/nassers-long-road-to-suez/",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-06",
+    "titulo": "Are Wild Animals Miserable?",
+    "url": "https://www.thenewatlantis.com/publications/are-wild-animals-miserable",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-06",
+    "titulo": "Marginal Grains",
+    "url": "https://asteriskmag.com/issues/16/marginal-grains",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-07",
+    "titulo": "'They Should Be Dead': How Snow Insects Survive Freezing Temps",
+    "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-07",
+    "titulo": "A Politics of Essentials",
+    "url": "https://phenomenalworld.org/analysis/a-politics-of-essentials/",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-07",
+    "titulo": "Tariffs and sovereignty: the history of Canada–US trade",
+    "url": "https://engelsbergideas.com/essays/tariffs-sovereignty-canada-us-trade/",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-07",
+    "titulo": "Sociology's Forgotten Traditionalist",
+    "url": "https://lawliberty.org/sociologys-forgotten-traditionalist/",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-07",
+    "titulo": "Is mental illness universal?",
+    "url": "https://aeon.co/essays/are-mental-illnesses-universal-or-are-they-culturally-specific",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-08",
+    "titulo": "Enemy Mine",
+    "url": "https://thebaffler.com/latest/enemy-mine-rawoot",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-08",
+    "titulo": "Before Mountain Biking Became One of the Most Popular Recreational Sports, Adventurous Souls of the American West Had to Invent a Rugged Bike",
+    "url": "https://www.smithsonianmag.com/innovation/before-mountain-biking-became-popular-recreational-sports-adventurous-souls-american-west-invent-rugged-bike-180989645/",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-09",
+    "titulo": "The Left's War on Gig",
+    "url": "https://www.city-journal.org/article/gig-workers-labor-mandates",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-09",
+    "titulo": "How the Biggest Financial Crisis Bond Villain Masterminded the AI Bubble",
+    "url": "https://prospect.org/2026/12/04/how-biggest-financial-crisis-bond-villain-masterminded-ai-bubble/",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-10",
+    "titulo": "The Strange History of Future Sea Level Rise",
+    "url": "https://undark.org/2026/11/27/sea-level-rise/",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-10",
+    "titulo": "Adam Smith's Simple Formula Explains Argentina's Rise, Fall, and Comeback",
+    "url": "https://reason.com/2026/11/28/a-peaceful-easy-and-tolerable-argentina/",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-11",
+    "titulo": "The best money ever spent",
+    "url": "https://worksinprogress.co/issue/how-the-world-wiped-out-smallpox/",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-11",
+    "titulo": "Intellectual Debt After Generative AI",
+    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-12",
+    "titulo": "Heat Can Kill. It Can Also Heal",
+    "url": "https://nautil.us/heat-can-kill-it-can-also-heal-1287047",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-12",
+    "titulo": "Classical music is more elitist than ever",
+    "url": "https://unherd.com/2026/12/classical-music-is-more-elitist-than-ever/",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-13",
+    "titulo": "The Veterinary Hospital That Fights Wildlife Crime",
+    "url": "https://biographic.com/the-veterinary-hospital-that-fights-wildlife-crime/",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-13",
+    "titulo": "The vindication of Ernst Mach?",
+    "url": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-14",
+    "titulo": "Who Will Stock the Toothpaste?",
+    "url": "https://dissentmagazine.org/article/blueprint-market-socialism-review",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-14",
+    "titulo": "The Abundance Left Is Flirting With Trump's Theory of Power",
+    "url": "https://www.persuasion.community/p/the-abundance-left-is-flirting-with",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-14",
+    "titulo": "The Mint of Intelligence",
+    "url": "https://www.palladiummag.com/2026/12/10/the-mint-of-intelligence",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-14",
+    "titulo": "How to Turn a Philanderer Into a Father",
+    "url": "https://asteriskmag.com/issues/16/how-to-turn-a-philanderer-into-a-father",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-14",
+    "titulo": "After Disenchantment",
+    "url": "https://firstthings.com/after-disenchantment/",
+    "usado_em": null
+   }
+  ]
+ }
+}

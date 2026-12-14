@@ -24,6 +24,25 @@ Lido pela tarefa agendada antes de cada edição. Mudou uma preferência? Atuali
 - Modelo de referência (estrutura, tom, nível de verificação): a edição de teste de 10/10/2026,
   link em `editions/index.jsonl`.
 
+## Reciclagem de conteúdo não lido (desde 15/12/2026, pedido do leitor em 14/12)
+O leitor não leu os Aprendas, as Ideias de Negócio, o Español e as Ideias & Perspectivas desde 26/11. Enquanto houver
+item pendente em `memory/reciclagem.json`, essas seções **não geram conteúdo novo**: reapresentam o que já saiu, em ordem
+cronológica, um item por edição em cada fila (textos: 2 por dia, 5 na segunda). Conhecimento Rápido, Radar e o resto
+seguem normais.
+- **Como:** pegar o primeiro item da fila com `usado_em` nulo, copiar a seção de `editions/<origem>.md` (do cabeçalho
+  `##` até o próximo `##`; nos textos, o bloco `###` do artigo) e abrir com a linha em itálico
+  "*Reciclado da edição de DD/MM, que ficou sem leitura.*". Sem reescrever: só ajuste mínimo para as regras atuais
+  (tirar "repetição de…", datas relativas como "hoje"/"amanhã" que ficaram falsas, qualquer menção a locação de touros;
+  em Aprendas anteriores a 06/12, exemplos de fazenda no corpo vão para "Paralelo com a fazenda"; no Español, palavra
+  de agro troca por uma geral nova, registrada em `espanhol.jsonl`).
+- **Español:** recicla Consejo, Tres palabras nuevas, Miniejercicio e Respuestas; a **Noticia de Paraguay continua nova
+  todo dia** (é notícia, perde valor reciclada). O repaso pode citar palavras da fila reciclada.
+- **I&P:** a frase de abertura que liga os textos é nova, escrita para a dupla (ou os 5) do dia.
+- Marcar `usado_em` com a data da edição em `memory/reciclagem.json` e não registrar o item reciclado como novo nos
+  `*.jsonl` (no `editions/index.jsonl`, citar "reciclados: …"). Status da edição diz o que foi reciclado e quantos faltam.
+- Fila acabou numa seção → ela volta a gerar conteúdo novo pelas regras normais. Estoicismo (29/11) ficou fora: foi
+  lido e comentado em 06/12.
+
 ## Ordem de trabalho
 1. `git pull`. Ler: `memory/perfil.md`, `memory/criterios_conteudo.md`, os `memory/*.jsonl`
    (últimos 30 dias), `config/indicators.yaml`.
