@@ -587,35 +587,35 @@
   {
     "status": "ok",
     "atual": {
-      "data": "2026-12-13",
-      "valor": 47568.4,
-      "idade_dias": 1
+      "data": "2026-12-14",
+      "valor": 45702.56,
+      "idade_dias": 0
     },
     "d1": {
-      "data_ref": "2026-12-12",
-      "valor_ref": 47606.49,
-      "variacao": -0.08001009946332349,
+      "data_ref": "2026-12-13",
+      "valor_ref": 47568.4,
+      "variacao": -3.922435902826249,
       "unidade_variacao": "%"
     },
     "m1": {
-      "alvo": "2026-11-13",
-      "data_ref": "2026-11-13",
-      "valor_ref": 64113.26,
-      "variacao": -25.805675768164026,
+      "alvo": "2026-11-14",
+      "data_ref": "2026-11-14",
+      "valor_ref": 64117.21,
+      "variacao": -28.720292102541578,
       "unidade_variacao": "%"
     },
     "ytd": {
       "alvo": "2025-12-31",
       "data_ref": "2025-12-31",
       "valor_ref": 87497.94,
-      "variacao": -45.634834374386415,
+      "variacao": -47.76727314951644,
       "unidade_variacao": "%"
     },
     "y1": {
-      "alvo": "2025-12-13",
-      "data_ref": "2025-12-13",
-      "valor_ref": 90255.32,
-      "variacao": -47.29573835647584,
+      "alvo": "2025-12-14",
+      "data_ref": "2025-12-14",
+      "valor_ref": 88171.61,
+      "variacao": -48.16635422671766,
       "unidade_variacao": "%"
     },
     "id": "bitcoin",
