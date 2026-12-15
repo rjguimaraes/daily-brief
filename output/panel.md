@@ -10,7 +10,7 @@
 | Fed Funds intervalo-alvo | 4,00–4,25 % a.a., efetiva 4,14% (11/12/26) | 0 pb | +25 pb | +50 pb | +50 pb |  |
 | Treasury 10 anos | 4,86 % a.a. (14/12/26) | −2 pb | −29 pb | +68 pb | +67 pb |  |
 | Brent spot (Europe Brent FOB) | 101,36 US$/barril (08/12/26) | +6,5% | +3,6% | +65,2% | +60,1% |  |
-| Brent futuro (1º vencimento) | 84,77 US$/barril (11/12/26) | −6,0% | −8,6% | +39,3% | +38,3% | Preço citado no noticiário; coleta do notebook na noite anterior. O spot da EIA (linha acima) sai uma vez por semana. |
+| Brent futuro (1º vencimento) | 84,78 US$/barril (14/12/26) | +0,0% | −11,5% | +39,3% | +38,7% | Preço citado no noticiário; coleta do notebook na noite anterior. O spot da EIA (linha acima) sai uma vez por semana. |
 | Ouro — ETF GLD (SPDR Gold Shares) | 335,36 US$/cota (14/12/26) | −1,6% | −5,7% | −15,4% | −15,2% |  |
 | Bitcoin | 45.703 US$ (14/12/26) | −3,9% | −28,7% | −47,8% | −48,2% |  |
 | Boi gordo SP (Indicador CEPEA/ESALQ) | 394,55 R$/@ (14/12/26) | −0,1% | −0,2% | +23,6% | +23,0% |  |

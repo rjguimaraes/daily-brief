@@ -497,35 +497,35 @@
   {
     "status": "ok",
     "atual": {
-      "data": "2026-12-11",
-      "valor": 84.77,
-      "idade_dias": 4
+      "data": "2026-12-14",
+      "valor": 84.78,
+      "idade_dias": 1
     },
     "d1": {
-      "data_ref": "2026-12-10",
-      "valor_ref": 90.18,
-      "variacao": -5.999112885340441,
+      "data_ref": "2026-12-11",
+      "valor_ref": 84.77,
+      "variacao": 0.01179662616492827,
       "unidade_variacao": "%"
     },
     "m1": {
-      "alvo": "2026-11-11",
-      "data_ref": "2026-11-11",
-      "valor_ref": 92.76,
-      "variacao": -8.613626563173792,
+      "alvo": "2026-11-14",
+      "data_ref": "2026-11-13",
+      "valor_ref": 95.84,
+      "variacao": -11.540066777963276,
       "unidade_variacao": "%"
     },
     "ytd": {
       "alvo": "2025-12-31",
       "data_ref": "2025-12-31",
       "valor_ref": 60.85,
-      "variacao": 39.309778142974515,
+      "variacao": 39.326211996713226,
       "unidade_variacao": "%"
     },
     "y1": {
-      "alvo": "2025-12-11",
-      "data_ref": "2025-12-11",
-      "valor_ref": 61.28,
-      "variacao": 38.332245430809394,
+      "alvo": "2025-12-14",
+      "data_ref": "2025-12-12",
+      "valor_ref": 61.12,
+      "variacao": 38.710732984293195,
       "unidade_variacao": "%"
     },
     "id": "brent_futuro",
