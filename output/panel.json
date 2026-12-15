@@ -4,7 +4,7 @@
     "atual": {
       "data": "2026-12-14",
       "valor": 5.7686,
-      "idade_dias": 0
+      "idade_dias": 1
     },
     "d1": {
       "data_ref": "2026-12-11",
@@ -49,7 +49,7 @@
     "atual": {
       "data": "2026-12-14",
       "valor": 163550.43,
-      "idade_dias": 0
+      "idade_dias": 1
     },
     "d1": {
       "data_ref": "2026-12-11",
@@ -94,7 +94,7 @@
     "atual": {
       "data": "2026-12-11",
       "valor": 7066.17,
-      "idade_dias": 3
+      "idade_dias": 4
     },
     "d1": {
       "data_ref": "2026-12-10",
@@ -137,19 +137,19 @@
   {
     "status": "ok",
     "atual": {
-      "data": "2026-12-14",
+      "data": "2026-12-15",
       "valor": 13.75,
       "idade_dias": 0
     },
     "d1": {
-      "data_ref": "2026-12-13",
+      "data_ref": "2026-12-14",
       "valor_ref": 13.75,
       "variacao": 0.0,
       "unidade_variacao": "pb"
     },
     "m1": {
-      "alvo": "2026-11-14",
-      "data_ref": "2026-11-14",
+      "alvo": "2026-11-15",
+      "data_ref": "2026-11-15",
       "valor_ref": 13.75,
       "variacao": 0.0,
       "unidade_variacao": "pb"
@@ -162,8 +162,8 @@
       "unidade_variacao": "pb"
     },
     "y1": {
-      "alvo": "2025-12-14",
-      "data_ref": "2025-12-14",
+      "alvo": "2025-12-15",
+      "data_ref": "2025-12-15",
       "valor_ref": 15.0,
       "variacao": -125.0,
       "unidade_variacao": "pb"
@@ -184,7 +184,7 @@
     "atual": {
       "data": "2026-11-01",
       "valor": 4.82,
-      "idade_dias": 43
+      "idade_dias": 44
     },
     "d1": {
       "data_ref": "2026-10-01",
@@ -229,7 +229,7 @@
     "atual": {
       "data": "2026-11-01",
       "valor": 0.36,
-      "idade_dias": 43
+      "idade_dias": 44
     },
     "d1": {
       "data_ref": "2026-10-01",
@@ -274,7 +274,7 @@
     "atual": {
       "data": "2026-12-11",
       "valor": 4.14,
-      "idade_dias": 3
+      "idade_dias": 4
     },
     "d1": {
       "data_ref": "2026-12-10",
@@ -319,7 +319,7 @@
     "atual": {
       "data": "2026-12-11",
       "valor": 4.25,
-      "idade_dias": 3
+      "idade_dias": 4
     },
     "d1": {
       "data_ref": "2026-12-10",
@@ -364,7 +364,7 @@
     "atual": {
       "data": "2026-12-11",
       "valor": 4.0,
-      "idade_dias": 3
+      "idade_dias": 4
     },
     "d1": {
       "data_ref": "2026-12-10",
@@ -409,7 +409,7 @@
     "atual": {
       "data": "2026-12-14",
       "valor": 4.86,
-      "idade_dias": 0
+      "idade_dias": 1
     },
     "d1": {
       "data_ref": "2026-12-11",
@@ -454,7 +454,7 @@
     "atual": {
       "data": "2026-12-08",
       "valor": 101.36,
-      "idade_dias": 6
+      "idade_dias": 7
     },
     "d1": {
       "data_ref": "2026-12-07",
@@ -499,7 +499,7 @@
     "atual": {
       "data": "2026-12-11",
       "valor": 84.77,
-      "idade_dias": 3
+      "idade_dias": 4
     },
     "d1": {
       "data_ref": "2026-12-10",
@@ -542,35 +542,35 @@
   {
     "status": "ok",
     "atual": {
-      "data": "2026-12-11",
-      "valor": 340.79,
-      "idade_dias": 3
+      "data": "2026-12-14",
+      "valor": 335.36,
+      "idade_dias": 1
     },
     "d1": {
-      "data_ref": "2026-12-10",
-      "valor_ref": 338.14,
-      "variacao": 0.7836990595611493,
+      "data_ref": "2026-12-11",
+      "valor_ref": 340.79,
+      "variacao": -1.5933566125766574,
       "unidade_variacao": "%"
     },
     "m1": {
-      "alvo": "2026-11-11",
-      "data_ref": "2026-11-11",
-      "valor_ref": 365.17,
-      "variacao": -6.676342525399126,
+      "alvo": "2026-11-14",
+      "data_ref": "2026-11-13",
+      "valor_ref": 355.45,
+      "variacao": -5.651990434660281,
       "unidade_variacao": "%"
     },
     "ytd": {
       "alvo": "2025-12-31",
       "data_ref": "2025-12-31",
       "valor_ref": 396.31,
-      "variacao": -14.009235194670833,
+      "variacao": -15.379374731901796,
       "unidade_variacao": "%"
     },
     "y1": {
-      "alvo": "2025-12-11",
-      "data_ref": "2025-12-11",
-      "valor_ref": 393.24,
-      "variacao": -13.337910690672361,
+      "alvo": "2025-12-14",
+      "data_ref": "2025-12-12",
+      "valor_ref": 395.44,
+      "variacao": -15.193202508598013,
       "unidade_variacao": "%"
     },
     "id": "ouro_gld",
@@ -589,7 +589,7 @@
     "atual": {
       "data": "2026-12-14",
       "valor": 45702.56,
-      "idade_dias": 0
+      "idade_dias": 1
     },
     "d1": {
       "data_ref": "2026-12-13",
@@ -634,7 +634,7 @@
     "atual": {
       "data": "2026-12-14",
       "valor": 394.55,
-      "idade_dias": 0
+      "idade_dias": 1
     },
     "d1": {
       "data_ref": "2026-12-11",
@@ -679,7 +679,7 @@
     "atual": {
       "data": "2026-12-11",
       "valor": 384.0,
-      "idade_dias": 3
+      "idade_dias": 4
     },
     "d1": {
       "data_ref": "2026-12-10",
@@ -718,7 +718,7 @@
     "atual": {
       "data": "2026-12-11",
       "valor": 390.0,
-      "idade_dias": 3
+      "idade_dias": 4
     },
     "d1": {
       "data_ref": "2026-12-10",
@@ -757,7 +757,7 @@
     "atual": {
       "data": "2026-12-14",
       "valor": 3691.59,
-      "idade_dias": 0
+      "idade_dias": 1
     },
     "d1": {
       "data_ref": "2026-12-11",
@@ -802,7 +802,7 @@
     "atual": {
       "data": "2026-12-14",
       "valor": 19.0,
-      "idade_dias": 0
+      "idade_dias": 1
     },
     "d1": {
       "data_ref": "2026-12-11",
@@ -847,7 +847,7 @@
     "atual": {
       "data": "2026-12-11",
       "valor": 1.5653846153846154,
-      "idade_dias": 3
+      "idade_dias": 4
     },
     "d1": {
       "data_ref": "2026-12-10",
@@ -886,7 +886,7 @@
     "atual": {
       "data": "2026-12-14",
       "valor": 9.356456722848815,
-      "idade_dias": 0
+      "idade_dias": 1
     },
     "d1": {
       "data_ref": "2026-12-11",
@@ -931,7 +931,7 @@
     "atual": {
       "data": "2026-11-01",
       "valor": 139.9,
-      "idade_dias": 43
+      "idade_dias": 44
     },
     "d1": {
       "data_ref": "2026-10-01",
@@ -976,7 +976,7 @@
     "atual": {
       "data": "2026-12-14",
       "valor": 166.25,
-      "idade_dias": 0
+      "idade_dias": 1
     },
     "d1": {
       "data_ref": "2026-12-11",
@@ -1021,7 +1021,7 @@
     "atual": {
       "data": "2026-12-14",
       "valor": 66.17,
-      "idade_dias": 0
+      "idade_dias": 1
     },
     "d1": {
       "data_ref": "2026-12-11",

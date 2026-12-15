@@ -6,7 +6,7 @@
         "novos": 0,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 15
+        "recebidos": 14
       }
     }
   },
@@ -14,7 +14,7 @@
     "ok": true,
     "series": {
       "selic_meta": {
-        "novos": 0,
+        "novos": 1,
         "revisados": [],
         "futuros_descartados": 0,
         "recebidos": 21
@@ -56,7 +56,7 @@
         "novos": 0,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 13
+        "recebidos": 12
       }
     }
   },
@@ -67,19 +67,19 @@
         "novos": 0,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 13
+        "recebidos": 12
       },
       "fed_funds_alvo_sup": {
         "novos": 0,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 13
+        "recebidos": 12
       },
       "fed_funds_alvo_inf": {
         "novos": 0,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 13
+        "recebidos": 12
       }
     }
   },
@@ -101,7 +101,7 @@
         "novos": 0,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 11
+        "recebidos": 10
       }
     }
   },
@@ -109,10 +109,10 @@
     "ok": true,
     "series": {
       "ouro_gld": {
-        "novos": 0,
+        "novos": 1,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 274
+        "recebidos": 275
       }
     }
   },
@@ -123,7 +123,7 @@
         "novos": 0,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 16
+        "recebidos": 15
       }
     }
   },
@@ -131,10 +131,10 @@
     "ok": true,
     "series": {
       "bitcoin": {
-        "novos": 1,
+        "novos": 0,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 21
+        "recebidos": 20
       }
     }
   },
