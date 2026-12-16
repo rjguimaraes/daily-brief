@@ -43,6 +43,26 @@ seguem normais.
 - Fila acabou numa seção → ela volta a gerar conteúdo novo pelas regras normais. Estoicismo (29/11) ficou fora: foi
   lido e comentado em 06/12.
 
+## Recuperação de 15–16/12 (pedido do leitor em 16/12/2026)
+O leitor não conseguiu ler as edições de 15 e 16/12: "repetir os temas, para as notícias só as mais importantes".
+- **Temas:** os itens reciclados em 15 e 16/12 voltaram para a fila de `memory/reciclagem.json` (`usado_em` nulo). Então 17/12
+  reapresenta Aprenda, Ideia, Español e os 2 textos de 26/11, e 18/12 os de 27/11; depois a fila segue normalmente. A linha em
+  itálico continua "*Reciclado da edição de DD/MM, que ficou sem leitura.*" (DD/MM = a edição de origem, 26/11 ou 27/11).
+- **Conhecimento Rápido:** fila própria `conhecimento_rapido` em `reciclagem.json`: 17/12 repete o de 15/12 (acurácia da DEP) e
+  18/12 o de 16/12 (Skills, trilha módulo 12), copiados de `editions/2026-12-15.md` e `editions/2026-12-16.md` com a mesma linha
+  em itálico. Esses dias não contam no rodízio IA/não-IA; a trilha volta no módulo 13 no primeiro dia de IA depois da fila
+  (alternância retomada a partir da última edição nova, a de 16/12, que foi de IA: o primeiro CR novo depois da fila é não-IA).
+  Fila vazia → CR volta às regras normais.
+- **Notícias de 15–16/12:** só a edição de 17/12 abre o Radar com o bloco "## O que você perdeu em 15 e 16/12" (logo depois da
+  Abertura, sem número): **no máximo 5 notícias, só as mais importantes** daqueles dois dias (critério: grandes fatos das capas
+  e o que muda decisão para a fazenda, os investimentos ou o projeto Paraguai), 1–2 frases cada, com o link já citado na edição
+  de origem e, se houver, o desdobramento até hoje numa frase. Tirar de `memory/radar.jsonl` e das edições; não repetir o
+  resto. Candidatas de referência: 5x2 em vigor e o custo no agro; STF valida a Lei da Dosimetria; G20 termina com a
+  Declaração de Doral sem o Brasil e jantar Trump–Xi sem trégua escrita (vence 10/01); Wall Street/PPI e o Fed falando em alta;
+  janela de carne dos EUA para Brasil e Paraguai usou só 37%. Notícia que tiver fato novo em 17/12 vai para o Radar do dia,
+  não para o bloco.
+- Registrar no status da edição e no `editions/index.jsonl` o que foi repetido.
+
 ## Ordem de trabalho
 1. `git pull`. Ler: `memory/perfil.md`, `memory/criterios_conteudo.md`, os `memory/*.jsonl`
    (últimos 30 dias), `config/indicators.yaml`.

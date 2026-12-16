@@ -8,13 +8,13 @@
     "origem": "2026-11-26",
     "titulo": "Transtorno bipolar (2/3): como conviver sem se afetar",
     "cabecalho": "## 10. Aprenda — Transtorno bipolar (2/3): como conviver sem se afetar",
-    "usado_em": "2026-12-15"
+    "usado_em": null
    },
    {
     "origem": "2026-11-27",
     "titulo": "Como ajudar numa crise (série bipolaridade, parte 3 de 3)",
     "cabecalho": "## 10. Aprenda — Como ajudar numa crise (série bipolaridade, parte 3 de 3)",
-    "usado_em": "2026-12-16"
+    "usado_em": null
    },
    {
     "origem": "2026-11-28",
@@ -88,13 +88,13 @@
     "origem": "2026-11-26",
     "titulo": "Barragem em Dia GO",
     "cabecalho": "## 13. Ideia de Negócio — Barragem em Dia GO",
-    "usado_em": "2026-12-15"
+    "usado_em": null
    },
    {
     "origem": "2026-11-27",
     "titulo": "Cambio 10 Asunción: troca de óleo em 10 minutos, sem descer do carro, no Paraguai",
     "cabecalho": "## 13. Ideia de Negócio — Cambio 10 Asunción: troca de óleo em 10 minutos, sem descer do carro, no Paraguai",
-    "usado_em": "2026-12-16"
+    "usado_em": null
    },
    {
     "origem": "2026-11-28",
@@ -180,13 +180,13 @@
     "origem": "2026-11-26",
     "cabecalho": "## 12. Español",
     "titulo": "Consejo del día: verbos como *gustar*",
-    "usado_em": "2026-12-15"
+    "usado_em": null
    },
    {
     "origem": "2026-11-27",
     "cabecalho": "## 12. Español",
     "titulo": "Consejo del día: pretérito imperfecto × pretérito indefinido",
-    "usado_em": "2026-12-16"
+    "usado_em": null
    },
    {
     "origem": "2026-11-28",
@@ -272,25 +272,25 @@
     "origem": "2026-11-26",
     "titulo": "Liberals Are Wrong to Fear the Internet",
     "url": "https://www.persuasion.community/p/no-social-media-isnt-destroying-democracy",
-    "usado_em": "2026-12-15"
+    "usado_em": null
    },
    {
     "origem": "2026-11-26",
     "titulo": "A Victorian Defense of AI",
     "url": "https://lawliberty.org/a-victorian-defense-of-ai/",
-    "usado_em": "2026-12-15"
+    "usado_em": null
    },
    {
     "origem": "2026-11-27",
     "titulo": "Serbia's Experiment: Combining Democracy & Meritocracy",
     "url": "https://www.noemamag.com/serbias-experiment-combining-democracy-meritocracy",
-    "usado_em": "2026-12-16"
+    "usado_em": null
    },
    {
     "origem": "2026-11-27",
     "titulo": "South African Voters Demand Lights, Water, and Roads",
     "url": "https://www.civitasinstitute.org/research/south-african-voters-demand-lights-water-and-roads",
-    "usado_em": "2026-12-16"
+    "usado_em": null
    },
    {
     "origem": "2026-11-28",
@@ -502,6 +502,26 @@
     "url": "https://firstthings.com/after-disenchantment/",
     "usado_em": null
    }
+  ],
+  "conhecimento_rapido": [
+   {
+    "origem": "2026-12-15",
+    "titulo": "Acurácia da DEP como faixa de erro (\"mudança possível\")",
+    "cabecalho": "## 11. Conhecimento Rápido — Acurácia da DEP como faixa de erro (\"mudança possível\")",
+    "usado_em": null
+   },
+   {
+    "origem": "2026-12-16",
+    "titulo": "Trilha de IA, módulo 12/17: Skills",
+    "cabecalho": "## 11. Conhecimento Rápido — Trilha de IA, módulo 12/17: Skills",
+    "usado_em": null
+   }
   ]
- }
+ },
+ "resets": [
+  {
+   "data": "2026-12-16",
+   "motivo": "Pedido do leitor em 16/12: não leu as edições de 15 e 16/12; repetir os temas. Itens usados em 15–16/12 voltaram para a fila (usado_em nulo); Conhecimento Rápido de 15 e 16/12 entrou numa fila própria."
+  }
+ ]
 }
