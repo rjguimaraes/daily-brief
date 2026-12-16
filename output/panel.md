@@ -10,8 +10,8 @@
 | Fed Funds intervalo-alvo | 4,00–4,25 % a.a., efetiva 4,14% (14/12/26) | 0 pb | +25 pb | +50 pb | +50 pb |  |
 | Treasury 10 anos | 4,84 % a.a. (15/12/26) | −2 pb | −31 pb | +66 pb | +66 pb |  |
 | Brent spot (Europe Brent FOB) | 101,36 US$/barril (08/12/26) | +6,5% | +3,6% | +65,2% | +60,1% |  |
-| Brent futuro (1º vencimento) | 84,78 US$/barril (14/12/26) | +0,0% | −11,5% | +39,3% | +38,7% | Preço citado no noticiário; coleta do notebook na noite anterior. O spot da EIA (linha acima) sai uma vez por semana. |
-| Ouro — ETF GLD (SPDR Gold Shares) | 335,36 US$/cota (14/12/26) | −1,6% | −5,7% | −15,4% | −15,2% |  |
+| Brent futuro (1º vencimento) | 83,17 US$/barril (15/12/26) | −1,9% | −13,2% | +36,7% | +37,3% | Preço citado no noticiário; coleta do notebook na noite anterior. O spot da EIA (linha acima) sai uma vez por semana. |
+| Ouro — ETF GLD (SPDR Gold Shares) | 339,13 US$/cota (15/12/26) | +1,1% | −4,6% | −14,4% | −14,3% |  |
 | Bitcoin | 44.238 US$ (15/12/26) | −3,2% | −32,3% | −49,4% | −48,8% |  |
 | Boi gordo SP (Indicador CEPEA/ESALQ) | 394,50 R$/@ (15/12/26) | −0,0% | −0,2% | +23,6% | +22,8% |  |
 | Boi comum GO Região Sul (Scot, bruto à vista) | 384,00 R$/@ (14/12/26) | 0,0% | +4,3% | —[1] | —[1] |  |

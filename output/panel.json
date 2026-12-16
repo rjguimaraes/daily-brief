@@ -497,35 +497,35 @@
   {
     "status": "ok",
     "atual": {
-      "data": "2026-12-14",
-      "valor": 84.78,
-      "idade_dias": 2
+      "data": "2026-12-15",
+      "valor": 83.17,
+      "idade_dias": 1
     },
     "d1": {
-      "data_ref": "2026-12-11",
-      "valor_ref": 84.77,
-      "variacao": 0.01179662616492827,
+      "data_ref": "2026-12-14",
+      "valor_ref": 84.78,
+      "variacao": -1.8990327907525306,
       "unidade_variacao": "%"
     },
     "m1": {
-      "alvo": "2026-11-14",
+      "alvo": "2026-11-15",
       "data_ref": "2026-11-13",
       "valor_ref": 95.84,
-      "variacao": -11.540066777963276,
+      "variacao": -13.21994991652755,
       "unidade_variacao": "%"
     },
     "ytd": {
       "alvo": "2025-12-31",
       "data_ref": "2025-12-31",
       "valor_ref": 60.85,
-      "variacao": 39.326211996713226,
+      "variacao": 36.680361544782244,
       "unidade_variacao": "%"
     },
     "y1": {
-      "alvo": "2025-12-14",
-      "data_ref": "2025-12-12",
-      "valor_ref": 61.12,
-      "variacao": 38.710732984293195,
+      "alvo": "2025-12-15",
+      "data_ref": "2025-12-15",
+      "valor_ref": 60.56,
+      "variacao": 37.334874504623514,
       "unidade_variacao": "%"
     },
     "id": "brent_futuro",
@@ -542,35 +542,35 @@
   {
     "status": "ok",
     "atual": {
-      "data": "2026-12-14",
-      "valor": 335.36,
-      "idade_dias": 2
+      "data": "2026-12-15",
+      "valor": 339.13,
+      "idade_dias": 1
     },
     "d1": {
-      "data_ref": "2026-12-11",
-      "valor_ref": 340.79,
-      "variacao": -1.5933566125766574,
+      "data_ref": "2026-12-14",
+      "valor_ref": 335.36,
+      "variacao": 1.1241650763358813,
       "unidade_variacao": "%"
     },
     "m1": {
-      "alvo": "2026-11-14",
+      "alvo": "2026-11-15",
       "data_ref": "2026-11-13",
       "valor_ref": 355.45,
-      "variacao": -5.651990434660281,
+      "variacao": -4.591363060908704,
       "unidade_variacao": "%"
     },
     "ytd": {
       "alvo": "2025-12-31",
       "data_ref": "2025-12-31",
       "valor_ref": 396.31,
-      "variacao": -15.379374731901796,
+      "variacao": -14.428099215260781,
       "unidade_variacao": "%"
     },
     "y1": {
-      "alvo": "2025-12-14",
-      "data_ref": "2025-12-12",
-      "valor_ref": 395.44,
-      "variacao": -15.193202508598013,
+      "alvo": "2025-12-15",
+      "data_ref": "2025-12-15",
+      "valor_ref": 395.8,
+      "variacao": -14.317837291561396,
       "unidade_variacao": "%"
     },
     "id": "ouro_gld",
