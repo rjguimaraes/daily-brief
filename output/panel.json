@@ -2,35 +2,35 @@
   {
     "status": "ok",
     "atual": {
-      "data": "2026-12-15",
-      "valor": 5.7868,
-      "idade_dias": 1
+      "data": "2026-12-16",
+      "valor": 5.7691,
+      "idade_dias": 0
     },
     "d1": {
-      "data_ref": "2026-12-14",
-      "valor_ref": 5.7686,
-      "variacao": 0.3155011614603298,
+      "data_ref": "2026-12-15",
+      "valor_ref": 5.7868,
+      "variacao": -0.3058685283749307,
       "unidade_variacao": "%"
     },
     "m1": {
-      "alvo": "2026-11-15",
-      "data_ref": "2026-11-13",
-      "valor_ref": 5.6518,
-      "variacao": 2.3886195548320943,
+      "alvo": "2026-11-16",
+      "data_ref": "2026-11-16",
+      "valor_ref": 5.7324,
+      "variacao": 0.640220501011779,
       "unidade_variacao": "%"
     },
     "ytd": {
       "alvo": "2025-12-31",
       "data_ref": "2025-12-31",
       "valor_ref": 5.5024,
-      "variacao": 5.168653678394897,
+      "variacao": 4.846975865077052,
       "unidade_variacao": "%"
     },
     "y1": {
-      "alvo": "2025-12-15",
-      "data_ref": "2025-12-15",
-      "valor_ref": 5.3929,
-      "variacao": 7.30404791485102,
+      "alvo": "2025-12-16",
+      "data_ref": "2025-12-16",
+      "valor_ref": 5.4505,
+      "variacao": 5.8453352903403255,
       "unidade_variacao": "%"
     },
     "id": "ptax_venda",
@@ -272,18 +272,18 @@
   {
     "status": "ok",
     "atual": {
-      "data": "2026-12-14",
+      "data": "2026-12-15",
       "valor": 4.14,
-      "idade_dias": 2
+      "idade_dias": 1
     },
     "d1": {
-      "data_ref": "2026-12-11",
+      "data_ref": "2026-12-14",
       "valor_ref": 4.14,
       "variacao": 0.0,
       "unidade_variacao": "pb"
     },
     "m1": {
-      "alvo": "2026-11-14",
+      "alvo": "2026-11-15",
       "data_ref": "2026-11-13",
       "valor_ref": 3.88,
       "variacao": 25.99999999999998,
@@ -297,8 +297,8 @@
       "unidade_variacao": "pb"
     },
     "y1": {
-      "alvo": "2025-12-14",
-      "data_ref": "2025-12-12",
+      "alvo": "2025-12-15",
+      "data_ref": "2025-12-15",
       "valor_ref": 3.64,
       "variacao": 49.99999999999996,
       "unidade_variacao": "pb"
@@ -317,18 +317,18 @@
   {
     "status": "ok",
     "atual": {
-      "data": "2026-12-14",
+      "data": "2026-12-15",
       "valor": 4.25,
-      "idade_dias": 2
+      "idade_dias": 1
     },
     "d1": {
-      "data_ref": "2026-12-11",
+      "data_ref": "2026-12-14",
       "valor_ref": 4.25,
       "variacao": 0.0,
       "unidade_variacao": "pb"
     },
     "m1": {
-      "alvo": "2026-11-14",
+      "alvo": "2026-11-15",
       "data_ref": "2026-11-13",
       "valor_ref": 4.0,
       "variacao": 25.0,
@@ -342,8 +342,8 @@
       "unidade_variacao": "pb"
     },
     "y1": {
-      "alvo": "2025-12-14",
-      "data_ref": "2025-12-12",
+      "alvo": "2025-12-15",
+      "data_ref": "2025-12-15",
       "valor_ref": 3.75,
       "variacao": 50.0,
       "unidade_variacao": "pb"
@@ -362,18 +362,18 @@
   {
     "status": "ok",
     "atual": {
-      "data": "2026-12-14",
+      "data": "2026-12-15",
       "valor": 4.0,
-      "idade_dias": 2
+      "idade_dias": 1
     },
     "d1": {
-      "data_ref": "2026-12-11",
+      "data_ref": "2026-12-14",
       "valor_ref": 4.0,
       "variacao": 0.0,
       "unidade_variacao": "pb"
     },
     "m1": {
-      "alvo": "2026-11-14",
+      "alvo": "2026-11-15",
       "data_ref": "2026-11-13",
       "valor_ref": 3.75,
       "variacao": 25.0,
@@ -387,8 +387,8 @@
       "unidade_variacao": "pb"
     },
     "y1": {
-      "alvo": "2025-12-14",
-      "data_ref": "2025-12-12",
+      "alvo": "2025-12-15",
+      "data_ref": "2025-12-15",
       "valor_ref": 3.5,
       "variacao": 50.0,
       "unidade_variacao": "pb"
