@@ -92,35 +92,35 @@
   {
     "status": "ok",
     "atual": {
-      "data": "2026-12-14",
-      "valor": 6984.58,
-      "idade_dias": 1
+      "data": "2026-12-15",
+      "valor": 6893.46,
+      "idade_dias": 0
     },
     "d1": {
-      "data_ref": "2026-12-11",
-      "valor_ref": 7066.17,
-      "variacao": -1.1546566244514334,
+      "data_ref": "2026-12-14",
+      "valor_ref": 6984.58,
+      "variacao": -1.304588106944149,
       "unidade_variacao": "%"
     },
     "m1": {
-      "alvo": "2026-11-14",
+      "alvo": "2026-11-15",
       "data_ref": "2026-11-13",
       "valor_ref": 7561.67,
-      "variacao": -7.631779752356294,
+      "variacao": -8.836804568303036,
       "unidade_variacao": "%"
     },
     "ytd": {
       "alvo": "2025-12-31",
       "data_ref": "2025-12-31",
       "valor_ref": 6845.5,
-      "variacao": 2.0316996567087964,
+      "variacao": 0.7006062376743838,
       "unidade_variacao": "%"
     },
     "y1": {
-      "alvo": "2025-12-14",
-      "data_ref": "2025-12-12",
-      "valor_ref": 6827.41,
-      "variacao": 2.302044259829139,
+      "alvo": "2025-12-15",
+      "data_ref": "2025-12-15",
+      "valor_ref": 6816.51,
+      "variacao": 1.128876800591505,
       "unidade_variacao": "%"
     },
     "id": "sp500",
@@ -587,35 +587,35 @@
   {
     "status": "ok",
     "atual": {
-      "data": "2026-12-14",
-      "valor": 45702.56,
-      "idade_dias": 1
+      "data": "2026-12-15",
+      "valor": 44237.8,
+      "idade_dias": 0
     },
     "d1": {
-      "data_ref": "2026-12-13",
-      "valor_ref": 47568.4,
-      "variacao": -3.922435902826249,
+      "data_ref": "2026-12-14",
+      "valor_ref": 45702.56,
+      "variacao": -3.20498457854439,
       "unidade_variacao": "%"
     },
     "m1": {
-      "alvo": "2026-11-14",
-      "data_ref": "2026-11-14",
-      "valor_ref": 64117.21,
-      "variacao": -28.720292102541578,
+      "alvo": "2026-11-15",
+      "data_ref": "2026-11-15",
+      "valor_ref": 65315.35,
+      "variacao": -32.27043872535322,
       "unidade_variacao": "%"
     },
     "ytd": {
       "alvo": "2025-12-31",
       "data_ref": "2025-12-31",
       "valor_ref": 87497.94,
-      "variacao": -47.76727314951644,
+      "variacao": -49.441323990027655,
       "unidade_variacao": "%"
     },
     "y1": {
-      "alvo": "2025-12-14",
-      "data_ref": "2025-12-14",
-      "valor_ref": 88171.61,
-      "variacao": -48.16635422671766,
+      "alvo": "2025-12-15",
+      "data_ref": "2025-12-15",
+      "valor_ref": 86417.5,
+      "variacao": -48.80921109728932,
       "unidade_variacao": "%"
     },
     "id": "bitcoin",

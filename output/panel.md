@@ -4,7 +4,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | USD/BRL PTAX venda | 5,7868 R$/US$ (15/12/26) | +0,3% | +2,4% | +5,2% | +7,3% |  |
 | Ibovespa | 162.466 pontos (15/12/26) | −0,7% | −5,8% | +0,8% | −0,0% |  |
-| S&P 500 | 6.985 pontos (14/12/26) | −1,2% | −7,6% | +2,0% | +2,3% |  |
+| S&P 500 | 6.893 pontos (15/12/26) | −1,3% | −8,8% | +0,7% | +1,1% |  |
 | Selic-meta | 13,75 % a.a. (15/12/26) | 0 pb | 0 pb | −125 pb | −125 pb |  |
 | IPCA acumulado em 12 meses | 4,82 %; no mês +0,36% (nov/26) | +19 pb | +19 pb | +56 pb | +36 pb | Série mensal: "vs. dia anterior" e "vs. ~1 mês" comparam com o mês anterior. |
 | Fed Funds intervalo-alvo | 4,00–4,25 % a.a., efetiva 4,14% (14/12/26) | 0 pb | +25 pb | +50 pb | +50 pb |  |
@@ -12,7 +12,7 @@
 | Brent spot (Europe Brent FOB) | 101,36 US$/barril (08/12/26) | +6,5% | +3,6% | +65,2% | +60,1% |  |
 | Brent futuro (1º vencimento) | 84,78 US$/barril (14/12/26) | +0,0% | −11,5% | +39,3% | +38,7% | Preço citado no noticiário; coleta do notebook na noite anterior. O spot da EIA (linha acima) sai uma vez por semana. |
 | Ouro — ETF GLD (SPDR Gold Shares) | 335,36 US$/cota (14/12/26) | −1,6% | −5,7% | −15,4% | −15,2% |  |
-| Bitcoin | 45.703 US$ (14/12/26) | −3,9% | −28,7% | −47,8% | −48,2% |  |
+| Bitcoin | 44.238 US$ (15/12/26) | −3,2% | −32,3% | −49,4% | −48,8% |  |
 | Boi gordo SP (Indicador CEPEA/ESALQ) | 394,50 R$/@ (15/12/26) | −0,0% | −0,2% | +23,6% | +22,8% |  |
 | Boi comum GO Região Sul (Scot, bruto à vista) | 384,00 R$/@ (14/12/26) | 0,0% | +4,3% | —[1] | —[1] |  |
 | Boi comum TO Sul (Scot, bruto à vista) | 388,00 R$/@ (14/12/26) | −0,5% | +4,6% | —[2] | —[2] |  |
