@@ -1,15 +1,42 @@
 {
   "BCB PTAX": {
-    "ok": false,
-    "erro": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "ok": true,
+    "series": {
+      "ptax_venda": {
+        "novos": 0,
+        "revisados": [],
+        "futuros_descartados": 0,
+        "recebidos": 14
+      }
+    }
   },
   "BCB Selic": {
-    "ok": false,
-    "erro": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "ok": true,
+    "series": {
+      "selic_meta": {
+        "novos": 0,
+        "revisados": [],
+        "futuros_descartados": 0,
+        "recebidos": 21
+      }
+    }
   },
   "BCB IPCA": {
-    "ok": false,
-    "erro": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "ok": true,
+    "series": {
+      "ipca_12m": {
+        "novos": 0,
+        "revisados": [],
+        "futuros_descartados": 0,
+        "recebidos": 16
+      },
+      "ipca_mensal": {
+        "novos": 0,
+        "revisados": [],
+        "futuros_descartados": 0,
+        "recebidos": 16
+      }
+    }
   },
   "B3 Ibovespa": {
     "ok": true,
@@ -37,22 +64,22 @@
     "ok": true,
     "series": {
       "fed_funds_efetiva": {
-        "novos": 0,
+        "novos": 1,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 13
+        "recebidos": 14
       },
       "fed_funds_alvo_sup": {
-        "novos": 0,
+        "novos": 1,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 13
+        "recebidos": 14
       },
       "fed_funds_alvo_inf": {
-        "novos": 0,
+        "novos": 1,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 13
+        "recebidos": 14
       }
     }
   },
@@ -79,15 +106,8 @@
     }
   },
   "Nasdaq GLD ouro": {
-    "ok": true,
-    "series": {
-      "ouro_gld": {
-        "novos": 0,
-        "revisados": [],
-        "futuros_descartados": 0,
-        "recebidos": 275
-      }
-    }
+    "ok": false,
+    "erro": "RuntimeError: falha após 3 tentativas: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)"
   },
   "Banco Mundial fertilizantes": {
     "ok": true,
