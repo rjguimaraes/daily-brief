@@ -1,18 +1,18 @@
-**Painel — referência 16/12/26** · comparativos ancorados na data de cada observação
+**Painel — referência 17/12/26** · comparativos ancorados na data de cada observação
 
 | Indicador | Atual | vs. dia anterior | vs. ~1 mês | YTD | vs. ~1 ano | Leitura |
 | --- | --- | --- | --- | --- | --- | --- |
 | USD/BRL PTAX venda | 5,7691 R$/US$ (16/12/26) | −0,3% | +0,6% | +4,8% | +5,8% |  |
-| Ibovespa | 162.466 pontos (15/12/26) | −0,7% | −5,8% | +0,8% | −0,0% |  |
-| S&P 500 | 6.893 pontos (15/12/26) | −1,3% | −8,8% | +0,7% | +1,1% |  |
-| Selic-meta | 13,75 % a.a. (16/12/26) | 0 pb | 0 pb | −125 pb | −125 pb |  |
+| Ibovespa | 163.610 pontos (16/12/26) | +0,7% | −3,4% | +1,5% | +3,2% |  |
+| S&P 500 | 6.974 pontos (16/12/26) | +1,2% | −6,0% | +1,9% | +2,6% |  |
+| Selic-meta | 13,75 % a.a. (17/12/26) | 0 pb | 0 pb | −125 pb | −125 pb |  |
 | IPCA acumulado em 12 meses | 4,82 %; no mês +0,36% (nov/26) | +19 pb | +19 pb | +56 pb | +36 pb | Série mensal: "vs. dia anterior" e "vs. ~1 mês" comparam com o mês anterior. |
 | Fed Funds intervalo-alvo | 4,00–4,25 % a.a., efetiva 4,14% (15/12/26) | 0 pb | +25 pb | +50 pb | +50 pb |  |
-| Treasury 10 anos | 4,84 % a.a. (15/12/26) | −2 pb | −31 pb | +66 pb | +66 pb |  |
-| Brent spot (Europe Brent FOB) | 101,36 US$/barril (08/12/26) | +6,5% | +3,6% | +65,2% | +60,1% |  |
+| Treasury 10 anos | 4,90 % a.a. (16/12/26) | +6 pb | −22 pb | +72 pb | +75 pb |  |
+| Brent spot (Europe Brent FOB) | 83,33 US$/barril (15/12/26) | −1,1% | −12,4% | +35,8% | +35,4% |  |
 | Brent futuro (1º vencimento) | 83,17 US$/barril (15/12/26) | −1,9% | −13,2% | +36,7% | +37,3% | Preço citado no noticiário; coleta do notebook na noite anterior. O spot da EIA (linha acima) sai uma vez por semana. |
-| Ouro — ETF GLD (SPDR Gold Shares) | 339,13 US$/cota (15/12/26) | +1,1% | −4,6% | −14,4% | −14,3% |  |
-| Bitcoin | 44.238 US$ (15/12/26) | −3,2% | −32,3% | −49,4% | −48,8% |  |
+| Ouro — ETF GLD (SPDR Gold Shares) | 335,09 US$/cota (16/12/26) | −1,2% | −5,1% | −15,4% | −15,4% |  |
+| Bitcoin | 43.982 US$ (16/12/26) | −0,6% | −32,1% | −49,7% | −49,9% |  |
 | Boi gordo SP (Indicador CEPEA/ESALQ) | 394,50 R$/@ (15/12/26) | −0,0% | −0,2% | +23,6% | +22,8% |  |
 | Boi comum GO Região Sul (Scot, bruto à vista) | 384,00 R$/@ (14/12/26) | 0,0% | +4,3% | —[1] | —[1] |  |
 | Boi comum TO Sul (Scot, bruto à vista) | 388,00 R$/@ (14/12/26) | −0,5% | +4,6% | —[2] | —[2] |  |
