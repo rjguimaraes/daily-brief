@@ -1,6 +1,6 @@
 {
   "data_referencia": "2026-12-17",
-  "gerado_em_utc": "2026-12-17T15:50:03+00:00",
+  "gerado_em_utc": "2026-12-17T22:34:30+00:00",
   "indicadores": 21,
   "ok": 21,
   "defasados": [],
@@ -22,13 +22,7 @@
     }
   },
   "fontes_com_falha": {
-    "BCB PTAX": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-    "BCB Selic": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-    "BCB IPCA": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-    "Nasdaq GLD ouro": "RuntimeError: falha após 3 tentativas: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)",
-    "CEPEA (NA) recentes": "RuntimeError: falha após 3 tentativas: 403 Client Error: Forbidden for url: https://www.noticiasagricolas.com.br/cotacoes/boi-gordo/boi-gordo-indicador-esalq-bmf",
-    "Scot (NA)": "RuntimeError: falha após 3 tentativas: 403 Client Error: Forbidden for url: https://www.noticiasagricolas.com.br/cotacoes/boi-gordo/boi-gordo-scot-consultoria",
-    "Datagro reposição (NA) recentes": "RuntimeError: falha após 3 tentativas: 403 Client Error: Forbidden for url: https://www.noticiasagricolas.com.br/cotacoes/boi-gordo/reposicao-nelore-macho"
+    "Nasdaq GLD ouro": "RuntimeError: falha após 3 tentativas: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)"
   },
   "revisoes": {},
   "alertas_salto_diario": {
@@ -37,12 +31,13 @@
         "de": "2026-12-02",
         "para": "2026-12-03",
         "variacao_pct": 9.74
+      },
+      {
+        "de": "2026-12-16",
+        "para": "2026-12-17",
+        "variacao_pct": 13.38
       }
     ]
   },
-  "divergencias_ptax_olinda_vs_sgs1": [
-    {
-      "erro": "checagem SGS 1 indisponível: Expecting value: line 1 column 1 (char 0)"
-    }
-  ]
+  "divergencias_ptax_olinda_vs_sgs1": []
 }
