@@ -3,10 +3,10 @@
     "ok": true,
     "series": {
       "ptax_venda": {
-        "novos": 0,
+        "novos": 1,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 14
+        "recebidos": 15
       }
     }
   },
@@ -14,7 +14,7 @@
     "ok": true,
     "series": {
       "selic_meta": {
-        "novos": 0,
+        "novos": 1,
         "revisados": [],
         "futuros_descartados": 0,
         "recebidos": 21
@@ -42,10 +42,10 @@
     "ok": true,
     "series": {
       "ibovespa": {
-        "novos": 0,
+        "novos": 1,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 240
+        "recebidos": 241
       }
     }
   },
@@ -53,7 +53,7 @@
     "ok": true,
     "series": {
       "sp500": {
-        "novos": 1,
+        "novos": 0,
         "revisados": [],
         "futuros_descartados": 0,
         "recebidos": 14
@@ -87,23 +87,16 @@
     "ok": true,
     "series": {
       "treasury_10a": {
-        "novos": 0,
+        "novos": 1,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 241
+        "recebidos": 242
       }
     }
   },
   "EIA Brent": {
-    "ok": true,
-    "series": {
-      "brent_spot": {
-        "novos": 0,
-        "revisados": [],
-        "futuros_descartados": 0,
-        "recebidos": 12
-      }
-    }
+    "ok": false,
+    "erro": "RuntimeError: falha após 3 tentativas: 403 Client Error: Forbidden for url: https://www.eia.gov/dnav/pet/hist_xls/RBRTEd.xls"
   },
   "Nasdaq GLD ouro": {
     "ok": false,
@@ -124,7 +117,7 @@
     "ok": true,
     "series": {
       "bitcoin": {
-        "novos": 0,
+        "novos": 1,
         "revisados": [],
         "futuros_descartados": 0,
         "recebidos": 20
