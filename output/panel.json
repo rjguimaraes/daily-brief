@@ -2,35 +2,35 @@
   {
     "status": "ok",
     "atual": {
-      "data": "2026-12-21",
-      "valor": 5.6759,
-      "idade_dias": 1
+      "data": "2026-12-22",
+      "valor": 5.6635,
+      "idade_dias": 0
     },
     "d1": {
-      "data_ref": "2026-12-18",
-      "valor_ref": 5.6807,
-      "variacao": -0.08449662893657006,
+      "data_ref": "2026-12-21",
+      "valor_ref": 5.6759,
+      "variacao": -0.21846755580613442,
       "unidade_variacao": "%"
     },
     "m1": {
-      "alvo": "2026-11-21",
+      "alvo": "2026-11-22",
       "data_ref": "2026-11-19",
       "valor_ref": 5.8889,
-      "variacao": -3.616974307595633,
+      "variacao": -3.827539948037828,
       "unidade_variacao": "%"
     },
     "ytd": {
       "alvo": "2025-12-31",
       "data_ref": "2025-12-31",
       "valor_ref": 5.5024,
-      "variacao": 3.1531695260250237,
+      "variacao": 2.9278133178249455,
       "unidade_variacao": "%"
     },
     "y1": {
-      "alvo": "2025-12-21",
-      "data_ref": "2025-12-19",
-      "valor_ref": 5.516,
-      "variacao": 2.8988397389412723,
+      "alvo": "2025-12-22",
+      "data_ref": "2025-12-22",
+      "valor_ref": 5.5389,
+      "variacao": 2.249544133311665,
       "unidade_variacao": "%"
     },
     "id": "ptax_venda",
