@@ -92,35 +92,35 @@
   {
     "status": "ok",
     "atual": {
-      "data": "2026-12-18",
-      "valor": 7301.33,
-      "idade_dias": 4
+      "data": "2026-12-21",
+      "valor": 7349.16,
+      "idade_dias": 1
     },
     "d1": {
-      "data_ref": "2026-12-17",
-      "valor_ref": 7196.6,
-      "variacao": 1.455270544423759,
+      "data_ref": "2026-12-18",
+      "valor_ref": 7301.33,
+      "variacao": 0.6550861281437781,
       "unidade_variacao": "%"
     },
     "m1": {
-      "alvo": "2026-11-18",
-      "data_ref": "2026-11-18",
-      "valor_ref": 7323.63,
-      "variacao": -0.3044938097637395,
+      "alvo": "2026-11-21",
+      "data_ref": "2026-11-20",
+      "valor_ref": 6910.39,
+      "variacao": 6.349424562144823,
       "unidade_variacao": "%"
     },
     "ytd": {
       "alvo": "2025-12-31",
       "data_ref": "2025-12-31",
       "valor_ref": 6845.5,
-      "variacao": 6.6588269666204125,
+      "variacao": 7.3575341465196065,
       "unidade_variacao": "%"
     },
     "y1": {
-      "alvo": "2025-12-18",
-      "data_ref": "2025-12-18",
-      "valor_ref": 6774.76,
-      "variacao": 7.772526259232793,
+      "alvo": "2025-12-21",
+      "data_ref": "2025-12-19",
+      "valor_ref": 6834.5,
+      "variacao": 7.530324091008844,
       "unidade_variacao": "%"
     },
     "id": "sp500",
