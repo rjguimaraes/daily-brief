@@ -1,10 +1,19 @@
 {
-  "data_referencia": "2026-12-22",
-  "gerado_em_utc": "2026-12-22T16:44:26+00:00",
+  "data_referencia": "2026-12-23",
+  "gerado_em_utc": "2026-12-23T08:53:48+00:00",
   "indicadores": 21,
-  "ok": 20,
+  "ok": 11,
   "defasados": [
-    "ouro_gld"
+    "brent_futuro",
+    "ouro_gld",
+    "boi_gordo_sp",
+    "boi_comum_go_sul",
+    "boi_comum_to_sul",
+    "bezerro_ms",
+    "rel_bezerro_boi_to",
+    "rel_troca_cepea",
+    "soja_paranagua",
+    "milho_cepea"
   ],
   "ausentes": [],
   "comparativos_preenchidos": 78,
