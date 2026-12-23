@@ -7,7 +7,7 @@
 | S&P 500 | 7.318 pontos (22/12/26) | −0,4% | +5,9% | +6,9% | +6,4% |  |
 | Selic-meta | 13,75 % a.a. (23/12/26) | 0 pb | 0 pb | −125 pb | −125 pb |  |
 | IPCA acumulado em 12 meses | 4,82 %; no mês +0,36% (nov/26) | +19 pb | +19 pb | +56 pb | +36 pb | Série mensal: "vs. dia anterior" e "vs. ~1 mês" comparam com o mês anterior. |
-| Fed Funds intervalo-alvo | 4,00–4,25 % a.a., efetiva 4,14% (21/12/26) | 0 pb | +25 pb | +50 pb | +50 pb |  |
+| Fed Funds intervalo-alvo | 4,00–4,25 % a.a., efetiva 4,14% (22/12/26) | 0 pb | +25 pb | +50 pb | +50 pb |  |
 | Treasury 10 anos | 5,02 % a.a. (22/12/26) | 0 pb | +10 pb | +84 pb | +85 pb |  |
 | Brent spot (Europe Brent FOB) | 83,33 US$/barril (15/12/26) | −1,1% | −12,4% | +35,8% | +35,4% |  |
 | Brent futuro (1º vencimento) | 90,02 US$/barril (18/12/26 defasado) | +0,4% | −2,1% | +47,9% | +50,5% | Preço citado no noticiário; coleta do notebook na noite anterior. O spot da EIA (linha acima) sai uma vez por semana. |
