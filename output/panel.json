@@ -4,7 +4,7 @@
     "atual": {
       "data": "2026-12-23",
       "valor": 5.6568,
-      "idade_dias": 0
+      "idade_dias": 1
     },
     "d1": {
       "data_ref": "2026-12-22",
@@ -47,35 +47,35 @@
   {
     "status": "ok",
     "atual": {
-      "data": "2026-12-22",
-      "valor": 165944.87,
+      "data": "2026-12-23",
+      "valor": 166987.43,
       "idade_dias": 1
     },
     "d1": {
-      "data_ref": "2026-12-21",
-      "valor_ref": 167388.4,
-      "variacao": -0.862383534342881,
+      "data_ref": "2026-12-22",
+      "valor_ref": 165944.87,
+      "variacao": 0.6282568421669188,
       "unidade_variacao": "%"
     },
     "m1": {
-      "alvo": "2026-11-22",
-      "data_ref": "2026-11-19",
-      "valor_ref": 166376.43,
-      "variacao": -0.25938770293364444,
+      "alvo": "2026-11-23",
+      "data_ref": "2026-11-23",
+      "valor_ref": 164796.05,
+      "variacao": 1.329752745894086,
       "unidade_variacao": "%"
     },
     "ytd": {
       "alvo": "2025-12-31",
       "data_ref": "2025-12-30",
       "valor_ref": 161125.37,
-      "variacao": 2.9911490660967877,
+      "variacao": 3.6381980069308817,
       "unidade_variacao": "%"
     },
     "y1": {
-      "alvo": "2025-12-22",
-      "data_ref": "2025-12-22",
-      "valor_ref": 158141.65,
-      "variacao": 4.9343231210753125,
+      "alvo": "2025-12-23",
+      "data_ref": "2025-12-23",
+      "valor_ref": 160455.83,
+      "variacao": 4.070652964121035,
       "unidade_variacao": "%"
     },
     "id": "ibovespa",
@@ -92,35 +92,35 @@
   {
     "status": "ok",
     "atual": {
-      "data": "2026-12-22",
-      "valor": 7318.07,
+      "data": "2026-12-23",
+      "valor": 7378.44,
       "idade_dias": 1
     },
     "d1": {
-      "data_ref": "2026-12-21",
-      "valor_ref": 7349.16,
-      "variacao": -0.42304154488403967,
+      "data_ref": "2026-12-22",
+      "valor_ref": 7318.07,
+      "variacao": 0.8249442817573449,
       "unidade_variacao": "%"
     },
     "m1": {
-      "alvo": "2026-11-22",
-      "data_ref": "2026-11-20",
-      "valor_ref": 6910.39,
-      "variacao": 5.899522313501837,
+      "alvo": "2026-11-23",
+      "data_ref": "2026-11-23",
+      "valor_ref": 7237.17,
+      "variacao": 1.9520061018326151,
       "unidade_variacao": "%"
     },
     "ytd": {
       "alvo": "2025-12-31",
       "data_ref": "2025-12-31",
       "valor_ref": 6845.5,
-      "variacao": 6.903367175516761,
+      "variacao": 7.785260390037241,
       "unidade_variacao": "%"
     },
     "y1": {
-      "alvo": "2025-12-22",
-      "data_ref": "2025-12-22",
-      "valor_ref": 6878.49,
-      "variacao": 6.3906467843960035,
+      "alvo": "2025-12-23",
+      "data_ref": "2025-12-23",
+      "valor_ref": 6909.79,
+      "variacao": 6.782405832883476,
       "unidade_variacao": "%"
     },
     "id": "sp500",
@@ -137,19 +137,19 @@
   {
     "status": "ok",
     "atual": {
-      "data": "2026-12-23",
+      "data": "2026-12-24",
       "valor": 13.75,
       "idade_dias": 0
     },
     "d1": {
-      "data_ref": "2026-12-22",
+      "data_ref": "2026-12-23",
       "valor_ref": 13.75,
       "variacao": 0.0,
       "unidade_variacao": "pb"
     },
     "m1": {
-      "alvo": "2026-11-23",
-      "data_ref": "2026-11-23",
+      "alvo": "2026-11-24",
+      "data_ref": "2026-11-24",
       "valor_ref": 13.75,
       "variacao": 0.0,
       "unidade_variacao": "pb"
@@ -162,8 +162,8 @@
       "unidade_variacao": "pb"
     },
     "y1": {
-      "alvo": "2025-12-23",
-      "data_ref": "2025-12-23",
+      "alvo": "2025-12-24",
+      "data_ref": "2025-12-24",
       "valor_ref": 15.0,
       "variacao": -125.0,
       "unidade_variacao": "pb"
@@ -184,7 +184,7 @@
     "atual": {
       "data": "2026-11-01",
       "valor": 4.82,
-      "idade_dias": 52
+      "idade_dias": 53
     },
     "d1": {
       "data_ref": "2026-10-01",
@@ -229,7 +229,7 @@
     "atual": {
       "data": "2026-11-01",
       "valor": 0.36,
-      "idade_dias": 52
+      "idade_dias": 53
     },
     "d1": {
       "data_ref": "2026-10-01",
@@ -274,7 +274,7 @@
     "atual": {
       "data": "2026-12-22",
       "valor": 4.14,
-      "idade_dias": 1
+      "idade_dias": 2
     },
     "d1": {
       "data_ref": "2026-12-21",
@@ -319,7 +319,7 @@
     "atual": {
       "data": "2026-12-22",
       "valor": 4.25,
-      "idade_dias": 1
+      "idade_dias": 2
     },
     "d1": {
       "data_ref": "2026-12-21",
@@ -364,7 +364,7 @@
     "atual": {
       "data": "2026-12-22",
       "valor": 4.0,
-      "idade_dias": 1
+      "idade_dias": 2
     },
     "d1": {
       "data_ref": "2026-12-21",
@@ -407,35 +407,35 @@
   {
     "status": "ok",
     "atual": {
-      "data": "2026-12-22",
-      "valor": 5.02,
+      "data": "2026-12-23",
+      "valor": 5.03,
       "idade_dias": 1
     },
     "d1": {
-      "data_ref": "2026-12-21",
+      "data_ref": "2026-12-22",
       "valor_ref": 5.02,
-      "variacao": 0.0,
+      "variacao": 1.0000000000000675,
       "unidade_variacao": "pb"
     },
     "m1": {
-      "alvo": "2026-11-22",
-      "data_ref": "2026-11-20",
+      "alvo": "2026-11-23",
+      "data_ref": "2026-11-23",
       "valor_ref": 4.92,
-      "variacao": 9.999999999999964,
+      "variacao": 11.000000000000032,
       "unidade_variacao": "pb"
     },
     "ytd": {
       "alvo": "2025-12-31",
       "data_ref": "2025-12-31",
       "valor_ref": 4.18,
-      "variacao": 83.99999999999999,
+      "variacao": 85.00000000000006,
       "unidade_variacao": "pb"
     },
     "y1": {
-      "alvo": "2025-12-22",
-      "data_ref": "2025-12-22",
-      "valor_ref": 4.17,
-      "variacao": 84.99999999999997,
+      "alvo": "2025-12-23",
+      "data_ref": "2025-12-23",
+      "valor_ref": 4.18,
+      "variacao": 85.00000000000006,
       "unidade_variacao": "pb"
     },
     "id": "treasury_10a",
@@ -454,7 +454,7 @@
     "atual": {
       "data": "2026-12-15",
       "valor": 83.33,
-      "idade_dias": 8
+      "idade_dias": 9
     },
     "d1": {
       "data_ref": "2026-12-14",
@@ -499,7 +499,7 @@
     "atual": {
       "data": "2026-12-18",
       "valor": 90.02,
-      "idade_dias": 5
+      "idade_dias": 6
     },
     "d1": {
       "data_ref": "2026-12-17",
@@ -544,7 +544,7 @@
     "atual": {
       "data": "2026-12-16",
       "valor": 335.09,
-      "idade_dias": 7
+      "idade_dias": 8
     },
     "d1": {
       "data_ref": "2026-12-15",
@@ -587,35 +587,35 @@
   {
     "status": "ok",
     "atual": {
-      "data": "2026-12-22",
-      "valor": 47976.41,
+      "data": "2026-12-23",
+      "valor": 47002.85,
       "idade_dias": 1
     },
     "d1": {
-      "data_ref": "2026-12-21",
-      "valor_ref": 44995.99,
-      "variacao": 6.623745804903969,
+      "data_ref": "2026-12-22",
+      "valor_ref": 47976.41,
+      "variacao": -2.0292472904913206,
       "unidade_variacao": "%"
     },
     "m1": {
-      "alvo": "2026-11-22",
-      "data_ref": "2026-11-22",
-      "valor_ref": 61163.01,
-      "variacao": -21.559763000545583,
+      "alvo": "2026-11-23",
+      "data_ref": "2026-11-23",
+      "valor_ref": 61189.97,
+      "variacao": -23.18536845172502,
       "unidade_variacao": "%"
     },
     "ytd": {
       "alvo": "2025-12-31",
       "data_ref": "2025-12-31",
       "valor_ref": 87497.94,
-      "variacao": -45.16852625330379,
+      "variacao": -46.28119244864508,
       "unidade_variacao": "%"
     },
     "y1": {
-      "alvo": "2025-12-22",
-      "data_ref": "2025-12-22",
-      "valor_ref": 88556.77,
-      "variacao": -45.82411937562764,
+      "alvo": "2025-12-23",
+      "data_ref": "2025-12-23",
+      "valor_ref": 87429.32,
+      "variacao": -46.2390305677775,
       "unidade_variacao": "%"
     },
     "id": "bitcoin",
@@ -634,7 +634,7 @@
     "atual": {
       "data": "2026-12-18",
       "valor": 393.55,
-      "idade_dias": 5
+      "idade_dias": 6
     },
     "d1": {
       "data_ref": "2026-12-17",
@@ -679,7 +679,7 @@
     "atual": {
       "data": "2026-12-17",
       "valor": 379.5,
-      "idade_dias": 6
+      "idade_dias": 7
     },
     "d1": {
       "data_ref": "2026-12-16",
@@ -718,7 +718,7 @@
     "atual": {
       "data": "2026-12-17",
       "valor": 383.0,
-      "idade_dias": 6
+      "idade_dias": 7
     },
     "d1": {
       "data_ref": "2026-12-16",
@@ -757,7 +757,7 @@
     "atual": {
       "data": "2026-12-18",
       "valor": 3689.29,
-      "idade_dias": 5
+      "idade_dias": 6
     },
     "d1": {
       "data_ref": "2026-12-17",
@@ -798,11 +798,11 @@
     "periodicidade": null
   },
   {
-    "status": "ok",
+    "status": "defasado",
     "atual": {
       "data": "2026-12-18",
       "valor": 19.24,
-      "idade_dias": 5
+      "idade_dias": 6
     },
     "d1": {
       "data_ref": "2026-12-17",
@@ -847,7 +847,7 @@
     "atual": {
       "data": "2026-12-17",
       "valor": 1.5070496083550913,
-      "idade_dias": 6
+      "idade_dias": 7
     },
     "d1": {
       "data_ref": "2026-12-16",
@@ -886,7 +886,7 @@
     "atual": {
       "data": "2026-12-18",
       "valor": 9.374386990217253,
-      "idade_dias": 5
+      "idade_dias": 6
     },
     "d1": {
       "data_ref": "2026-12-17",
@@ -931,7 +931,7 @@
     "atual": {
       "data": "2026-11-01",
       "valor": 139.9,
-      "idade_dias": 52
+      "idade_dias": 53
     },
     "d1": {
       "data_ref": "2026-10-01",
@@ -976,7 +976,7 @@
     "atual": {
       "data": "2026-12-18",
       "valor": 165.59,
-      "idade_dias": 5
+      "idade_dias": 6
     },
     "d1": {
       "data_ref": "2026-12-17",
@@ -1021,7 +1021,7 @@
     "atual": {
       "data": "2026-12-18",
       "valor": 65.73,
-      "idade_dias": 5
+      "idade_dias": 6
     },
     "d1": {
       "data_ref": "2026-12-17",

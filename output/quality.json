@@ -1,8 +1,8 @@
 {
-  "data_referencia": "2026-12-23",
-  "gerado_em_utc": "2026-12-23T16:34:40+00:00",
+  "data_referencia": "2026-12-24",
+  "gerado_em_utc": "2026-12-24T08:53:57+00:00",
   "indicadores": 21,
-  "ok": 11,
+  "ok": 10,
   "defasados": [
     "brent_futuro",
     "ouro_gld",
@@ -10,6 +10,7 @@
     "boi_comum_go_sul",
     "boi_comum_to_sul",
     "bezerro_ms",
+    "bezerro_to",
     "rel_bezerro_boi_to",
     "rel_troca_cepea",
     "soja_paranagua",
