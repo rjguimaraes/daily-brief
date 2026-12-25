@@ -1,6 +1,6 @@
 {
   "data_referencia": "2026-12-25",
-  "gerado_em_utc": "2026-12-25T14:02:12+00:00",
+  "gerado_em_utc": "2026-12-25T15:54:16+00:00",
   "indicadores": 21,
   "ok": 20,
   "defasados": [
@@ -24,6 +24,9 @@
     }
   },
   "fontes_com_falha": {
+    "BCB PTAX": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+    "BCB Selic": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+    "BCB IPCA": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
     "EIA Brent": "RuntimeError: falha após 3 tentativas: 403 Client Error: Forbidden for url: https://www.eia.gov/dnav/pet/hist_xls/RBRTEd.xls",
     "Nasdaq GLD ouro": "RuntimeError: falha após 3 tentativas: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)",
     "CEPEA (NA) recentes": "RuntimeError: falha após 3 tentativas: 403 Client Error: Forbidden for url: https://www.noticiasagricolas.com.br/cotacoes/boi-gordo/boi-gordo-indicador-esalq-bmf",
@@ -52,5 +55,9 @@
       }
     ]
   },
-  "divergencias_ptax_olinda_vs_sgs1": []
+  "divergencias_ptax_olinda_vs_sgs1": [
+    {
+      "erro": "checagem SGS 1 indisponível: Expecting value: line 1 column 1 (char 0)"
+    }
+  ]
 }
