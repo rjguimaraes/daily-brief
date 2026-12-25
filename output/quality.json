@@ -1,6 +1,6 @@
 {
-  "data_referencia": "2026-12-24",
-  "gerado_em_utc": "2026-12-24T16:27:56+00:00",
+  "data_referencia": "2026-12-25",
+  "gerado_em_utc": "2026-12-25T08:54:07+00:00",
   "indicadores": 21,
   "ok": 20,
   "defasados": [
@@ -24,7 +24,6 @@
     }
   },
   "fontes_com_falha": {
-    "B3 Ibovespa": "RuntimeError: falha após 3 tentativas: Exceeded 30 redirects.",
     "EIA Brent": "RuntimeError: falha após 3 tentativas: 403 Client Error: Forbidden for url: https://www.eia.gov/dnav/pet/hist_xls/RBRTEd.xls",
     "Nasdaq GLD ouro": "RuntimeError: falha após 3 tentativas: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)",
     "CEPEA (NA) recentes": "RuntimeError: falha após 3 tentativas: 403 Client Error: Forbidden for url: https://www.noticiasagricolas.com.br/cotacoes/boi-gordo/boi-gordo-indicador-esalq-bmf",

@@ -6,7 +6,7 @@
         "novos": 0,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 15
+        "recebidos": 14
       }
     }
   },
@@ -14,7 +14,7 @@
     "ok": true,
     "series": {
       "selic_meta": {
-        "novos": 0,
+        "novos": 1,
         "revisados": [],
         "futuros_descartados": 0,
         "recebidos": 21
@@ -39,8 +39,15 @@
     }
   },
   "B3 Ibovespa": {
-    "ok": false,
-    "erro": "RuntimeError: falha após 3 tentativas: Exceeded 30 redirects."
+    "ok": true,
+    "series": {
+      "ibovespa": {
+        "novos": 0,
+        "revisados": [],
+        "futuros_descartados": 0,
+        "recebidos": 244
+      }
+    }
   },
   "FRED S&P 500": {
     "ok": true,
@@ -49,7 +56,7 @@
         "novos": 0,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 14
+        "recebidos": 13
       }
     }
   },
@@ -60,19 +67,19 @@
         "novos": 0,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 14
+        "recebidos": 13
       },
       "fed_funds_alvo_sup": {
         "novos": 0,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 14
+        "recebidos": 13
       },
       "fed_funds_alvo_inf": {
         "novos": 0,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 14
+        "recebidos": 13
       }
     }
   },
@@ -80,10 +87,10 @@
     "ok": true,
     "series": {
       "treasury_10a": {
-        "novos": 0,
+        "novos": 1,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 245
+        "recebidos": 246
       }
     }
   },
@@ -110,7 +117,7 @@
     "ok": true,
     "series": {
       "bitcoin": {
-        "novos": 0,
+        "novos": 1,
         "revisados": [],
         "futuros_descartados": 0,
         "recebidos": 20
