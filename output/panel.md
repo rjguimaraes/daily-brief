@@ -2,12 +2,12 @@
 
 | Indicador | Atual | vs. dia anterior | vs. ~1 mês | YTD | vs. ~1 ano | Leitura |
 | --- | --- | --- | --- | --- | --- | --- |
-| USD/BRL PTAX venda | 5,6779 R$/US$ (24/12/26) | +0,4% | −3,1% | +3,2% | +2,6% |  |
+| USD/BRL PTAX venda | 5,6691 R$/US$ (28/12/26) | −0,2% | +2,3% | +3,0% | +2,3% |  |
 | Ibovespa | 166.987 pontos (23/12/26 defasado) | +0,6% | +1,3% | +3,6% | +4,1% |  |
 | S&P 500 | 7.378 pontos (23/12/26 defasado) | +0,8% | +2,0% | +7,8% | +6,8% |  |
-| Selic-meta | 13,75 % a.a. (27/12/26) | 0 pb | 0 pb | −125 pb | −125 pb |  |
+| Selic-meta | 13,75 % a.a. (28/12/26) | 0 pb | 0 pb | −125 pb | −125 pb |  |
 | IPCA acumulado em 12 meses | 4,82 %; no mês +0,36% (nov/26) | +19 pb | +19 pb | +56 pb | +36 pb | Série mensal: "vs. dia anterior" e "vs. ~1 mês" comparam com o mês anterior. |
-| Fed Funds intervalo-alvo | 4,00–4,25 % a.a., efetiva 4,14% (23/12/26) | 0 pb | +25 pb | +50 pb | +50 pb |  |
+| Fed Funds intervalo-alvo | 4,00–4,25 % a.a., efetiva 4,14% (24/12/26) | 0 pb | +25 pb | +50 pb | +50 pb |  |
 | Treasury 10 anos | 5,04 % a.a. (24/12/26) | +1 pb | +13 pb | +86 pb | +89 pb |  |
 | Brent spot (Europe Brent FOB) | 83,33 US$/barril (15/12/26 defasado) | −1,1% | −12,4% | +35,8% | +35,4% |  |
 | Brent futuro (1º vencimento) | 90,65 US$/barril (23/12/26 defasado) | −3,5% | +1,4% | +49,0% | +45,3% | Preço citado no noticiário; coleta do notebook na noite anterior. O spot da EIA (linha acima) sai uma vez por semana. |
