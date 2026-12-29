@@ -1,23 +1,23 @@
-**Painel — referência 28/12/26** · comparativos ancorados na data de cada observação
+**Painel — referência 29/12/26** · comparativos ancorados na data de cada observação
 
 | Indicador | Atual | vs. dia anterior | vs. ~1 mês | YTD | vs. ~1 ano | Leitura |
 | --- | --- | --- | --- | --- | --- | --- |
 | USD/BRL PTAX venda | 5,6691 R$/US$ (28/12/26) | −0,2% | +2,3% | +3,0% | +2,3% |  |
-| Ibovespa | 166.987 pontos (23/12/26 defasado) | +0,6% | +1,3% | +3,6% | +4,1% |  |
-| S&P 500 | 7.378 pontos (23/12/26 defasado) | +0,8% | +2,0% | +7,8% | +6,8% |  |
-| Selic-meta | 13,75 % a.a. (28/12/26) | 0 pb | 0 pb | −125 pb | −125 pb |  |
+| Ibovespa | 166.997 pontos (28/12/26) | +0,0% | −5,4% | +3,6% | +3,8% |  |
+| S&P 500 | 7.431 pontos (24/12/26 defasado) | +0,7% | +3,2% | +8,6% | +7,2% |  |
+| Selic-meta | 13,75 % a.a. (29/12/26) | 0 pb | 0 pb | −125 pb | −125 pb |  |
 | IPCA acumulado em 12 meses | 4,82 %; no mês +0,36% (nov/26) | +19 pb | +19 pb | +56 pb | +36 pb | Série mensal: "vs. dia anterior" e "vs. ~1 mês" comparam com o mês anterior. |
 | Fed Funds intervalo-alvo | 4,00–4,25 % a.a., efetiva 4,14% (24/12/26) | 0 pb | +25 pb | +50 pb | +50 pb |  |
-| Treasury 10 anos | 5,04 % a.a. (24/12/26) | +1 pb | +13 pb | +86 pb | +89 pb |  |
+| Treasury 10 anos | 5,04 % a.a. (28/12/26) | 0 pb | +10 pb | +86 pb | +90 pb |  |
 | Brent spot (Europe Brent FOB) | 83,33 US$/barril (15/12/26 defasado) | −1,1% | −12,4% | +35,8% | +35,4% |  |
 | Brent futuro (1º vencimento) | 90,65 US$/barril (23/12/26 defasado) | −3,5% | +1,4% | +49,0% | +45,3% | Preço citado no noticiário; coleta do notebook na noite anterior. O spot da EIA (linha acima) sai uma vez por semana. |
 | Ouro — ETF GLD (SPDR Gold Shares) | 335,09 US$/cota (16/12/26 defasado) | −1,2% | −5,1% | −15,4% | −15,4% |  |
-| Bitcoin | 49.249 US$ (27/12/26) | −0,1% | −17,7% | −43,7% | −43,9% |  |
+| Bitcoin | 48.965 US$ (28/12/26) | −0,6% | −17,5% | −44,0% | −44,3% |  |
 | Boi gordo SP (Indicador CEPEA/ESALQ) | 395,20 R$/@ (23/12/26 defasado) | +0,3% | 0,0% | +23,8% | +23,7% |  |
 | Boi comum GO Região Sul (Scot, bruto à vista) | 378,50 R$/@ (22/12/26 defasado) | −0,3% | −0,7% | —[1] | —[1] |  |
 | Boi comum TO Sul (Scot, bruto à vista) | 380,50 R$/@ (22/12/26 defasado) | −0,7% | −0,1% | —[2] | —[2] |  |
 | Bezerro MS (Indicador CEPEA/ESALQ) | 3.694,12 R$/cabeça (23/12/26 defasado) | +0,1% | +0,9% | +20,5% | +20,4% |  |
-| Bezerro Nelore TO (Datagro, estado) | 20,07 R$/kg vivo (23/12/26) | 0,0% | +9,1% | +29,7% | +29,8% |  |
+| Bezerro Nelore TO (Datagro, estado) | 20,07 R$/kg vivo (23/12/26 defasado) | 0,0% | +9,1% | +29,7% | +29,8% |  |
 | Ágio do bezerro TO (@ de bezerro ÷ @ de boi TO Sul) | 1,58 × (22/12/26 defasado) | +5,0% | +8,0% | —[3] | —[3] | Quantas arrobas de boi valem uma arroba de bezerro. Maior = melhor para quem vende bezerro (criador). |
 | Relação de troca CEPEA (@ de boi SP por bezerro MS) | 9,35 @/bezerro (23/12/26 defasado) | −0,2% | +0,9% | −2,7% | −2,6% | Menor = melhor para quem compra bezerro (terminador); maior = melhor para quem vende (criador). |
 | Fertilizantes — índice Banco Mundial (ureia, DAP, TSP, KCl, rocha fosfática) | 139,9 pontos (2010 = 100) (nov/26) | −5,6% | −5,6% | +5,3% | −0,4% | Preço internacional em dólar, mensal; o adubo no Brasil segue este índice com defasagem, câmbio e frete. |

@@ -1,10 +1,9 @@
 {
-  "data_referencia": "2026-12-28",
-  "gerado_em_utc": "2026-12-28T20:03:05+00:00",
+  "data_referencia": "2026-12-29",
+  "gerado_em_utc": "2026-12-29T08:53:56+00:00",
   "indicadores": 21,
   "ok": 8,
   "defasados": [
-    "ibovespa",
     "sp500",
     "brent_spot",
     "brent_futuro",
@@ -13,6 +12,7 @@
     "boi_comum_go_sul",
     "boi_comum_to_sul",
     "bezerro_ms",
+    "bezerro_to",
     "rel_bezerro_boi_to",
     "rel_troca_cepea",
     "soja_paranagua",
