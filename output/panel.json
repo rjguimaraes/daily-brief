@@ -2,35 +2,35 @@
   {
     "status": "ok",
     "atual": {
-      "data": "2026-12-28",
-      "valor": 5.6691,
-      "idade_dias": 1
+      "data": "2026-12-29",
+      "valor": 5.6797,
+      "idade_dias": 0
     },
     "d1": {
-      "data_ref": "2026-12-24",
-      "valor_ref": 5.6779,
-      "variacao": -0.15498687895172392,
+      "data_ref": "2026-12-28",
+      "valor_ref": 5.6691,
+      "variacao": 0.18697853274769471,
       "unidade_variacao": "%"
     },
     "m1": {
-      "alvo": "2026-11-28",
+      "alvo": "2026-11-29",
       "data_ref": "2026-11-27",
       "valor_ref": 5.543,
-      "variacao": 2.274941367490535,
+      "variacao": 2.466173552228046,
       "unidade_variacao": "%"
     },
     "ytd": {
       "alvo": "2025-12-31",
       "data_ref": "2025-12-31",
       "valor_ref": 5.5024,
-      "variacao": 3.029587089270147,
+      "variacao": 3.2222302995056795,
       "unidade_variacao": "%"
     },
     "y1": {
-      "alvo": "2025-12-28",
-      "data_ref": "2025-12-26",
-      "valor_ref": 5.5413,
-      "variacao": 2.3063180120188598,
+      "alvo": "2025-12-29",
+      "data_ref": "2025-12-29",
+      "valor_ref": 5.5739,
+      "variacao": 1.898132366924421,
       "unidade_variacao": "%"
     },
     "id": "ptax_venda",
@@ -90,37 +90,37 @@
     "periodicidade": null
   },
   {
-    "status": "defasado",
+    "status": "ok",
     "atual": {
-      "data": "2026-12-24",
-      "valor": 7430.93,
-      "idade_dias": 5
+      "data": "2026-12-28",
+      "valor": 7418.97,
+      "idade_dias": 1
     },
     "d1": {
-      "data_ref": "2026-12-23",
-      "valor_ref": 7378.44,
-      "variacao": 0.7113969890654381,
+      "data_ref": "2026-12-24",
+      "valor_ref": 7430.93,
+      "variacao": -0.16094889872465545,
       "unidade_variacao": "%"
     },
     "m1": {
-      "alvo": "2026-11-24",
-      "data_ref": "2026-11-24",
-      "valor_ref": 7201.09,
-      "variacao": 3.1917390283970892,
+      "alvo": "2026-11-28",
+      "data_ref": "2026-11-27",
+      "valor_ref": 7297.49,
+      "variacao": 1.664681965991055,
       "unidade_variacao": "%"
     },
     "ytd": {
       "alvo": "2025-12-31",
       "data_ref": "2025-12-31",
       "valor_ref": 6845.5,
-      "variacao": 8.55204148710833,
+      "variacao": 8.377328171791687,
       "unidade_variacao": "%"
     },
     "y1": {
-      "alvo": "2025-12-24",
-      "data_ref": "2025-12-24",
-      "valor_ref": 6932.05,
-      "variacao": 7.19671669996611,
+      "alvo": "2025-12-28",
+      "data_ref": "2025-12-26",
+      "valor_ref": 6929.94,
+      "variacao": 7.0567710542948525,
       "unidade_variacao": "%"
     },
     "id": "sp500",

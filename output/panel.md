@@ -2,9 +2,9 @@
 
 | Indicador | Atual | vs. dia anterior | vs. ~1 mês | YTD | vs. ~1 ano | Leitura |
 | --- | --- | --- | --- | --- | --- | --- |
-| USD/BRL PTAX venda | 5,6691 R$/US$ (28/12/26) | −0,2% | +2,3% | +3,0% | +2,3% |  |
+| USD/BRL PTAX venda | 5,6797 R$/US$ (29/12/26) | +0,2% | +2,5% | +3,2% | +1,9% |  |
 | Ibovespa | 166.997 pontos (28/12/26) | +0,0% | −5,4% | +3,6% | +3,8% |  |
-| S&P 500 | 7.431 pontos (24/12/26 defasado) | +0,7% | +3,2% | +8,6% | +7,2% |  |
+| S&P 500 | 7.419 pontos (28/12/26) | −0,2% | +1,7% | +8,4% | +7,1% |  |
 | Selic-meta | 13,75 % a.a. (29/12/26) | 0 pb | 0 pb | −125 pb | −125 pb |  |
 | IPCA acumulado em 12 meses | 4,82 %; no mês +0,36% (nov/26) | +19 pb | +19 pb | +56 pb | +36 pb | Série mensal: "vs. dia anterior" e "vs. ~1 mês" comparam com o mês anterior. |
 | Fed Funds intervalo-alvo | 4,00–4,25 % a.a., efetiva 4,14% (28/12/26) | 0 pb | +25 pb | +50 pb | +50 pb |  |
