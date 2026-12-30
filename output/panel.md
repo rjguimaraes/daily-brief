@@ -2,7 +2,7 @@
 
 | Indicador | Atual | vs. dia anterior | vs. ~1 mês | YTD | vs. ~1 ano | Leitura |
 | --- | --- | --- | --- | --- | --- | --- |
-| USD/BRL PTAX venda | 5,6797 R$/US$ (29/12/26) | +0,2% | +2,5% | +3,2% | +1,9% |  |
+| USD/BRL PTAX venda | 5,6768 R$/US$ (30/12/26) | −0,1% | +2,3% | +3,2% | +3,2% |  |
 | Ibovespa | 168.225 pontos (29/12/26) | +0,7% | −4,7% | +4,4% | +4,8% |  |
 | S&P 500 | 7.393 pontos (29/12/26) | −0,3% | +1,3% | +8,0% | +7,1% |  |
 | Selic-meta | 13,75 % a.a. (30/12/26) | 0 pb | 0 pb | −125 pb | −125 pb |  |
