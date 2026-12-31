@@ -1,18 +1,18 @@
-**Painel — referência 30/12/26** · comparativos ancorados na data de cada observação
+**Painel — referência 31/12/26** · comparativos ancorados na data de cada observação
 
 | Indicador | Atual | vs. dia anterior | vs. ~1 mês | YTD | vs. ~1 ano | Leitura |
 | --- | --- | --- | --- | --- | --- | --- |
 | USD/BRL PTAX venda | 5,6768 R$/US$ (30/12/26) | −0,1% | +2,3% | +3,2% | +3,2% |  |
-| Ibovespa | 168.225 pontos (29/12/26) | +0,7% | −4,7% | +4,4% | +4,8% |  |
-| S&P 500 | 7.393 pontos (29/12/26) | −0,3% | +1,3% | +8,0% | +7,1% |  |
-| Selic-meta | 13,75 % a.a. (30/12/26) | 0 pb | 0 pb | −125 pb | −125 pb |  |
+| Ibovespa | 168.104 pontos (30/12/26) | −0,1% | −5,7% | +4,3% | +4,3% |  |
+| S&P 500 | 7.331 pontos (30/12/26) | −0,8% | −0,2% | +7,1% | +6,3% |  |
+| Selic-meta | 13,75 % a.a. (31/12/26) | 0 pb | 0 pb | −125 pb | −125 pb |  |
 | IPCA acumulado em 12 meses | 4,82 %; no mês +0,36% (nov/26) | +19 pb | +19 pb | +56 pb | +36 pb | Série mensal: "vs. dia anterior" e "vs. ~1 mês" comparam com o mês anterior. |
 | Fed Funds intervalo-alvo | 4,00–4,25 % a.a., efetiva 4,14% (29/12/26) | 0 pb | +25 pb | +50 pb | +50 pb |  |
-| Treasury 10 anos | 5,07 % a.a. (29/12/26) | +3 pb | +13 pb | +89 pb | +95 pb |  |
+| Treasury 10 anos | 5,06 % a.a. (30/12/26) | −1 pb | +13 pb | +88 pb | +92 pb |  |
 | Brent spot (Europe Brent FOB) | 83,33 US$/barril (15/12/26 defasado) | −1,1% | −12,4% | +35,8% | +35,4% |  |
 | Brent futuro (1º vencimento) | 90,65 US$/barril (23/12/26 defasado) | −3,5% | +1,4% | +49,0% | +45,3% | Preço citado no noticiário; coleta do notebook na noite anterior. O spot da EIA (linha acima) sai uma vez por semana. |
 | Ouro — ETF GLD (SPDR Gold Shares) | 335,09 US$/cota (16/12/26 defasado) | −1,2% | −5,1% | −15,4% | −15,4% |  |
-| Bitcoin | 48.029 US$ (29/12/26) | −1,9% | −19,9% | −45,1% | −44,9% |  |
+| Bitcoin | 49.949 US$ (30/12/26) | +4,0% | −16,1% | −42,9% | −43,5% |  |
 | Boi gordo SP (Indicador CEPEA/ESALQ) | 395,20 R$/@ (23/12/26 defasado) | +0,3% | 0,0% | +23,8% | +23,7% |  |
 | Boi comum GO Região Sul (Scot, bruto à vista) | 378,50 R$/@ (22/12/26 defasado) | −0,3% | −0,7% | —[1] | —[1] |  |
 | Boi comum TO Sul (Scot, bruto à vista) | 380,50 R$/@ (22/12/26 defasado) | −0,7% | −0,1% | —[2] | —[2] |  |
