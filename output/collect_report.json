@@ -6,7 +6,7 @@
         "novos": 0,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 14
+        "recebidos": 13
       }
     }
   },
@@ -14,7 +14,7 @@
     "ok": true,
     "series": {
       "selic_meta": {
-        "novos": 0,
+        "novos": 1,
         "revisados": [],
         "futuros_descartados": 0,
         "recebidos": 21
@@ -39,15 +39,8 @@
     }
   },
   "B3 Ibovespa": {
-    "ok": true,
-    "series": {
-      "ibovespa": {
-        "novos": 0,
-        "revisados": [],
-        "futuros_descartados": 0,
-        "recebidos": 247
-      }
-    }
+    "ok": false,
+    "erro": "RuntimeError: falha após 3 tentativas: 403 Client Error: Forbidden for url: https://sistemaswebb3-listados.b3.com.br/indexStatisticsProxy/IndexCall/GetPortfolioDay/eyJpbmRleCI6IklCT1ZFU1BBIiwibGFuZ3VhZ2UiOiJwdC1iciIsInllYXIiOiIyMDI2In0="
   },
   "FRED S&P 500": {
     "ok": true,
@@ -56,7 +49,7 @@
         "novos": 0,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 13
+        "recebidos": 12
       }
     }
   },
@@ -67,32 +60,25 @@
         "novos": 0,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 13
+        "recebidos": 12
       },
       "fed_funds_alvo_sup": {
         "novos": 0,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 13
+        "recebidos": 12
       },
       "fed_funds_alvo_inf": {
         "novos": 0,
         "revisados": [],
         "futuros_descartados": 0,
-        "recebidos": 13
+        "recebidos": 12
       }
     }
   },
   "Tesouro EUA": {
-    "ok": true,
-    "series": {
-      "treasury_10a": {
-        "novos": 0,
-        "revisados": [],
-        "futuros_descartados": 0,
-        "recebidos": 249
-      }
-    }
+    "ok": false,
+    "erro": "RuntimeError: falha após 3 tentativas: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2027/all?type=daily_treasury_yield_curve&field_tdr_date_value=2027&page=&_format=csv"
   },
   "EIA Brent": {
     "ok": false,
@@ -117,7 +103,7 @@
     "ok": true,
     "series": {
       "bitcoin": {
-        "novos": 0,
+        "novos": 1,
         "revisados": [],
         "futuros_descartados": 0,
         "recebidos": 20
