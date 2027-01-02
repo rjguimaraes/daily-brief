@@ -3,7 +3,7 @@
     "local": "Fazenda Laçada — Quirinópolis (GO)",
     "lat": -18.7215,
     "lon": -50.4246,
-    "gerado_em": "2027-01-02T10:56-03:00",
+    "gerado_em": "2027-01-02T12:34-03:00",
     "recente": {
       "tipo": "estimativa de modelo (Open-Meteo), não estação",
       "ultimos_7_dias_mm": 2.3,
@@ -31,7 +31,7 @@
         {
           "data": "2027-01-02",
           "chuva_mm": 1.7,
-          "prob_pct": 59,
+          "prob_pct": 86,
           "tmax": 29.3,
           "tmin": 22.6,
           "et0_mm": 3.78
@@ -39,7 +39,7 @@
         {
           "data": "2027-01-03",
           "chuva_mm": 1.4,
-          "prob_pct": 51,
+          "prob_pct": 65,
           "tmax": 32.9,
           "tmin": 23.4,
           "et0_mm": 5.79
@@ -47,7 +47,7 @@
         {
           "data": "2027-01-04",
           "chuva_mm": 30.6,
-          "prob_pct": 78,
+          "prob_pct": 82,
           "tmax": 31.3,
           "tmin": 22.8,
           "et0_mm": 5.67
@@ -55,7 +55,7 @@
         {
           "data": "2027-01-05",
           "chuva_mm": 7.1,
-          "prob_pct": 84,
+          "prob_pct": 88,
           "tmax": 30.5,
           "tmin": 23.2,
           "et0_mm": 5.27
@@ -63,7 +63,7 @@
         {
           "data": "2027-01-06",
           "chuva_mm": 19.1,
-          "prob_pct": 86,
+          "prob_pct": 90,
           "tmax": 30.8,
           "tmin": 23.5,
           "et0_mm": 4.95
@@ -91,7 +91,7 @@
     "local": "Fazenda Laçada Lagoa Azul — Pium/Lagoa da Confusão (TO)",
     "lat": -10.29775,
     "lon": -49.79627,
-    "gerado_em": "2027-01-02T10:56-03:00",
+    "gerado_em": "2027-01-02T12:34-03:00",
     "recente": {
       "tipo": "estimativa de modelo (Open-Meteo), não estação",
       "ultimos_7_dias_mm": 20.7,
@@ -127,7 +127,7 @@
         {
           "data": "2027-01-03",
           "chuva_mm": 6.4,
-          "prob_pct": 88,
+          "prob_pct": 80,
           "tmax": 32.0,
           "tmin": 23.4,
           "et0_mm": 4.2
@@ -135,7 +135,7 @@
         {
           "data": "2027-01-04",
           "chuva_mm": 1.8,
-          "prob_pct": 69,
+          "prob_pct": 73,
           "tmax": 32.7,
           "tmin": 22.8,
           "et0_mm": 4.95
@@ -151,7 +151,7 @@
         {
           "data": "2027-01-06",
           "chuva_mm": 16.8,
-          "prob_pct": 82,
+          "prob_pct": 92,
           "tmax": 31.5,
           "tmin": 23.8,
           "et0_mm": 3.28
@@ -159,7 +159,7 @@
         {
           "data": "2027-01-07",
           "chuva_mm": 7.8,
-          "prob_pct": 86,
+          "prob_pct": 87,
           "tmax": 30.7,
           "tmin": 23.7,
           "et0_mm": 3.74
